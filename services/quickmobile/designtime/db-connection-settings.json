@@ -1,0 +1,67 @@
+{
+  "username" : "root",
+  "password" : "7b6a43524a0b2c19466d75771a1535211b6869242d4d5278700d662158",
+  "url" : "jdbc:mariadb://54.89.155.205:8010/quickmobile?useUnicode=yes&characterEncoding=UTF-8&zeroDateTimeBehavior=convertToNull&allowPublicKeyRetrieval=true",
+  "driverClass" : "org.mariadb.jdbc.Driver",
+  "dialect" : "com.wavemaker.runtime.data.dialect.MySQLDialect",
+  "serviceId" : "quickmobile",
+  "packageName" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile",
+  "dbType" : "MySQL",
+  "host" : "54.89.155.205",
+  "dbName" : "quickmobile",
+  "port" : "8010",
+  "schemaName" : null,
+  "tableFilter" : [ {
+    "table" : "address_type",
+    "schema" : null
+  }, {
+    "table" : "addresses",
+    "schema" : null
+  }, {
+    "table" : "app_roles",
+    "schema" : null
+  }, {
+    "table" : "flyway_schema_history",
+    "schema" : null
+  }, {
+    "table" : "order_items",
+    "schema" : null
+  }, {
+    "table" : "order_status",
+    "schema" : null
+  }, {
+    "table" : "orders",
+    "schema" : null
+  }, {
+    "table" : "payment_status",
+    "schema" : null
+  }, {
+    "table" : "prefab_default_values",
+    "schema" : null
+  }, {
+    "table" : "userSimOrders",
+    "schema" : null
+  }, {
+    "table" : "users",
+    "schema" : null
+  } ],
+  "schemaFilter" : [ ],
+  "impersonateUser" : false,
+  "activeDirectoryDomain" : null,
+  "hbm2ddl" : "none",
+  "maxPageSize" : 100,
+  "minPoolSize" : 2,
+  "maxPoolSize" : 4,
+  "transactionTimeout" : 30,
+  "dataSourceType" : "WM_MANAGED_DATASOURCE",
+  "jndiName" : "",
+  "reloadInfo" : {
+    "reload" : false,
+    "reason" : null,
+    "message" : null,
+    "reImport" : false
+  },
+  "readOnly" : true,
+  "metadataDialect" : "",
+  "dbServerVersion" : null
+}

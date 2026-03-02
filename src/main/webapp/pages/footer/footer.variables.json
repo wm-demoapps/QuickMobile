@@ -1,0 +1,110 @@
+{
+  "stvCompanyList" : {
+    "_id" : "wm-stvCompanyList-wm.Variable-1766558508430",
+    "name" : "stvCompanyList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "caption" : "About",
+      "hyperlink" : "#",
+      "target" : "_self"
+    }, {
+      "caption" : "Privacy Policy",
+      "hyperlink" : "#",
+      "target" : "_self"
+    }, {
+      "caption" : "Support",
+      "hyperlink" : "#",
+      "target" : "_self"
+    }, {
+      "caption" : "Terms of Service",
+      "hyperlink" : "#",
+      "target" : "_self"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvLogos" : {
+    "_id" : "wm-stvLogos-wm.Variable-1766396062432",
+    "name" : "stvLogos",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "icon" : "quickmobile qm-facebook"
+    }, {
+      "icon" : "quickmobile qm-twitter"
+    }, {
+      "icon" : "quickmobile qm-instagram"
+    }, {
+      "icon" : "quickmobile qm-you-tube"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvProductsList" : {
+    "_id" : "wm-stvProductsList-wm.Variable-1766558477559",
+    "name" : "stvProductsList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "caption" : "Ai Assistant",
+      "hyperlink" : "#",
+      "target" : "_self"
+    }, {
+      "caption" : "Mobile App",
+      "hyperlink" : "#",
+      "target" : "_self"
+    }, {
+      "caption" : "Account",
+      "hyperlink" : "#",
+      "target" : "_self"
+    }, {
+      "caption" : "Credit Card",
+      "hyperlink" : "#",
+      "target" : "_self"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvQuickLinks" : {
+    "_id" : "wm-stvQuickLinks-wm.Variable-1766558291536",
+    "name" : "stvQuickLinks",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "caption" : "Phones",
+      "hyperlink" : "#ShopPhones",
+      "target" : "_self"
+    }, {
+      "caption" : "Plans",
+      "hyperlink" : "#ShopPlans",
+      "target" : "_self"
+    }, {
+      "caption" : "Coverage",
+      "hyperlink" : "#",
+      "target" : "_self"
+    }, {
+      "caption" : "About",
+      "hyperlink" : "#",
+      "target" : "_self"
+    }, {
+      "caption" : "Support",
+      "hyperlink" : "#",
+      "target" : "_self"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id" : "wsUpdateOrderById",
+  "type" : "RestService",
+  "title" : "wsUpdateOrderById",
+  "mockEnabled" : false
+}

@@ -1,0 +1,82 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "2581b5e0-052d-4a5d-9e71-108241a46f00",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "mockoonapi-wavexd.onwavemaker.com",
+  "basePath" : "/mvno-dev",
+  "tags" : [ {
+    "name" : "getBrands"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/productOfferingMobiles" : {
+      "get" : {
+        "tags" : [ "getBrands" ],
+        "operationId" : "getBrands_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "brands",
+          "in" : "query",
+          "description" : "brands",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/productOfferingMobiles",
+      "x-WM-TAG" : "getBrands",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.getBrands.scheme}://${rest.getBrands.host}${rest.getBrands.basepath}/productOfferingMobiles"
+    }
+  },
+  "definitions" : {
+    "Response.brandsEntryItem" : {
+      "required" : [ "brandName", "brandimage" ],
+      "properties" : {
+        "brandimage" : {
+          "type" : "string"
+        },
+        "brandName" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getBrands.Response.brandsEntryItem",
+      "x-WM-TAGS" : [ "getBrands" ]
+    },
+    "RootResponse" : {
+      "required" : [ "brands" ],
+      "properties" : {
+        "brands" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.brandsEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getBrands.RootResponse",
+      "x-WM-TAGS" : [ "getBrands" ]
+    }
+  }
+}

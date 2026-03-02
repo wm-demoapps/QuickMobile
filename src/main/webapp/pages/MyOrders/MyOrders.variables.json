@@ -1,0 +1,115 @@
+{
+  "ordersData" : {
+    "_id" : "wm-ordersData-wm.Variable-1768824736887",
+    "name" : "ordersData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "productImage" : "https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=400&h=400&fit=crop",
+      "productName" : "Apple iPhone 15 Pro Max 128Gb",
+      "orderId" : "#25139526913984",
+      "orderedDate" : "2025-08-12T10:30:00.000Z",
+      "price" : "$1399.00"
+    }, {
+      "productImage" : "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?w=400&h=400&fit=crop",
+      "productName" : "Quick Mobile Unlimited Plans",
+      "orderId" : "#25139526913984",
+      "orderedDate" : "2025-08-12T14:45:00.000Z",
+      "price" : "$30.00"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "trackOrderData" : {
+    "_id" : "wm-trackOrderData-wm.Variable-1769158402351",
+    "name" : "trackOrderData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "orderId" : "#25139526913984",
+      "estimatedDelivery" : "2026-01-26T20:00:00.000Z",
+      "updatedTime" : "2026-01-23T18:32:00.000Z",
+      "status" : "Shipped",
+      "productImage" : "https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=80&h=80&fit=crop",
+      "productName" : "Apple iPhone 14 Pro Max 128Gb",
+      "price" : "$1399"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "wsgetOrdersByUserId" : {
+    "_id" : "wm-wsgetOrdersByUserId-wm.ServiceVariable-1768919604725",
+    "name" : "wsgetOrdersByUserId",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "offset",
+      "value" : "0",
+      "type" : "string"
+    }, {
+      "target" : "limit",
+      "value" : "0",
+      "type" : "string"
+    }, {
+      "target" : "userId",
+      "value" : "bind:Variables.loggedInUser.dataSet.id",
+      "type" : "string"
+    }, {
+      "target" : "url",
+      "value" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/productorder",
+      "type" : "string"
+    } ],
+    "type" : "getOrdersByUserIdWithImages.RootResponse",
+    "service" : "getOrdersByUserIdWithImages",
+    "operation" : "invoke",
+    "operationId" : "getOrdersByUserIdWithImages_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsgetOrdersByUserIdonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsgetOrdersByUserIdonSuccess(variable, data, options)",
+    "onBeforeDatasetReady" : "wsgetOrdersByUserIdonBeforeDatasetReady(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getOrdersByUserIdWithImages",
+    "spinnerContext" : "page"
+  },
+  "wsGetShipmentWithOrderId" : {
+    "_id" : "wm-wsGetShipmentWithOrderId-wm.ServiceVariable-1769172828034",
+    "name" : "wsGetShipmentWithOrderId",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "orderId",
+      "value" : "bind:Variables.wsgetOrdersByUserId.dataSet.data[$i].id",
+      "type" : "string"
+    } ],
+    "type" : "getShipmentWithOrder.RootResponse",
+    "service" : "getShipmentWithOrder",
+    "operation" : "invoke",
+    "operationId" : "getShipmentWithOrder_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsGetShipmentWithOrderIdonSuccess(variable, data, options)",
+    "onError" : "wsGetShipmentWithOrderIdonError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getShipmentWithOrder",
+    "spinnerContext" : "page"
+  }
+}

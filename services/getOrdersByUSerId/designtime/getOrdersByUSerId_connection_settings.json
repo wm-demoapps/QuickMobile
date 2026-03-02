@@ -1,0 +1,34 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/getOrderByUserId/ordersData",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "userId" : "10",
+    "url" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/productorder"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Mon, 19 Jan 2026 12:05:16 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.QD7rMwPy" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=1034" ],
+      "ETag" : [ "\"03f232788ef1f7c1f30d6b8bf208e6231\"" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":[]}",
+    "convertedResponse" : null
+  }
+}

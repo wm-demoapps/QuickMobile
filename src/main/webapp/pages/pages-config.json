@@ -1,0 +1,152 @@
+[ {
+  "name" : "ActivateSim",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "CheckOut",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "Common",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "Dashboard",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "DeviceDetails",
+  "type" : "PAGE",
+  "params" : [ {
+    "name" : "brandName",
+    "type" : "string"
+  }, {
+    "name" : "mobileName",
+    "type" : "string"
+  } ]
+}, {
+  "name" : "DeviceList",
+  "type" : "PARTIAL",
+  "params" : [ {
+    "name" : "brandName",
+    "type" : "string"
+  }, {
+    "name" : "fromPage",
+    "type" : "string"
+  } ]
+}, {
+  "name" : "Login",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "Main",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "MyAccount",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "MyLines",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "MyOrders",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "MyPayments",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "MyProfile",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "MyProfileCopy",
+  "type" : "LEFTNAV",
+  "params" : [ ]
+}, {
+  "name" : "MyProfileLeftNav",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "MyServices",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "PartialFAQ",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "PartialMiniCart",
+  "type" : "PARTIAL",
+  "params" : [ {
+    "name" : "toPageName",
+    "type" : "string"
+  } ]
+}, {
+  "name" : "PartialSIMActivation",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "Payments",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "SelectPhone",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "ShopPhones",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "ShopPlans",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "ShoppingCart",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "TakeAQuiz",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "Test",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "UserManagement",
+  "type" : "PARTIAL",
+  "params" : [ ]
+}, {
+  "name" : "footer",
+  "type" : "FOOTER",
+  "params" : [ ]
+}, {
+  "name" : "header",
+  "type" : "HEADER",
+  "params" : [ ]
+}, {
+  "name" : "leftnav",
+  "type" : "LEFTNAV",
+  "params" : [ ]
+}, {
+  "name" : "rightnav",
+  "type" : "RIGHTNAV",
+  "params" : [ ]
+}, {
+  "name" : "test2",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "testnav",
+  "type" : "PAGE",
+  "params" : [ ]
+}, {
+  "name" : "topnav",
+  "type" : "TOPNAV",
+  "params" : [ ]
+} ]

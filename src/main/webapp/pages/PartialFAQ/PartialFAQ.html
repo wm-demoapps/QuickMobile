@@ -1,0 +1,43 @@
+<wm-partial name="partial1">
+    <wm-container direction="column" alignment="middle-center" gap="8" width="fill" name="container2"
+        class="py-12 container-bg-frequent" variant="bg-frequent" height="fill" clipcontent="false" wrap="false">
+        <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="container3" wrap="false"
+            clipcontent="false" padding="unset unset 40px unset" class="container-bg-transparent"
+            variant="bg-transparent">
+            <wm-container direction="row" alignment="middle-center" gap="8" width="hug" name="container2_1">
+                <wm-icon name="icon1" class="icon-xs-time" variant="xs-time" iconclass="quickmobile qm-question_circle">
+                </wm-icon>
+                <wm-label padding="unset" caption="bind:appLocale.LBL_FAQs" class="text-primary" type="p" name="label5"
+                    variant="text:primary"></wm-label>
+            </wm-container>
+            <wm-label padding="unset" caption="bind:appLocale.LBL_Frequently_Asked_Questions" class="h2" type="p"
+                name="label6" variant="default:h2"></wm-label>
+        </wm-container>
+        <wm-container direction="row" alignment="top-left" gap="4" width="80%" name="containeraccordian"
+            class="container-bg-transparent" variant="bg-transparent" clipcontent="false">
+            <wm-accordion type="static" statehandler="URL" name="accordion2" class="app-accordion panel panel-default"
+                variant="default:default">
+                <wm-accordionpane name="accordionpane2" class="panel-accordion anchor-icon-xs" variant="accordion"
+                    title="bind:Variables.faqData.dataSet[0].question">
+                    <wm-label padding="unset" caption="bind:Variables.faqData.dataSet[0].answer" class="text-secondary"
+                        type="p" name="label1" variant="text:secondary"></wm-label>
+                </wm-accordionpane>
+                <wm-accordionpane name="accordionpane3" class="panel-accordion anchor-icon-xs" variant="accordion"
+                    title="bind:Variables.faqData.dataSet[1].question">
+                    <wm-label padding="unset" caption="bind:Variables.faqData.dataSet[1].answer" class="text-secondary"
+                        type="p" variant="text:secondary" name="label2"></wm-label>
+                </wm-accordionpane>
+                <wm-accordionpane name="accordionpane4" class="panel-accordion anchor-icon-xs" variant="accordion"
+                    title="bind:Variables.faqData.dataSet[2].question">
+                    <wm-label padding="unset" caption="bind:Variables.faqData.dataSet[2].answer" class="text-secondary"
+                        type="p" variant="text:secondary" name="label3"></wm-label>
+                </wm-accordionpane>
+                <wm-accordionpane name="accordionpane5" class="panel-accordion anchor-icon-xs" variant="accordion"
+                    title="bind:Variables.faqData.dataSet[3].question">
+                    <wm-label padding="unset" caption="bind:Variables.faqData.dataSet[3].answer" class="text-secondary"
+                        type="p" variant="text:secondary" name="label4"></wm-label>
+                </wm-accordionpane>
+            </wm-accordion>
+        </wm-container>
+    </wm-container>
+</wm-partial>

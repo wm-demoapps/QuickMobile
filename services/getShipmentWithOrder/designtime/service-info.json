@@ -1,0 +1,6 @@
+{
+  "id" : "getShipmentWithOrder",
+  "type" : "RestService",
+  "title" : "getShipmentWithOrder",
+  "mockEnabled" : false
+}

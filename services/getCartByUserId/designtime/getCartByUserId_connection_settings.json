@@ -1,0 +1,34 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/getCartByUser/cartData",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "userId" : "10",
+    "url" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/shoppingcartcrud"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Mon, 05 Jan 2026 16:18:58 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.UJVfdSv2" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=2055" ],
+      "ETag" : [ "\"00274f4dbd77472aa16380208673e4584\"" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":[{\"validFor\":{\"startDateTime\":\"2025-12-05T06:52:57.437Z\",\"endDateTime\":\"2025-12-05T06:52:57.437Z\"},\"@type\":\"ShoppingCart\",\"id\":\"gPc2jredbRiPiwwKt6jgumNRS\",\"href\":\"/tmf-api/shoppingcart/v4/shoppingCart/gPc2jredbRiPiwwKt6jgumNRS\",\"cartTotalPrice\":[{\"price\":{\"@type\":\"ProductOfferingPrice\",\"taxIncludedAmount\":{\"unit\":\"USD\",\"value\":29.99},\"dutyFreeAmount\":{\"unit\":\"USD\",\"value\":29.99},\"taxRate\":0},\"priceType\":\"One-time\",\"@type\":\"CartPrice\",\"name\":\"5GB Prepaid Price - 3 Months\",\"description\":\"\",\"recurringChargePeriod\":\"\",\"priceAlteration\":[{\"applicationDuration\":3,\"@type\":\"PriceAlteration\",\"price\":{\"@type\":\"Price\",\"percentage\":50},\"name\":\"WelcomeDiscount\",\"priceType\":\"recurring\",\"description\":\"First 3 months get 50% off\",\"priority\":1,\"recurringChargePeriod\":\"month\"}]}],\"relatedParty\":[{\"partyOrPartyRole\":{\"@referredType\":\"Customer\",\"@type\":\"PartyRoleRef\",\"name\":\"annapurna.kotte@wavemaker.com\",\"id\":\"10\"},\"role\":\"customer\",\"@type\":\"RelatedPartyOrPartyRole\"}],\"creationDate\":\"Thu Dec 04 2025 07:38:11 GMT+0000 (Coordinated Universal Time)\",\"cartItem\":[{\"itemTerm\":[{\"duration\":{\"amount\":3,\"units\":\"month\"},\"@type\":\"CartTerm\",\"name\":\"\",\"description\":\"\"}],\"note\":[{\"date\":\"Thu Dec 04 2025 20:20:46 GMT+0000 (Coordinated Universal Time)\",\"author\":\"annapurna.kotte@wavemaker.com\",\"@type\":\"Note\",\"id\":\"88\",\"text\":\"test note\"}],\"product\":{\"@type\":\"Product\",\"productCharacteristic\":[{\"@type\":\"StringCharacteristic\",\"valueType\":\"string\",\"name\":\"Pack Size\",\"value\":\"4\"}],\"name\":\"Apple AirTag 4 Pack\",\"relatedParty\":[{\"partyOrPartyRole\":{\"@referredType\":\"Individual\",\"@type\":\"PartyOrPartyRole\",\"name\":\"annapurna.kotte@wavemaker.com\",\"id\":\"10\",\"href\":\"https://mycsp.com:8080/tmfapi/partyManagement/v5/individual/9866\"},\"role\":\"Customer\",\"@type\":\"RelatedPartyOrPartyRole\"}]},\"quantity\":1,\"productOffering\":{\"productSpecification\":{\"productSpecCharacteristic\":[{\"valueType\":\"integer\",\"name\":\"Pack Size\",\"productSpecCharacteristicValue\":[{\"value\":\"4\",\"isDefault\":true,\"valueType\":\"string\"}],\"minCardinality\":1,\"@type\":\"ProductSpecificationCharacteristic\",\"configurable\":false,\"maxCardinality\":1,\"isUnique\":true,\"extensible\":true}],\"name\":\"AirTag\",\"id\":\"1AS\",\"href\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/AirTag.png\",\"brand\":\"Apple\",\"@type\":\"ProductSpecificationRef\"},\"attachment\":[{\"@referredType\":\"Attachment\",\"@type\":\"AttachmentRefOrValue\",\"name\":\"productimage\",\"description\":\"This is a product image for the Apple AirTag.\",\"href\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/AirTag.png\",\"mimeType\":\"image/jpeg\",\"id\":\"1A-prod-img\",\"url\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/AirTag.png\"}],\"@type\":\"ProductOffering\",\"name\":\"Apple AirTag 4 Pack\",\"description\":\"Apple AirTag 4 Pack for tracking personal belongings.\",\"productOfferingPrice\":[{\"validFor\":{\"startDateTime\":\"2025-08-21T00:00:00Z\",\"endDateTime\":\"\"},\"price\":{\"unit\":\"USD\",\"value\":29.99},\"priceType\":\"one time\",\"@type\":\"ProductOfferingPrice\",\"name\":\"5GB Prepaid Price - 3 Months\",\"recurringChargePeriodType\":\"month\",\"id\":\"5gb-3m-price\",\"recurringChargePeriodLength\":1}],\"id\":\"1A\",\"href\":\"/product-offering/1A\",\"isBundle\":false,\"prodSpecCharValueUse\":[{\"name\":\"Network\",\"productSpecCharacteristicValue\":[{\"value\":\"5G Nationwide & 4G LTE\",\"@type\":\"ProductSpecCharacteristicValue\"}],\"id\":\"5gb-3m-network\",\"@type\":\"ProdSpecCharValueUse\"}],\"lifecycleStatus\":\"Launched\",\"isSellable\":true,\"productOfferingTerm\":[{\"duration\":{\"amount\":3,\"units\":\"month\"},\"id\":\"5gb-3m-term\"}],\"category\":[{\"name\":\"Accessories\",\"id\":\"accessories\"}]},\"@type\":\"CartItem\",\"itemTotalPrice\":[{\"price\":{\"@type\":\"ProductOfferingPrice\",\"taxIncludedAmount\":{\"unit\":\"USD\",\"value\":29.99},\"dutyFreeAmount\":{\"unit\":\"USD\",\"value\":29.99},\"taxRate\":0},\"priceType\":\"One-time\",\"@type\":\"CartPrice\",\"name\":\"5GB Prepaid Price - 3 Months\",\"description\":\"\",\"recurringChargePeriod\":\"\",\"priceAlteration\":[{\"applicationDuration\":3,\"@type\":\"PriceAlteration\",\"price\":{\"@type\":\"Price\",\"percentage\":50},\"name\":\"WelcomeDiscount\",\"priceType\":\"recurring\",\"description\":\"First 3 months get 50% off\",\"priority\":1,\"recurringChargePeriod\":\"month\"}]}],\"action\":\"add\",\"itemPrice\":[{\"price\":{\"@type\":\"ProductOfferingPrice\",\"taxIncludedAmount\":{\"unit\":\"USD\",\"value\":29.99},\"dutyFreeAmount\":{\"unit\":\"USD\",\"value\":29.99},\"taxRate\":0},\"priceType\":\"One-time\",\"productOfferingPrice\":{\"@type\":\"ProductOfferingPriceRef\",\"name\":\"\",\"id\":\"\",\"@referredType\":\"ProductOfferingPrice\",\"href\":\"\"},\"@type\":\"CartPrice\",\"name\":\"5GB Prepaid Price - 3 Months\",\"description\":\"\",\"recurringChargePeriod\":\"\",\"priceAlteration\":[{\"applicationDuration\":3,\"@type\":\"PriceAlteration\",\"price\":{\"@type\":\"Price\",\"percentage\":50},\"name\":\"WelcomeDiscount\",\"priceType\":\"recurring\",\"description\":\"First 3 months get 50% off\",\"priority\":1,\"recurringChargePeriod\":\"month\"}]}],\"id\":\"\",\"status\":\"active\"}]}]}",
+    "convertedResponse" : null
+  }
+}

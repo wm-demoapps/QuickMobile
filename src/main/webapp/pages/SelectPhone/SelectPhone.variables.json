@@ -1,0 +1,29 @@
+{
+  "phoneOptionsModel" : {
+    "_id" : "wm-phoneOptionsModel-wm.Variable-1766484702740",
+    "name" : "phoneOptionsModel",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "id" : 1,
+      "title" : "Bring you Own phone",
+      "description" : "Elevate your style with the sophisticated Lryx Watch, a perfect blend of elegance",
+      "imageUrl" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Own_Mobile.svg",
+      "badge" : "checkmark",
+      "selected" : true
+    }, {
+      "id" : 2,
+      "title" : "Buy a new one",
+      "description" : "Elevate your style with the sophisticated Lryx Watch, a perfect blend of elegance",
+      "imageUrl" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/New_Phone.svg",
+      "badge" : "discount",
+      "discount" : "Upto 40% off",
+      "selected" : false
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

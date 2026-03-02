@@ -1,0 +1,45 @@
+<wm-partial name="partial1">
+    <wm-container direction="column" alignment="middle-left" gap="4" width="fill" name="container1"
+        class="app-container-default" variant="default" height="fill" clipcontent="false" wrap="false">
+        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container3"
+            class="app-container-default" variant="default" padding="36px unset unset 36px">
+            <wm-label padding="unset" caption="bind:appLocale.LBL_ICCID_Code" class="label-h2-24-semibold-primary"
+                type="p" name="label1" variant="h2-24-semibold-primary"></wm-label>
+        </wm-container>
+        <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="container5"
+            class="app-container-default" variant="default" wrap="false" padding="20px">
+            <wm-container direction="row" alignment="middle-center" gap="4" width="40%" name="container2"
+                class="app-container-default" variant="default" clipcontent="false">
+                <wm-form errormessage="" captionposition="top" title="" enctype="application/x-www-form-urlencoded"
+                    itemsperrow="xs-1 sm-1 md-1 lg-1" method="post" dataset="bind:Variables.stvICCIDCODEForm.dataSet"
+                    captionalign="left" name="stvICCIDCODEFormForm1_1" width="100%">
+                    <wm-container direction="row" alignment="top-left" wrap="true" width="fill" columns="1"
+                        name="container8_1" class="app-container-default" variant="default">
+                        <wm-form-field name="iccidcode" displayname="Enter your 19 didgit ICCID Code" show="true"
+                            placeholder="Enter text" type="string" key="iccidcode" widget="text" inputtype="text"
+                            readonly="false" maxchars="19" required="true"
+                            validationmessage="Please enter valid ICCID code" regexp="^\d{19}$" class="form-login-form"
+                            variant="login-form"></wm-form-field>
+                    </wm-container>
+                </wm-form>
+            </wm-container>
+            <wm-container direction="row" alignment="top-left" gap="4" width="hug" name="container8" variant="default">
+                <wm-label padding="unset" caption="Note -" class="p bold" type="p" name="label3" variant="default:p">
+                </wm-label>
+                <wm-label padding="unset" caption=" Your ICCID is located at the bottom of your physical SIM card."
+                    class="p" type="p" variant="default:p" name="label4"></wm-label>
+            </wm-container>
+            <wm-label padding="unset" caption="Or Scan QR Code to Activate" class="p" type="p" name="label5"
+                variant="default:p"></wm-label>
+            <wm-container direction="column" alignment="middle-center" gap="8" width="hug" name="container9"
+                variant="default" wrap="false">
+                <wm-label padding="unset" caption="Scan QR" class="h3 bold" type="p" variant="default:h3" name="label6">
+                </wm-label>
+                <wm-prefab prefabname="QRCode" name="QRCode1" text="bind:Variables.getQRCode.dataSet.url"></wm-prefab>
+                <wm-label padding="unset" caption="Scan QR to Activate your SIM" class="p" type="p" variant="default:p"
+                    name="label7"></wm-label>
+            </wm-container>
+        </wm-container>
+    </wm-container>
+
+</wm-partial>

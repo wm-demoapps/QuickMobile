@@ -1,0 +1,182 @@
+<wm-partial name="CommonPage">
+    <wm-logindialog modal="true" name="CommonLoginDialog" iconclass="" title="" class="modal-login-dailog"
+        variant="login-dailog">
+        <wm-container direction="column" alignment="top-left" width="fill" name="container18" variant="default"
+            wrap="false" clipcontent="false">
+            <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container8"
+                class="app-container-default" variant="default" wrap="false" height="hug" clipcontent="false">
+                <wm-container direction="column" alignment="middle-center" gap="8" width="fill" name="container10"
+                    class="app-container-default" variant="default" wrap="false">
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="54" name="container9"
+                        class="container-bg-primary-circle" variant="bg-primary-circle" height="54" clipcontent="false"
+                        overflow="No scrolling" padding="11px">
+                        <wm-icon name="icon1" class="icon-bg-white-32-32" variant="bg-white-32-32"
+                            iconclass="quickmobile qm-logout"></wm-icon>
+                    </wm-container>
+                    <wm-container direction="column" alignment="middle-center" width="fill" name="container11"
+                        class="container-bg-transparent" variant="bg-transparent" wrap="false"
+                        padding="8px unset unset unset">
+                        <wm-container direction="column" alignment="middle-center" gap="8" width="fill"
+                            name="container14" variant="default" wrap="false" clipcontent="false"
+                            padding="unset unset 20px unset">
+                            <wm-label padding="unset" caption="bind:appLocale.LBL_LOGIN_CAPTION" class="label-h2-bold"
+                                type="p" name="label3" variant="h2-bold"></wm-label>
+                            <wm-label padding="unset" caption="bind:appLocale.LBL_Login_Desc"
+                                class="label-h5-16-surface" type="p" name="label4" variant="h5-16-surface"></wm-label>
+                        </wm-container>
+                        <wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container15_1"
+                            class="container-bg-transparent" variant="bg-transparent">
+                            <wm-label padding="unset" caption="Login" class="label-h3-semibold" type="p" name="label4_1"
+                                variant="h3-semibold"></wm-label>
+                        </wm-container>
+                        <wm-form errormessage="" captionposition="top" title=""
+                            enctype="application/x-www-form-urlencoded" itemsperrow="xs-1 sm-1 md-1 lg-1" method="post"
+                            dataset="bind:Variables.stvsendEmailOTP.dataSet" captionalign="left"
+                            name="stvsendEmailOTPForm1" postmessage="" class="panel-form-transparent">
+                            <wm-container direction="row" alignment="top-left" wrap="true" width="fill" columns="1"
+                                name="container12" class="container-bg-transparent" variant="custom:bg-transparent">
+                                <wm-form-field name="Email" displayname="Email" show="true" placeholder="Enter text"
+                                    type="string" key="Email" validationmessage="Please enter a valid email address."
+                                    widget="text" inputtype="text" readonly="false" variant="login-form"
+                                    class="form-login-form" required="true"></wm-form-field>
+                            </wm-container>
+                            <wm-form-action key="save" name="save" display-name="Get OTP" show="true"
+                                class="form-save btn-primary btn-filled btn-block" iconclass="" title="Get OTP"
+                                action="stvsendEmailOTPForm1_saveAction($event)" disabled="false" widget-type="button"
+                                type="submit" update-mode="true"></wm-form-action>
+                        </wm-form>
+                        <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                            name="containerstvUserRegisterFormForm" class="app-container-default" variant="default"
+                            wrap="false" show="false">
+                            <wm-message name="messageReginCrrOTP" type="success" class="app-message alert-success"
+                                variant="filled:success" hideclose="true" show="false"></wm-message>
+                            <wm-form errormessage="" captionposition="top" title=""
+                                enctype="application/x-www-form-urlencoded" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                method="post" dataset="bind:Variables.stvUserRegisterForm.dataSet" captionalign="left"
+                                name="stvUserRegisterFormForm1" show="true" postmessage=""
+                                class="panel-form-transparent">
+                                <wm-container direction="row" alignment="top-left" wrap="true" width="fill" columns="1"
+                                    name="container19" class="app-container-default" variant="default">
+                                    <wm-form-field name="FirstName" displayname="First Name" show="true"
+                                        placeholder="Enter text" required="true" regexp="^[A-Za-z]+([-' ][A-Za-z]+)*$"
+                                        type="string" key="FirstName" validationmessage="Please enter valid first name."
+                                        widget="text" inputtype="text" readonly="false" class="form-login-form"
+                                        variant="login-form"></wm-form-field>
+                                    <wm-form-field name="LastName" displayname="Last Name" show="true"
+                                        placeholder="Enter text" required="true" regexp="^[A-Za-z]+([-' ][A-Za-z]+)*$"
+                                        type="string" key="LastName" validationmessage="Please enter valid last name."
+                                        widget="text" inputtype="text" readonly="false" class="form-login-form"
+                                        variant="login-form"></wm-form-field>
+                                    <wm-form-field name="Email" displayname="Email" show="true" placeholder="Enter text"
+                                        required="true"
+                                        regexp="^(?!\s*$)[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" type="string"
+                                        key="Email" validationmessage="Please enter a valid email address."
+                                        widget="text" inputtype="text" readonly="true"
+                                        defaultvalue="bind:Widgets.stvsendEmailOTPForm1.formWidgets.Email.datavalue"
+                                        class="form-login-form" variant="login-form"></wm-form-field>
+                                </wm-container>
+                                <wm-form-action key="save" name="save" display-name="Crate Account" show="true"
+                                    class="form-save btn-primary btn-filled btn-block" iconclass=""
+                                    title="Crate Account" action="stvUserRegisterFormForm1_saveAction($event)"
+                                    disabled="false" widget-type="button" type="submit" update-mode="true">
+                                </wm-form-action>
+                            </wm-form>
+                        </wm-container>
+                        <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                            name="containerLoginForm" class="app-container-default" variant="default" wrap="false"
+                            show="false">
+                            <wm-message name="messageOTPError" type="success" class="app-message alert-success"
+                                variant="filled:success" hideclose="true" caption="Please enter valid OTP" show="false">
+                            </wm-message>
+                            <wm-form errormessage="" captionposition="top" title=""
+                                enctype="application/x-www-form-urlencoded" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                method="post" dataset="bind:Variables.stvLoginOTP.dataSet" captionalign="left"
+                                name="LoginForm" show="true" postmessage="" class="panel-form-transparent">
+                                <wm-container direction="row" alignment="top-left" wrap="true" width="fill" columns="1"
+                                    name="container15" class="app-container-default" variant="default">
+                                    <wm-form-field name="loginEmail" displayname="Email" show="true"
+                                        placeholder="Enter text" required="true"
+                                        regexp="^(?!\s*$)[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$" type="string"
+                                        key="email" validationmessage="Please enter a valid email address."
+                                        widget="text" inputtype="email" readonly="true"
+                                        defaultvalue="bind:Widgets.stvsendEmailOTPForm1.formWidgets.Email.datavalue"
+                                        class="form-login-form" variant="login-form"></wm-form-field>
+                                    <wm-form-field name="OTP" displayname="OTP" show="true" placeholder="Enter text"
+                                        required="true" regexp="^\d{6}$" type="string" key="OTP"
+                                        validationmessage="Please enter valid OTP." widget="text" inputtype="text"
+                                        readonly="false" displayformat="999999" class="form-login-form"
+                                        variant="login-form"></wm-form-field>
+                                </wm-container>
+                                <wm-form-action key="save" name="save" display-name="Proceed" show="true"
+                                    class="form-save btn-primary btn-filled btn-block" iconclass="" title="Proceed"
+                                    action="LoginForm_saveAction($event)" disabled="false" widget-type="button"
+                                    type="submit" update-mode="true"></wm-form-action>
+                            </wm-form>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+            <wm-container direction="column" alignment="middle-left" width="fill" name="container13"
+                class="app-container-default" variant="default" padding="unset unset 24px unset" wrap="false">
+                <wm-container direction="row" alignment="middle-center" width="fill" name="container16"
+                    variant="default" height="hug" clipcontent="false" class=" py-6" gap="12" padding="unset 60px">
+                    <wm-container direction="row" alignment="middle-center" width="fill" name="container19_1"
+                        variant="default" height="fill" clipcontent="false">
+                        <wm-label padding="unset" caption="" class="border-3 bordered-top p" type="p"
+                            variant="default:p" name="label7" width="100%"></wm-label>
+                    </wm-container>
+                    <wm-container direction="row" alignment="middle-center" gap="0" width="80px"
+                        class="container-bg-transparent" variant="bg-transparent" name="container20" height="fill"
+                        clipcontent="false">
+                        <wm-label padding="unset" caption="Or login with" class="label-h6-surface" type="p"
+                            name="label5" variant="h6-surface"></wm-label>
+                    </wm-container>
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                        class="container-bg-transparent" variant="bg-transparent" name="container22" height="fill"
+                        clipcontent="false">
+                        <wm-label padding="unset" caption="" class="border-3 bordered-top p" type="p"
+                            variant="default:p" width="100%" name="label9"></wm-label>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container17"
+                    variant="default" wrap="false" clipcontent="false">
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container23"
+                        class="app-container-default" variant="default">
+                        <wm-prefab prefabname="Google_SSO" name="Google_SSO3_1"
+                            googleclientid="241348060418-muqhtlggto24mp4v3g3jrnr2e7prf8pe.apps.googleusercontent.com"
+                            on-singin="Google_SSO3_1Singin($event, $data)"></wm-prefab>
+                    </wm-container>
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                        class="app-container-default" variant="default" name="container24">
+                        <wm-button class="btn-outlined btn-default" caption="bind:appLocale.LBL_LOGIN_APPLE"
+                            type="button" margin="unset" name="button2" variant="outlined:default"
+                            iconclass="wm-sl-r sl-apple"></wm-button>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-container>
+    </wm-logindialog>
+    <wm-alertdialog name="CommonAlertDialog" controller="NotificationDialogController" notificationdialog="alert"
+        message="bind:notification.text" title="bind:notification.title" oktext="bind:notification.okButtonText"
+        alerttype="bind:notification.alerttype" on-ok="notification.onOk()" on-close="notification.onClose()">
+    </wm-alertdialog>
+    <wm-confirmdialog name="CommonConfirmDialog" controller="NotificationDialogController" notificationdialog="confirm"
+        message="bind:notification.text" title="bind:notification.title" oktext="bind:notification.okButtonText"
+        canceltext="bind:notification.cancelButtonText" on-ok="notification.onOk()" on-cancel="notification.onCancel()">
+    </wm-confirmdialog>
+    <wm-dialog dialogtype="design-dialog" modal="true" title="" iconclass="" name="dialogLogout"
+        class="modal-dialog modal-xs" variant="default:xs">
+        <wm-container direction="row" alignment="middle-center" width="fill" gap="16" wrap="true" columngap="250"
+            name="container11_1">
+            <wm-label padding="unset 0.5em" caption="Are you sure you want to Logout?" name="label3_1"
+                class="label-h3-secondary" variant="h3-secondary"></wm-label>
+        </wm-container>
+        <wm-dialogactions name="dialogactions1">
+            <wm-button class=" btn-filled btn-default" caption="No" on-click="closeDialog()" name="button2_1"
+                variant="filled:default"></wm-button>
+            <wm-button class="btn-primary btn-filled" caption="Yes"
+                on-click="Actions.logoutAction.invoke();Widgets.dialogLogout.close()" name="button3"
+                variant="filled:default"></wm-button>
+        </wm-dialogactions>
+    </wm-dialog>
+</wm-partial>

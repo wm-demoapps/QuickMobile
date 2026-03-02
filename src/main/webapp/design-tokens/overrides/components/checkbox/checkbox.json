@@ -1,0 +1,74 @@
+{
+  "checkbox" : {
+    "mapping" : {
+      "states" : {
+        "checked" : {
+          "background" : {
+            "value" : "{color.primary.container.@.value}"
+          },
+          "border" : {
+            "width" : {
+              "value" : "{border.width.0.value}"
+            }
+          }
+        },
+        "hover" : {
+          "state" : {
+            "layer" : {
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          }
+        },
+        "focus" : {
+          "state" : {
+            "layer" : {
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          }
+        },
+        "active" : {
+          "state" : {
+            "layer" : {
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          }
+        }
+      },
+      "state" : {
+        "layer" : {
+          "opacity" : {
+            "value" : "0"
+          },
+          "size" : {
+            "value" : "24px"
+          }
+        }
+      },
+      "gap" : {
+        "value" : "{space.1.value}"
+      },
+      "icon" : {
+        "size" : {
+          "value" : "10px"
+        }
+      },
+      "size" : {
+        "value" : "20px"
+      },
+      "border" : {
+        "radius" : {
+          "value" : "{radius.xs.value}"
+        },
+        "width" : {
+          "value" : "1.5px"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,410 @@
+{
+  "DBcreateAddress" : {
+    "_id" : "wm-DBcreateAddress-wm.ServiceVariable-1768997270474",
+    "name" : "DBcreateAddress",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.Addresses",
+    "service" : "quickmobile",
+    "operation" : "createAddresses",
+    "operationId" : "AddressesController_createAddresses",
+    "operationType" : "post",
+    "serviceType" : "DataService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "DBcreateAddressonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "DBcreateAddressonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Addresses",
+    "spinnerContext" : "page"
+  },
+  "DBcreateUserSimOrders" : {
+    "_id" : "wm-DBcreateUserSimOrders-wm.ServiceVariable-1769497730361",
+    "name" : "DBcreateUserSimOrders",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "UserSimOrders.userid",
+      "value" : "bind:App.Variables.loggedInUser.dataSet.id",
+      "type" : "long"
+    }, {
+      "target" : "UserSimOrders.orderid",
+      "value" : "bind:Variables.wsGetOrderById.dataSet.data.id",
+      "type" : "string"
+    }, {
+      "target" : "UserSimOrders.simtype",
+      "value" : "bind:Variables.stvSIMTypeAndPortChck.dataSet.SIMType === \"e-Sim\"?\"eSim\":\"Physical Sim\"",
+      "type" : "string"
+    }, {
+      "target" : "UserSimOrders.portingcheck",
+      "value" : "bind:App.Variables.stvSIMTypeAndPortChck.dataSet.portCheck",
+      "type" : "boolean"
+    }, {
+      "target" : "UserSimOrders.orderdate",
+      "value" : "bind:Variables.wsGetOrderById.dataSet.data.orderDate",
+      "type" : "timestamp"
+    }, {
+      "target" : "UserSimOrders.username",
+      "value" : "bind:App.Variables.loggedInUser.dataSet.userAttributes.firstName +\" \"+App.Variables.loggedInUser.dataSet.userAttributes.lastName",
+      "type" : "string"
+    }, {
+      "target" : "UserSimOrders.orderstatus",
+      "value" : "bind:Variables.stvSIMTypeAndPortChck.dataSet.SIMType === \"e-Sim\"?\"delivered\":\"completed\"",
+      "type" : "string"
+    }, {
+      "target" : "UserSimOrders.planimage",
+      "value" : "bind:PlanImage",
+      "type" : "string"
+    }, {
+      "target" : "UserSimOrders.plantype",
+      "value" : "bind:planName",
+      "type" : "string"
+    } ],
+    "type" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.UserSimOrders",
+    "service" : "quickmobile",
+    "operation" : "createUserSimOrders",
+    "operationId" : "UserSimOrdersController_createUserSimOrders",
+    "operationType" : "post",
+    "serviceType" : "DataService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "DBcreateUserSimOrdersonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "DBcreateUserSimOrdersonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "UserSimOrders",
+    "spinnerContext" : "page"
+  },
+  "PaymentTypesModel" : {
+    "_id" : "wm-PaymentTypesModel-wm.Variable-1769839238937",
+    "name" : "PaymentTypesModel",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ "Paypal", "Card" ],
+    "type" : "string",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "selectedPaymentType" : {
+    "_id" : "wm-selectedPaymentType-wm.Variable-1769143683795",
+    "name" : "selectedPaymentType",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "dataValue" : "Paypal"
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "stvCardPayment" : {
+    "_id" : "wm-stvCardPayment-wm.Variable-1769069499699",
+    "name" : "stvCardPayment",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "cardholdername" : "",
+      "cardnumber" : "",
+      "ExpiryDate" : "",
+      "CVV" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvOrderItem" : {
+    "_id" : "wm-stvOrderItem-wm.Variable-1769007434093",
+    "name" : "stvOrderItem",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "id" : "114",
+      "quantity" : 1,
+      "action" : "add",
+      "itemPrice" : [ {
+        "description" : "Access Fee",
+        "name" : "5GB-3month",
+        "@type" : "OrderPrice",
+        "priceType" : "nonRecurring",
+        "price" : {
+          "taxRate" : 0,
+          "@type" : "Price",
+          "dutyFreeAmount" : {
+            "unit" : "USD",
+            "value" : 0.99
+          },
+          "taxIncludedAmount" : {
+            "unit" : "USD",
+            "value" : 10
+          }
+        }
+      } ],
+      "payment" : [ {
+        "id" : "2365",
+        "href" : "https://host:port/paymentManagement/v5/cashPayment/2365",
+        "name" : "Cash payment for access fee",
+        "@type" : "PaymentRef",
+        "@referredType" : "CashPayment"
+      } ],
+      "product" : {
+        "isBundle" : false,
+        "@type" : "Product",
+        "productCharacteristic" : [ {
+          "name" : "5GB-3month",
+          "id" : "5gb-3m",
+          "@type" : "StringCharacteristic",
+          "value" : "10",
+          "valueType" : "string"
+        } ],
+        "productSpecification" : {
+          "id" : "5gb-3m",
+          "name" : "5GB-3month",
+          "version" : "1",
+          "@type" : "ProductSpecificationRef"
+        }
+      },
+      "productOffering" : {
+        "id" : "14305",
+        "name" : "TMF Mobile Telephony",
+        "@type" : "ProductOfferingRef"
+      },
+      "@type" : "ProductOrderItem"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "wsCreateOrder" : {
+    "_id" : "wm-wsCreateOrder-wm.ServiceVariable-1769010726789",
+    "name" : "wsCreateOrder",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "Content-Type",
+      "value" : [ "application/json" ],
+      "type" : "string"
+    }, {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\n  \"category\": \"B2C product order\",\n  \"description\": \"Product Order illustration sample\",\n  \"externalId\": [\n    {\n      \"@type\": \"ExternalIdentifier\",\n      \"owner\": \"TMF\",\n      \"externalIdentifierType\": \"POnumber\",\n      \"id\": \"456\"\n    }\n  ],\n  \"priority\": \"1\",\n  \"requestedCompletionDate\": \"2019-05-02T08:13:59.506Z\",\n  \"requestedStartDate\": \"2019-05-03T08:13:59.506Z\",\n  \"channel\": [\n    {\n      \"role\": \"Used channel for order capture\",\n      \"@type\": \"RelatedChannel\",\n      \"channel\": {\n        \"id\": \"1\",\n        \"name\": \"Online channel\",\n        \"@type\": \"ChannelRef\"\n      }\n    }\n  ],\n  \"note\": [\n    {\n      \"id\": \"1\",\n      \"author\": \"Jean Pontus\",\n      \"date\": \"2019-04-30T08:13:59.509Z\",\n      \"text\": \"This is a TMF product order illustration\",\n      \"@type\": \"Note\"\n    }\n  ],\n  \"productOrderItem\": [\n    \n    {\n      \"id\": \"110\",\n      \"quantity\": 1,\n      \"action\": \"add\",\n      \"itemPrice\": [\n        {\n          \"description\": \"Access Fee\",\n          \"name\": \"Access Fee\",\n          \"@type\": \"OrderPrice\",\n          \"priceType\": \"nonRecurring\",\n          \"price\": {\n            \"taxRate\": 0,\n            \"@type\": \"Price\",\n            \"dutyFreeAmount\": {\n              \"unit\": \"EUR\",\n              \"value\": 0.99\n            },\n            \"taxIncludedAmount\": {\n              \"unit\": \"EUR\",\n              \"value\": 0.99\n            }\n          }\n        }\n      ],\n      \"payment\": [\n        {\n          \"id\": \"2365\",\n          \"href\": \"https://host:port/paymentManagement/v5/cashPayment/2365\",\n          \"name\": \"Cash payment for access fee\",\n          \"@type\": \"PaymentRef\",\n          \"@referredType\": \"CashPayment\"\n        }\n      ],\n      \"product\": {\n        \"isBundle\": false,\n        \"@type\": \"Product\",\n        \"productCharacteristic\": [\n          {\n            \"name\": \"TEL_MSISDN\",\n            \"id\": \"Char6\",\n            \"@type\": \"StringCharacteristic\",\n            \"value\": \"415 279 7439\",\n            \"valueType\": \"string\"\n          }\n        ],\n        \"productSpecification\": {\n          \"id\": \"14307\",\n          \"name\": \"Mobile Telephony\",\n          \"version\": \"1\",\n          \"@type\": \"ProductSpecificationRef\"\n        }\n      },\n      \"productOffering\": {\n        \"id\": \"14305\",\n        \"name\": \"TMF Mobile Telephony\",\n        \"@type\": \"ProductOfferingRef\"\n      },\n      \"@type\": \"ProductOrderItem\"\n    }\n  ],\n\"relatedParty\": [\n  {\n    \"role\": \"Seller\",\n    \"partyOrPartyRole\": {\n      \"id\": \"456-dd-df45\",\n      \"href\": \"https://host:port/partyManagement/v5/individual/456-dd-df45\",\n      \"name\": \"Joe Doe\",\n      \"@type\": \"PartyRef\",\n      \"@referredType\": \"Individual\"\n    },\n    \"@type\": \"RelatedPartyRefOrPartyRoleRef\"\n  },\n  {\n    \"role\": \"Customer\",\n    \"partyOrPartyRole\": {\n      \"id\": \"ff55-hjy4\",\n      \"href\": \"https://host:port/partyRoleManagement/v5/customer/ff55-hjy4\",\n      \"name\": \"Jean Pontus\",\n      \"@type\": \"PartyRoleRef\",\n      \"@referredType\": \"Customer\"\n    },\n    \"@type\": \"RelatedPartyRefOrPartyRoleRef\"\n  }\n],\n\"@type\": \"ProductOrder\"\n}",
+      "type" : "createOrder.RootRequest"
+    } ],
+    "type" : "createOrder.RootResponse",
+    "service" : "createOrder",
+    "operation" : "invoke",
+    "operationId" : "createOrder_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsCreateOrderonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "Variables.wsGetOrderById.invoke()",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "createOrder",
+    "spinnerContext" : "page"
+  },
+  "wsCreatePayment" : {
+    "_id" : "wm-wsCreatePayment-wm.ServiceVariable-1769081773714",
+    "name" : "wsCreatePayment",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\n    \"name\": \"Example\",\n    \"description\": \"a payment example\",\n    \"@type\": \"Payment\",\n    \"amount\": {\n        \"unit\": \"USD\",\n        \"value\": 68.97999999999999\n    },\n    \"taxAmount\": {\n        \"unit\": \"USD\",\n        \"value\": 0\n    },\n    \"totalAmount\": {\n        \"unit\": \"USD\",\n        \"value\": 68.97999999999999\n    },\n    \"channel\": {\n        \"id\": \"channel1\",\n        \"name\": \"WEB Portal\"\n    },\n    \"account\": {\n        \"id\": \"15463151\",\n        \"href\": \"https://host:port/accountManagement/v4/account/15463151\",\n        \"name\": \"Telco fusion account\",\n        \"description\": \"Jean Pontuss telco account\",\n        \"@referredType\": \"PartyAccount\"\n    },\n    \"paymentItem\": [\n        {\n            \"id\": \"1\",\n            \"name\": \"5GB-3month\",\n            \"amount\": {\n                \"unit\": \"USD\",\n                \"value\": 30\n            },\n            \"taxAmount\": {\n                \"unit\": \"USD\",\n                \"value\": 0\n            },\n            \"totalAmount\": {\n                \"unit\": \"USD\",\n                \"value\": 30\n            },\n            \"item\": {\n                \"id\": \"\",\n                \"href\": \"https://host:port/productOrderingManagement/v5/productOrder/69833126\",\n                \"@referredType\": \"ProductOrderItem\"\n            }\n        },\n        {\n            \"id\": \"2\",\n            \"name\": \"Standard Physical SIM Card\",\n            \"amount\": {\n                \"unit\": \"USD\",\n                \"value\": 0\n            },\n            \"taxAmount\": {\n                \"unit\": \"USD\",\n                \"value\": 0\n            },\n            \"totalAmount\": {\n                \"unit\": \"USD\",\n                \"value\": 0\n            },\n            \"item\": {\n                \"id\": \"\",\n                \"href\": \"https://host:port/productOrderingManagement/v5/productOrder/69833126\",\n                \"@referredType\": \"ProductOrderItem\"\n            }\n        },\n        {\n            \"id\": \"3\",\n            \"name\": \"Apple AirTag 4 Pack\",\n            \"amount\": {\n                \"unit\": \"USD\",\n                \"value\": 29.99\n            },\n            \"taxAmount\": {\n                \"unit\": \"USD\",\n                \"value\": 0\n            },\n            \"totalAmount\": {\n                \"unit\": \"USD\",\n                \"value\": 29.99\n            },\n            \"item\": {\n                \"id\": \"\",\n                \"href\": \"https://host:port/productOrderingManagement/v5/productOrder/69833126\",\n                \"@referredType\": \"ProductOrderItem\"\n            }\n        },\n        {\n            \"id\": \"4\",\n            \"name\": \"Protection Plan\",\n            \"amount\": {\n                \"unit\": \"USD\",\n                \"value\": 8.99\n            },\n            \"taxAmount\": {\n                \"unit\": \"USD\",\n                \"value\": 0\n            },\n            \"totalAmount\": {\n                \"unit\": \"USD\",\n                \"value\": 8.99\n            },\n            \"item\": {\n                \"id\": \"apple-protection-plan\",\n                \"href\": \"https://host:port/productOrderingManagement/v5/productOrder/69833126\",\n                \"@referredType\": \"ProductOrderItem\"\n            }\n        }\n    ],\n    \"paymentMethod\": {\n        \"@type\": \"Paypal\",\n        \"description\": \"Paypal Payment\",\n        \"code\": \"56564655165446\",\n        \"drawer\": \"Jean Pontus\",\n        \"payee\": \"TMF Telco\",\n        \"bank\": \"National Bank\",\n        \"date\": \"2020-02-01T00:00:00.000Z\"\n    },\n    \"payer\": {\n        \"id\": \"3333333333333\",\n        \"href\": \"https://host:port/partyManagement/v4/individual/3333333333333\",\n        \"name\": \"Jean Pontus\",\n        \"role\": \"payer\",\n        \"@referredType\": \"Individual\"\n    }\n}",
+      "type" : "wsCreatePayment.RootRequest"
+    }, {
+      "target" : "RequestBody.name",
+      "value" : "bind:\"Paypal\"",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.description",
+      "value" : "bind:\"Paypal Payment\"",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.payer.id",
+      "value" : "bind:userId",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.payer.name",
+      "value" : "bind:userName",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "wsCreatePayment.RootResponse",
+    "service" : "wsCreatePayment",
+    "operation" : "invoke",
+    "operationId" : "wsCreatePayment_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsCreatePaymentonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsCreatePaymentonSuccess(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "wsCreatePayment",
+    "spinnerContext" : "page"
+  },
+  "wsDeleteCartById" : {
+    "_id" : "wm-wsDeleteCartById-wm.ServiceVariable-1769144640307",
+    "name" : "wsDeleteCartById",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "id",
+      "value" : "bind:Variables.wsGetCartByUserId.dataSet.data[$i].id",
+      "type" : "string"
+    } ],
+    "type" : "deleteCartById.RootResponse",
+    "service" : "deleteCartById",
+    "operation" : "invoke",
+    "operationId" : "deleteCartById_invoke",
+    "operationType" : "delete",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsDeleteCartByIdonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsDeleteCartByIdonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "deleteCartById",
+    "spinnerContext" : "page"
+  },
+  "wsGetOrderById" : {
+    "_id" : "wm-wsGetOrderById-wm.ServiceVariable-1769154532179",
+    "name" : "wsGetOrderById",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "orderId",
+      "value" : "bind:Variables.wsCreateOrder.dataSet.data.id",
+      "type" : "string"
+    }, {
+      "target" : "userId",
+      "value" : "bind:userId",
+      "type" : "string"
+    } ],
+    "type" : "wsGetOrderByOrderId.RootResponse",
+    "service" : "wsGetOrderByOrderId",
+    "operation" : "invoke",
+    "operationId" : "wsGetOrderByOrderId_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsGetOrderByIdonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsGetOrderByIdonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "wsGetOrderByOrderId",
+    "spinnerContext" : "page"
+  },
+  "wsUpdateOrderById" : {
+    "_id" : "wm-wsUpdateOrderById-wm.ServiceVariable-1769081792257",
+    "name" : "wsUpdateOrderById",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "bind:Variables.wsCreateOrder.dataSet.data",
+      "type" : "wsUpdateOrderById.RootRequest"
+    }, {
+      "target" : "id",
+      "value" : "bind:Variables.wsCreateOrder.dataSet.data.id",
+      "type" : "string"
+    }, {
+      "target" : "RequestBody.state",
+      "value" : "bind:Variables.stvSIMTypeAndPortChck.dataSet.SIMType === \"e-Sim\"?\"delivered\":\"completed\"",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "wsUpdateOrderById.RootResponse",
+    "service" : "wsUpdateOrderById",
+    "operation" : "invoke",
+    "operationId" : "wsUpdateOrderById_invoke",
+    "operationType" : "put",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsUpdateOrderByIdonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsUpdateOrderByIdonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "wsUpdateOrderById",
+    "spinnerContext" : "page"
+  },
+  "wsUpdatePaymentById" : {
+    "_id" : "wm-wsUpdatePaymentById-wm.ServiceVariable-1769081810169",
+    "name" : "wsUpdatePaymentById",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "bind:Variables.wsCreatePayment.dataSet.data",
+      "type" : "wsUpdatePaymentById.RootRequest"
+    }, {
+      "target" : "id",
+      "value" : "bind:Variables.wsCreatePayment.dataSet.data.id",
+      "type" : "string"
+    }, {
+      "target" : "RequestBody.status",
+      "value" : "bind:\"Done\"",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "wsUpdatePaymentById.RootResponse",
+    "service" : "wsUpdatePaymentById",
+    "operation" : "invoke",
+    "operationId" : "wsUpdatePaymentById_invoke",
+    "operationType" : "put",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "Variables.wsUpdateOrderById.invoke()",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "wsUpdatePaymentById",
+    "spinnerContext" : "page"
+  }
+}

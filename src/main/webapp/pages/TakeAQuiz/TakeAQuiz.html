@@ -1,0 +1,175 @@
+<wm-page name="page" pagetitle="Take A Quiz">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="10" name="pagecontent" variant="standard">
+            <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="containerouter"
+                class="container-page-bg-color py-12" variant="page-bg-color">
+                <wm-container direction="row" alignment="top-left" gap="4" name="containerinnerwzard"
+                    class="container-bg-white col-lg-10 col-md-12 col-xs-12 rounded-3" variant="bg-white"
+                    clipcontent="false">
+                    <wm-wizard type="static" stepstyle="justified" class="wizard-quiz" name="wizard2" variant="quiz">
+                        <wm-container direction="row" alignment="center" gap="auto" width="fill" name="container22_1"
+                            variant="default" clipcontent="false" class="app-container-default px-11">
+                            <wm-label padding="unset" caption="1" class="label-h6-bold" type="p" name="labelstepone"
+                                variant="h6-bold"></wm-label>
+                            <wm-label padding="unset" caption="1/2" class="label-h6-bold" type="p" name="labelsteptwo"
+                                variant="h6-bold"></wm-label>
+                        </wm-container>
+                        <wm-wizardstep name="wizardstep1" enableskip="false" class="number app-wizard" title="">
+                            <wm-container direction="row" alignment="top-center" gap="4" width="fill"
+                                name="container7_1" class="app-container-default" variant="default"
+                                padding="40px unset">
+                                <wm-label padding="unset" caption="What Brings you Here Today?" class="label-h2-bold"
+                                    type="p" name="label1" variant="h2-bold"></wm-label>
+                            </wm-container>
+                            <wm-list listclass="list-group " itemclass="list-group-item border-0" template="true"
+                                template-name="Blank List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                class="media-list list-takeaQuiz" statehandler="none" name="stvTakeAQuizList1"
+                                dataset="bind:Variables.stvTakeAQuiz.dataSet" navigation="None" variant="takeaQuiz"
+                                selectfirstitem="false">
+                                <wm-listtemplate layout="inline" name="listtemplate1">
+                                    <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                        name="conatinerList" class="app-elevated-container" variant="elevated"
+                                        padding="12px" height="56">
+                                        <wm-container direction="row" alignment="top-center" gap="4" width="fill"
+                                            name="containerButtons" class="app-container-default" variant="default"
+                                            position="relative" height="hug" clipcontent="false">
+                                            <wm-container direction="row" alignment="top-left" gap="4" name="container5"
+                                                class="app-container-default col-lg-3 col-md-2 col-xs-1"
+                                                variant="default" height="hug" clipcontent="false"
+                                                overflow="No scrolling"></wm-container>
+                                            <wm-container direction="row" alignment="middle-center" gap="4"
+                                                name="container7"
+                                                class="app-container-default col-lg-6 col-md-8 col-xs-10"
+                                                variant="default" height="hug" clipcontent="false">
+                                                <wm-button class="btn-block btn-takeaquiz"
+                                                    caption="bind:item.displayName" type="button" margin="unset"
+                                                    name="button4" variant="takeaquiz"></wm-button>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="top-left" gap="4" name="container6"
+                                                class="app-container-default app-container-default col-lg-3 col-md-2 col-xs-1"
+                                                variant="default" height="hug" clipcontent="false"
+                                                overflow="No scrolling"></wm-container>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-listtemplate>
+                            </wm-list>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container19_1"
+                                class="app-container-default" variant="default" padding="unset unset 158px unset">
+                            </wm-container>
+                        </wm-wizardstep>
+                        <wm-wizardstep name="wizardstep2" class="number app-wizard" title=""
+                            on-load="wizardstep2Load(widget, stepIndex)">
+                            <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                class="app-container-default" variant="default" name="containerstepTwoTitle"
+                                padding="60px unset">
+                                <wm-container direction="row" alignment="top-center" gap="5" width="fill"
+                                    name="container14_1">
+                                    <wm-label padding="unset" class="label-takequiztitle h2" type="p"
+                                        variant="default:h2" caption="The plan you've been waiting for? That's"
+                                        name="label8"></wm-label>
+                                    <wm-label padding="unset" class="text-primary h2" type="p" name="label9_1"
+                                        variant="default:h2" caption=" Unlimited+"></wm-label>
+                                </wm-container>
+                            </wm-container>
+                            <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                class="app-container-default" variant="default" name="containerstepTwoList"
+                                clipcontent="false" padding="40px unset">
+                                <wm-list listclass="list-group justify-content-around list-card"
+                                    itemclass="list-group-item" template="true" template-name="Contact List"
+                                    itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-plans list-card"
+                                    datafield="All Fields" statehandler="none" name="getPlansPostApIList1"
+                                    dataset="bind:Variables.wsMonthlyPlans.dataSet.data" navigation="None"
+                                    direction="horizontal" variant="plans">
+                                    <wm-listtemplate layout="inline" name="listtemplate2">
+                                        <wm-container direction="column" alignment="middle-center" gap="4" width="hug"
+                                            name="container19" class="container-bg-white-lg app-container-default"
+                                            variant="default" padding="24px" wrap="false" clipcontent="false">
+                                            <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                                name="container20" clipcontent="false" class="app-container-default"
+                                                variant="default">
+                                                <wm-label padding="unset"
+                                                    caption="bind:Variables.wsMonthlyPlans.dataSet.data[$i].name"
+                                                    class="label-h6-bold text-primary" type="p" name="label10"
+                                                    variant="h6-bold"></wm-label>
+                                                <wm-anchor name="anchorWhyThisPlan"
+                                                    caption="bind:appLocale.TXT_Why_This_Plan" class="anchor-primary-h6"
+                                                    variant="primary-h6"></wm-anchor>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="bottom-left" gap="10" width="hug"
+                                                name="container21" class="app-container-default mb-4" variant="default"
+                                                clipcontent="false">
+                                                <wm-label padding="unset"
+                                                    caption="bind:Variables.wsMonthlyPlans.dataSet.data[$i].productOfferingPrice[$i].price.value | toCurrency: '$'"
+                                                    class="h1" type="p" name="priceLabel" variant="default:h1">
+                                                </wm-label>
+                                                <wm-label padding="unset"
+                                                    caption="bind:appLocale.LBL_Taxes_Fees_included"
+                                                    class="h6 text-muted" type="p" name="label13" variant="default:h6">
+                                                </wm-label>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                                name="container22"
+                                                class="container-radius-md app-container-default border mb-7"
+                                                variant="default" padding="20px" clipcontent="false">
+                                                <wm-container direction="column" alignment="top-left" gap="4"
+                                                    width="fill" name="container23" class="app-container-default"
+                                                    variant="default" wrap="false">
+                                                    <wm-label padding="unset" caption="validity" class="p" type="p"
+                                                        name="label14" variant="default:p"></wm-label>
+                                                    <wm-label padding="unset"
+                                                        caption="bind:convertMonthsToDays(Variables.wsMonthlyPlans.dataSet.data[$i].name)"
+                                                        class="p bold" type="p" variant="default:p" name="label15">
+                                                    </wm-label>
+                                                </wm-container>
+                                                <wm-container direction="column" alignment="top-left" gap="4"
+                                                    width="fill" class="app-container-default" variant="default"
+                                                    name="container24" wrap="false">
+                                                    <wm-label padding="unset" caption="DATA" class="p" type="p"
+                                                        variant="default:p" name="label16"></wm-label>
+                                                    <wm-label padding="unset" caption="Unlimited" class="p bold"
+                                                        type="p" variant="default:p" name="label17"></wm-label>
+                                                </wm-container>
+                                            </wm-container>
+                                            <wm-button class="btn-filled btn-secondary btn-block"
+                                                caption="bind:appLocale.BTN_Buy_Now" type="button" name="button5"
+                                                variant="filled:secondary"
+                                                on-click="button5Click($event, widget, item, currentItemWidgets)">
+                                            </wm-button>
+                                        </wm-container>
+                                    </wm-listtemplate>
+                                </wm-list>
+                            </wm-container>
+                        </wm-wizardstep>
+                        <wm-wizardaction name="wizardaction2" class="border-top">
+                            <wm-container class="app-wizard-actions-right app-container-default" name="container4"
+                                variant="default">
+                                <wm-button class="btn-filled btn-default" type="button" caption="bind:cancelbtnlabel()"
+                                    show="bind:cancelable()" on-click="button4Click($event, widget)" name="button4"
+                                    variant="filled:default"></wm-button>
+                                <wm-button class="btn-filled btn-primary" type="button" iconclass="wi wi-chevron-right"
+                                    iconposition="right" caption="bind:nextbtnlabel()" show="bind:hasNextStep()"
+                                    on-click="next()"
+                                    disabled="bind:disableNext() || !Widgets.stvTakeAQuizList1.selectedItemWidgets.button4.caption"
+                                    name="button6" variant="filled:primary"></wm-button>
+                                <wm-button class="btn-filled btn-primary" type="button" iconclass="wi wi-check"
+                                    caption="Go to Plans" show="bind:hasNoNextStep()"
+                                    on-click="Actions.goToPage_ShopPlans.invoke()" disabled="bind:disableDone()"
+                                    name="button7" variant="filled:primary"></wm-button>
+                            </wm-container>
+                        </wm-wizardaction>
+                    </wm-wizard>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+    <wm-container name="containerMiniCart"
+        show="bind:(App.Variables.wsGetCartByUserId.dataSet &amp;&amp; App.Variables.wsGetCartByUserId.dataSet.data[0]&amp;&amp; App.Variables.wsGetCartByUserId.dataSet.data[0].cartItem.length&gt;0)"
+        direction="column" gap="0" alignment="middle-left" width="fill" height="hug" class="container-bg-white bottom-0"
+        variant="bg-white" position="sticky" zindex="1" padding="24px 60px">
+        <wm-container name="partialContainer" content="PartialMiniCart" width="100%" clipcontent="false">
+            <wm-param name="toPageName" value="SelectPhone" type="string"></wm-param>
+        </wm-container>
+    </wm-container>
+</wm-page>

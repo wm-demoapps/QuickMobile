@@ -1,0 +1,94 @@
+<wm-partial name="partial1">
+    <wm-container name="payment_main_container" direction="column" gap="32" alignment="top-left" width="fill"
+        height="hug" class="container-bg-white" variant="bg-white">
+        <wm-container name="products_section" direction="column" gap="4" alignment="top-left" width="fill" height="hug"
+            class="container-bg-white" clipcontent="false">
+            <wm-list name="products_list" class="media-list list-myorders"
+                dataset="bind:Variables.paymentDataModel.dataSet.products" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                width="100%" variant="myorders" listclass="list-group " itemclass="list-group-item border-0"
+                template="true" template-name="Blank List" statehandler="URL" navigation="Basic" nodatamessage="">
+                <wm-listtemplate name="listtemplate1" layout="inline">
+                    <wm-container name="product_item_container" direction="row" gap="12" alignment="middle-right"
+                        width="fill" height="hug" class="container-bg-transparent" variant="bg-transparent"
+                        padding="unset 16px">
+                        <wm-picture name="product_image" picturesource="bind:Widgets.products_list.currentItem.image"
+                            alttext="Product Image" width="40" height="40" class="picture-app-picture img-rounded">
+                        </wm-picture>
+                        <wm-label name="product_name" caption="bind:Widgets.products_list.currentItem.name"
+                            class="label-h4-16-medium-black" width="100%" variant="h4-16-medium-black"></wm-label>
+                        <wm-container direction="row" alignment="bottom-right" gap="4" width="fill" name="container11"
+                            class="app-container-default" variant="default">
+                            <wm-label name="product_price"
+                                caption="bind:Widgets.products_list.currentItem.price | toCurrency: '$': '2'"
+                                class="label-default label-h4-16-medium-black" variant="h4-16-medium-black"></wm-label>
+                        </wm-container>
+                    </wm-container>
+                </wm-listtemplate>
+            </wm-list>
+        </wm-container>
+        <wm-container direction="column" alignment="top-left" gap="0" width="fill" name="container13_1"
+            variant="default" wrap="false" clipcontent="false">
+            <wm-container name="device_charges_section" direction="column" gap="16" alignment="top-left" width="fill"
+                height="fill" class="container-bg-F8F7FA rounded-bottom-0" variant="bg-F8F7FA" padding="24px 32px"
+                clipcontent="false">
+                <wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="container13"
+                    class="app-container-default" variant="default">
+                    <wm-label name="device_charges_heading" caption="ITEM CHARGES" class="label-h5-14-semi-584D71"
+                        variant="h5-14-semi-584D71"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container8"
+                    class="container-bg-transparent" variant="bg-transparent">
+                    <wm-list listclass="list-group" itemclass="list-group-item border-0" template="true"
+                        template-name="Blank List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                        class="media-list list-payment-device-charges panel-no-shadow" statehandler="URL"
+                        name="paymentDataModelList1" dataset="bind:Variables.paymentDataModel.dataSet.deviceCharges"
+                        navigation="Basic" variant="payment-device-charges" nodatamessage="">
+                        <wm-listtemplate layout="inline" name="listtemplate2">
+                            <wm-container direction="row" alignment="middle-left" gap="4" width="fill" name="List"
+                                class="container-bg-transparent" variant="bg-transparent" padding="12px unset"
+                                height="hug" clipcontent="false">
+                                <wm-container direction="row" gap="auto" alignment="center" width="fill" height="hug"
+                                    name="container10" class="container-bg-transparent" variant="bg-transparent">
+                                    <wm-label
+                                        caption="bind:Variables.paymentDataModel.dataSet.deviceCharges[$i].itemName"
+                                        class="label-h5-16-surface" name="label10" variant="h5-16-surface"></wm-label>
+                                    <wm-label
+                                        caption="bind:Variables.paymentDataModel.dataSet.deviceCharges[$i].itemPrice | toCurrency: '$': '2'"
+                                        class="label-secondary_medium_14px_regular" name="label11"
+                                        variant="secondary_medium_14px_regular"></wm-label>
+                                </wm-container>
+                            </wm-container>
+                        </wm-listtemplate>
+                    </wm-list>
+                </wm-container>
+                <wm-container name="total_charges_row" direction="row" gap="auto" alignment="center" width="fill"
+                    height="hug" class="container-bg-transparent" variant="bg-transparent">
+                    <wm-label name="total_charges_label" caption="Total Charges"
+                        class="label-h5-semibold text-secondary" variant="h5-semibold"></wm-label>
+                    <wm-label name="total_charges_value"
+                        caption="bind:Variables.paymentDataModel.dataSet.totalCharges | toCurrency: '$': '2'"
+                        class="label-h5-semibold text-secondary" variant="h5-semibold"></wm-label>
+                </wm-container>
+                <wm-container name="coupon_row" direction="row" gap="auto" alignment="center" width="fill" height="hug"
+                    class="container-bg-transparent" variant="bg-transparent">
+                    <wm-label name="coupon_label" caption="Coupon Applied" class="label-h5-semibold text-secondary"
+                        variant="h5-semibold"></wm-label>
+                    <wm-label name="coupon_value"
+                        caption="bind:Variables.paymentDataModel.dataSet.couponApplied | toCurrency: '$': '2'"
+                        class="label-h5-semibold text-secondary" variant="h5-semibold"></wm-label>
+                </wm-container>
+            </wm-container>
+            <wm-container name="total_payment_section" direction="row" gap="4" alignment="top-left" width="fill"
+                height="fill" class="container-bg-EBE9F0 p-6 rounded-top-0" variant="bg-EBE9F0"
+                padding="unset 26px unset 30px" clipcontent="false">
+                <wm-label name="total_payment_label" caption="Total Payment" class="label-h4-16-medium-black"
+                    variant="h4-16-medium-black" width="100%"></wm-label>
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container14"
+                    class="app-container-default" variant="default"></wm-container>
+                <wm-label name="total_payment_value"
+                    caption="bind:Variables.paymentDataModel.dataSet.totalPayment | toCurrency: '$': '2'" class="h3"
+                    variant="h3-18-584D71"></wm-label>
+            </wm-container>
+        </wm-container>
+    </wm-container>
+</wm-partial>

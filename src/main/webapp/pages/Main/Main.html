@@ -1,0 +1,50 @@
+<wm-page name="mainpage" pagetitle="Main">
+    <wm-left-panel columnwidth="2" name="leftpanel" content="leftnav" navtype="rail" navheight="full"></wm-left-panel>
+    <wm-content name="content">
+        <wm-header content="header" name="header" height="auto"></wm-header>
+        <wm-page-content columnwidth="10" name="mainContent">
+            <wm-button class="btn-filled btn-primary" caption="Button" type="button" margin="unset" name="button1"
+                variant="filled:primary" disabled="false"></wm-button>
+            <wm-popover popoverwidth="240" popoverheight="360" margin="unset 0.5em" name="popover1" class="popover-test"
+                variant="test"></wm-popover>
+            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container1"
+                class="app-container-default" variant="default"></wm-container>
+            <wm-composite name="composite1" captionposition="top">
+                <wm-nav type="pills" autoclose="outsideClick" name="nav1" class="nav-primary" variant="primary">
+                    <wm-nav-item name="nav_item1">
+                        <wm-anchor caption="Link 1" name="anchor1" variant="standard"></wm-anchor>
+                    </wm-nav-item>
+                    <wm-nav-item name="nav_item2">
+                        <wm-anchor caption="Link 2" name="anchor2" variant="standard"></wm-anchor>
+                    </wm-nav-item>
+                    <wm-nav-item name="nav_item3">
+                        <wm-anchor caption="Link 3" name="anchor3" variant="standard"></wm-anchor>
+                    </wm-nav-item>
+                </wm-nav>
+                <wm-label class="col-md-3 control-label p" notag="true" name="label2" variant="default:p"></wm-label>
+                <wm-container class="col-md-9 app-container-default" name="container2" variant="default">
+                    <wm-text name="text1" class="form-control app-textbox" variant="standard" required="true"
+                        arialabel="name"></wm-text>
+                </wm-container>
+            </wm-composite>
+            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container3"
+                class="container-bg-primary" variant="bg-primary" padding="10px">
+                <wm-nav type="pills" autoclose="outsideClick" name="nav2" class="nav-primary" variant="primary">
+                    <wm-nav-item name="nav_item4">
+                        <wm-anchor caption="Link 1" name="anchor4" variant="standard"></wm-anchor>
+                    </wm-nav-item>
+                    <wm-nav-item name="nav_item5">
+                        <wm-anchor caption="Link 2" name="anchor5" variant="standard"></wm-anchor>
+                    </wm-nav-item>
+                    <wm-nav-item name="nav_item6">
+                        <wm-anchor caption="Link 3" name="anchor6" variant="standard"></wm-anchor>
+                    </wm-nav-item>
+                </wm-nav>
+            </wm-container>
+            <wm-label padding="unset"
+                caption="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has sur"
+                class="p" type="p" name="label1" variant="default:p" width="30%"></wm-label>
+        </wm-page-content>
+        <wm-footer name="footer" content="footer"></wm-footer>
+    </wm-content>
+</wm-page>

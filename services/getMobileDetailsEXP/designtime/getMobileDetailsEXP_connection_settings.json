@@ -1,0 +1,35 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/mobileDeviceDetails/mobileDetails",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "modelName" : "iPhone 16",
+    "color" : "Black",
+    "gb" : "128GB"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Mon, 05 Jan 2026 08:57:46 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.ow5VhjS5" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=1058" ],
+      "ETag" : [ "\"042447a9c69b537c3230bde15d308de81\"" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":[{\"isBundle\":false,\"prodSpecCharValueUse\":[{\"name\":\"Color\",\"productSpecCharacteristicValue\":[{\"value\":\"Black\"}]}],\"productSpecification\":{\"productSpecCharacteristic\":[{\"minCardinality\":1,\"@baseType\":\"\",\"validFor\":{\"startDateTime\":\"\"},\"@type\":\"ProductSpecCharacteristic\",\"valueType\":\"string\",\"name\":\"Color\",\"isUnique\":true,\"productSpecCharacteristicValue\":[{\"isDefault\":true,\"valueType\":\"string\",\"value\":\"Black\"}],\"@schemaLocation\":\"\",\"extensible\":true,\"configurable\":true,\"maxCardinality\":1}],\"@type\":\"ProductSpecification\",\"name\":\"iPhone 16\",\"id\":\"iphone16-spec\",\"href\":\"\",\"brand\":\"Apple\"},\"lifecycleStatus\":\"Launched\",\"@type\":\"ProductOffering\",\"description\":\"Apple iPhone 16 with A17 chip, dual-camera system, and vibrant color options\",\"isSellable\":true,\"productOfferingPrice\":[{\"validFor\":{\"startDateTime\":\"2025-09-20T00:00:00Z\"},\"@type\":\"ProductOfferingPrice\",\"price\":{\"unit\":\"USD\",\"value\":799},\"name\":\"iPhone 16 Price 128GB\",\"priceType\":\"oneTime\",\"id\":\"iphone16-price-128gb\"}],\"attachment\":[{\"@referredType\":\"\",\"@type\":\"Attachment\",\"name\":\"brandlogo\",\"description\":\"Apple logo\",\"href\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/Popular%20brands/Apple.svg\",\"mimeType\":\"image/svg+xml\",\"id\":\"brandlogo\",\"url\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/Popular%20brands/Apple.svg\"}],\"name\":\"Apple iPhone 16-Black 128GB\",\"id\":\"apple-iphone-16-black-128gb\",\"href\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/AppleLogo.png\",\"category\":[{\"name\":\"Smartphones\",\"id\":\"smartphones\"}]}]}",
+    "convertedResponse" : null
+  }
+}

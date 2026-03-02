@@ -1,0 +1,36 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/getOrderByUserId/ordersDataWithImage",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "offset" : "0",
+    "limit" : "1",
+    "userId" : "ff55-hjy4",
+    "url" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/productorder"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Tue, 20 Jan 2026 14:28:15 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.QbuuESCD" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=2049" ],
+      "ETag" : [ "\"0b045b9dfd4feca0cdce9c0506786dd80\"" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":[{\"note\":[{\"date\":\"2019-04-30T08:13:59.509Z\",\"author\":\"Jean Pontus\",\"@type\":\"Note\",\"id\":\"1\",\"text\":\"This is a TMF product order illustration\"}],\"@type\":\"ProductOrder\",\"channel\":[{\"role\":\"Used channel for order capture\",\"@type\":\"RelatedChannel\",\"channel\":{\"@type\":\"ChannelRef\",\"name\":\"Online channel\",\"id\":\"1\"}}],\"description\":\"Product Order illustration sample\",\"externalId\":[{\"owner\":\"TMF\",\"externalIdentifierType\":\"POnumber\",\"@type\":\"ExternalIdentifier\",\"id\":\"456\"}],\"priority\":1,\"productOrderItem\":[{\"product\":{\"isBundle\":false,\"attchment\":[{\"@type\":\"AttachmentRefOrValue\",\"name\":\"planImage\",\"description\":\"PlanImage\",\"href\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/unlimitedPlan.png\",\"id\":\"planimage\",\"@referredType\":\"Attachment\",\"mimeType\":\"image/jpeg\",\"url\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/AirPods.png\"}],\"productSpecification\":{\"@type\":\"ProductSpecificationRef\",\"name\":\"Network\",\"id\":\"15gb-6m\",\"version\":\"1\"},\"@type\":\"Product\",\"productCharacteristic\":[{\"@type\":\"StringCharacteristic\",\"valueType\":\"string\",\"name\":\"Network\",\"id\":\"15gb-6m\",\"value\":\"5G Nationwide &amp; 4G LTE\"}]},\"quantity\":1,\"productOffering\":{\"@type\":\"ProductOfferingRef\",\"name\":\"15GB-6month\",\"id\":\"15gb-6m\"},\"@type\":\"ProductOrderItem\",\"action\":\"add\",\"itemPrice\":[{\"@type\":\"OrderPrice\",\"price\":{\"taxRate\":0,\"@type\":\"Price\",\"taxIncludedAmount\":{\"unit\":\"USD\",\"value\":150},\"dutyFreeAmount\":{\"unit\":\"USD\",\"value\":150}},\"name\":\"5GB-3month\",\"priceType\":\"One-time\",\"description\":\"Access Fee\"}],\"payment\":[{\"@referredType\":\"CashPayment\",\"@type\":\"PaymentRef\",\"name\":\"Cash payment for access fee\",\"id\":\"2365\",\"href\":\"https://host:port/paymentManagement/v5/cashPayment/2365\"}],\"id\":\"\"}],\"relatedParty\":[{\"partyOrPartyRole\":{\"@referredType\":\"Individual\",\"@type\":\"PartyRef\",\"name\":\"Joe Doe\",\"id\":\"456-dd-df45\",\"href\":\"https://host:port/partyManagement/v5/individual/456-dd-df45\"},\"role\":\"Seller\",\"@type\":\"RelatedPartyRefOrPartyRoleRef\"}],\"requestedStartDate\":\"2026-01-02T06:37:09.057872547Z\",\"payment\":[],\"id\":\"93712200\",\"href\":\"https://host:port/productOrderingManagement/v5/productOrder/93712200\",\"state\":\"complete\",\"category\":\"B2C product order\",\"requestedCompletionDate\":\"2026-01-04T06:37:09.057919499Z\"}]}",
+    "convertedResponse" : null
+  }
+}

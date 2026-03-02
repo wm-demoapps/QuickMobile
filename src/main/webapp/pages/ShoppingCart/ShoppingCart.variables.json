@@ -1,0 +1,392 @@
+{
+  "getPlansServiceVar" : {
+    "_id" : "wm-getPlansServiceVar-wm.ServiceVariable-1769077660563",
+    "name" : "getPlansServiceVar",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "Content-Type",
+      "value" : [ "application/json" ],
+      "type" : "string"
+    }, {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\"referedProducts\": \"plans\", \"noMonths\": 1, \"noOfCharsOnCategory\": 2, \"productIcon\": \"\", \"categoryIcons\": [], \"categoriesToShow\": \"\", \"requiredFeilds\": \"id,name,productOfferingPrice,prodSpecCharValueUse,href,icon\", \"nonRequiredFeilds\": \"\"}",
+      "type" : "getPlansPostApI.RootRequest"
+    }, {
+      "target" : "RequestBody.noMonths",
+      "value" : "bind:0"
+    } ],
+    "type" : "getPlansPostApI.RootResponse",
+    "service" : "getPlansPostApI",
+    "operation" : "invoke",
+    "operationId" : "getPlansPostApI_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getPlansPostApI",
+    "spinnerContext" : "page"
+  },
+  "phonePlansData" : {
+    "_id" : "wm-phonePlansData-wm.Variable-1767585140933",
+    "name" : "phonePlansData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "id" : "",
+      "name" : "",
+      "image" : "",
+      "price" : 1,
+      "quantity" : 1,
+      "type" : ""
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvBrands" : {
+    "_id" : "wm-stvBrands-wm.Variable-1767689451371",
+    "name" : "stvBrands",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "brandimage" : "",
+      "brandName" : ""
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvDeviceChargesList" : {
+    "_id" : "wm-stvDeviceChargesList-wm.Variable-1767583280836",
+    "name" : "stvDeviceChargesList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvDevicePlansList" : {
+    "_id" : "wm-stvDevicePlansList-wm.Variable-1767948469390",
+    "name" : "stvDevicePlansList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "stvOneTimeChargesList" : {
+    "_id" : "wm-stvOneTimeChargesList-wm.Variable-1767584216706",
+    "name" : "stvOneTimeChargesList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvPlanChargesList" : {
+    "_id" : "wm-stvPlanChargesList-wm.Variable-1767607924865",
+    "name" : "stvPlanChargesList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "label" : "",
+      "value" : ""
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvRecommendedPlan" : {
+    "_id" : "wm-stvRecommendedPlan-wm.Variable-1767776471571",
+    "name" : "stvRecommendedPlan",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "name" : "Unlimited",
+      "cartid" : "",
+      "price" : 20,
+      "image" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Cart_plan_icon.svg",
+      "type" : "plan"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvShoppingCartList" : {
+    "_id" : "wm-stvShoppingCartList-wm.Variable-1767950496904",
+    "name" : "stvShoppingCartList",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "stvSimTypes" : {
+    "_id" : "wm-stvSimTypes-wm.Variable-1767772763490",
+    "name" : "stvSimTypes",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "Physical Sim",
+      "Value" : "Physical Sim"
+    }, {
+      "name" : "e-Sim",
+      "Value" : "eSim"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "sv_updateCart" : {
+    "_id" : "wm-sv_updateCart-wm.ServiceVariable-1768979191357",
+    "name" : "sv_updateCart",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "shoppingCartId",
+      "value" : "bind:App.Variables.stvShoppingCartID.dataSet.dataValue",
+      "type" : "string"
+    } ],
+    "type" : "updateCartById.RootResponse",
+    "service" : "updateCartById",
+    "operation" : "invoke",
+    "operationId" : "updateCartById_invoke",
+    "operationType" : "put",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "sv_updateCartonSuccess(variable, data)",
+    "onError" : "sv_updateCartonError(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "controller" : "updateCartById",
+    "spinnerContext" : "page"
+  },
+  "wsChechIMEINumber" : {
+    "_id" : "wm-wsChechIMEINumber-wm.ServiceVariable-1767729367379",
+    "name" : "wsChechIMEINumber",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\n    \"serviceQualificationItem\": [\n        {\n            \"@type\": \"ServiceQualificationItem\",\n            \"service\": {\n                \"supportingResource\": [\n                    {\n                       \n                        \"name\": \"IMEI\",\n                        \"value\": \"845644884545454\"\n                    }\n                ],\n                \"serviceSpecification\": {\n                    \"name\": \"Wireless Mobile\",\n                    \"@type\": \"ServiceSpecification\"\n                },\n                \"@type\": \"Service\"\n            }\n        }\n    ]\n}",
+      "type" : "checkIMEINumber.RootRequest"
+    }, {
+      "target" : "RequestBody.serviceQualificationItem.service.supportingResource.value",
+      "value" : "bind:Widgets.imeiNumber.datavalue",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "checkIMEINumber.RootResponse",
+    "service" : "checkIMEINumber",
+    "operation" : "invoke",
+    "operationId" : "checkIMEINumber_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsChechIMEINumberonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsChechIMEINumberonSuccess(variable, data, options)",
+    "onError" : "wsChechIMEINumberonError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "checkIMEINumber",
+    "spinnerContext" : "page"
+  },
+  "wsChechIMEINumberOwnPhone" : {
+    "_id" : "wm-wsChechIMEINumberOwnPhone-wm.ServiceVariable-1769086685380",
+    "name" : "wsChechIMEINumberOwnPhone",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\n    \"serviceQualificationItem\": [\n        {\n            \"@type\": \"ServiceQualificationItem\",\n            \"service\": {\n                \"supportingResource\": [\n                    {\n                       \n                        \"name\": \"IMEI\",\n                        \"value\": \"845644884545454\"\n                    }\n                ],\n                \"serviceSpecification\": {\n                    \"name\": \"Wireless Mobile\",\n                    \"@type\": \"ServiceSpecification\"\n                },\n                \"@type\": \"Service\"\n            }\n        }\n    ]\n}",
+      "type" : "checkIMEINumber.RootRequest"
+    }, {
+      "target" : "RequestBody.serviceQualificationItem.service.supportingResource.value",
+      "value" : "bind:Widgets.imeiNumber.datavalue",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "checkIMEINumber.RootResponse",
+    "service" : "checkIMEINumber",
+    "operation" : "invoke",
+    "operationId" : "checkIMEINumber_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsChechIMEINumberOwnPhoneonSuccess(variable, data, options)",
+    "onError" : "wsChechIMEINumberOwnPhoneonError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "checkIMEINumber",
+    "spinnerContext" : "page"
+  },
+  "wsChechMobileNumber" : {
+    "_id" : "wm-wsChechMobileNumber-wm.ServiceVariable-1767729774478",
+    "name" : "wsChechMobileNumber",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\n    \"serviceQualificationItem\": [\n        {\n            \"@type\": \"ServiceQualificationItem\",\n            \"service\": {\n                \"supportingResource\": [\n                    {\n                       \n                        \"name\": \"IMEI\",\n                        \"value\": \"845644884545454\"\n                    }\n                ],\n                \"serviceSpecification\": {\n                    \"name\": \"Wireless Mobile\",\n                    \"@type\": \"ServiceSpecification\"\n                },\n                \"@type\": \"Service\"\n            }\n        }\n    ]\n}",
+      "type" : "checkIMEINumber.RootRequest"
+    }, {
+      "target" : "RequestBody.serviceQualificationItem.service.supportingResource.value",
+      "value" : "bind:Widgets.textIMEi.datavalue",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "checkIMEINumber.RootResponse",
+    "service" : "checkIMEINumber",
+    "operation" : "invoke",
+    "operationId" : "checkIMEINumber_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsChechMobileNumberonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsChechMobileNumberonSuccess(variable, data, options)",
+    "onError" : "wsChechMobileNumberonError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "checkIMEINumber",
+    "spinnerContext" : "page"
+  },
+  "wsGetBrands" : {
+    "_id" : "wm-wsGetBrands-wm.ServiceVariable-1767600652748",
+    "name" : "wsGetBrands",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "brands",
+      "value" : "brands",
+      "type" : "string"
+    } ],
+    "type" : "getBrands.RootResponse",
+    "service" : "getBrands",
+    "operation" : "invoke",
+    "operationId" : "getBrands_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsGetBrandsonSuccess(variable, data, options)",
+    "onError" : "wsGetBrandsonError(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getBrands",
+    "spinnerContext" : "page"
+  },
+  "wsGetCartByUserId" : {
+    "_id" : "wm-wsGetCartByUserId-wm.ServiceVariable-1767879990051",
+    "name" : "wsGetCartByUserId",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "userId",
+      "value" : "bind:getUserInfo().id",
+      "type" : "string"
+    }, {
+      "target" : "url",
+      "value" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/shoppingcartcrud",
+      "type" : "string"
+    } ],
+    "type" : "getCartByUserId.RootResponse",
+    "service" : "getCartByUserId",
+    "operation" : "invoke",
+    "operationId" : "getCartByUserId_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsGetCartByUserIdonSuccess(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getCartByUserId",
+    "spinnerContext" : "page",
+    "spinnerMessage" : "Loading..."
+  },
+  "wsGetMobilesByBrand" : {
+    "_id" : "wm-wsGetMobilesByBrand-wm.ServiceVariable-1767600831166",
+    "name" : "wsGetMobilesByBrand",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "brandName",
+      "value" : "bind:Widgets.select2.displayValue",
+      "type" : "string"
+    } ],
+    "type" : "getMobilesByBrands.RootResponse",
+    "service" : "getMobilesByBrands",
+    "operation" : "invoke",
+    "operationId" : "getMobilesByBrands_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsGetMobilesByBrandonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsGetMobilesByBrandonSuccess(variable, data, options)",
+    "onError" : "wsGetMobilesByBrandonError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getMobilesByBrands",
+    "spinnerContext" : "page"
+  }
+}

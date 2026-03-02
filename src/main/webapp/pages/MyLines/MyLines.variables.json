@@ -1,0 +1,278 @@
+{
+  "activeLines" : {
+    "_id" : "wm-activeLines-wm.Variable-1769144736278",
+    "name" : "activeLines",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "id" : 1,
+      "name" : "John Doe",
+      "planType" : "Unlimited",
+      "isPrimary" : true,
+      "simType" : "eSIM",
+      "avatar" : "QM",
+      "avatarLabel" : "Unlimited"
+    }, {
+      "id" : 2,
+      "name" : "Sara Doe",
+      "planType" : "Lite",
+      "isPrimary" : false,
+      "simType" : "eSIM",
+      "avatar" : "QM",
+      "avatarLabel" : "Lite"
+    }, {
+      "id" : 3,
+      "name" : "Mickey Doe",
+      "planType" : "Unlimited",
+      "isPrimary" : true,
+      "simType" : "Physical SIM",
+      "avatar" : "QM",
+      "avatarLabel" : "Unlimited"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "DBCGetUserSimOrders" : {
+    "_id" : "wm-DBCGetUserSimOrders-wm.LiveVariable-1769151200440",
+    "name" : "DBCGetUserSimOrders",
+    "owner" : "Page",
+    "category" : "wm.LiveVariable",
+    "dataBinding" : [ ],
+    "operation" : "read",
+    "dataSet" : [ ],
+    "type" : "UserSimOrders",
+    "isList" : false,
+    "saveInPhonegap" : false,
+    "maxResults" : 20,
+    "designMaxResults" : 10,
+    "onSuccess" : "DBCGetUserSimOrdersonSuccess(variable, data, options)",
+    "inFlightBehavior" : "executeLast",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "transformationRequired" : false,
+    "liveSource" : "quickmobile",
+    "ignoreCase" : true,
+    "matchMode" : "startignorecase",
+    "propertiesMap" : {
+      "columns" : [ {
+        "fieldName" : "id",
+        "type" : "long",
+        "fullyQualifiedType" : "long",
+        "columnName" : "id",
+        "isPrimaryKey" : true,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 19,
+        "generator" : "identity",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "userid",
+        "type" : "long",
+        "fullyQualifiedType" : "long",
+        "columnName" : "userid",
+        "isPrimaryKey" : false,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 19,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderid",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "orderid",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "simtype",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "simtype",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "portingcheck",
+        "type" : "boolean",
+        "fullyQualifiedType" : "boolean",
+        "columnName" : "portingcheck",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 1,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderdate",
+        "type" : "timestamp",
+        "fullyQualifiedType" : "timestamp",
+        "columnName" : "orderdate",
+        "isPrimaryKey" : false,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "username",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "username",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 100,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderstatus",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "orderstatus",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "planimage",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "planimage",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 255,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "plantype",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "plantype",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      } ],
+      "entityName" : "UserSimOrders",
+      "fullyQualifiedName" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.UserSimOrders",
+      "tableType" : "TABLE",
+      "primaryFields" : [ "id" ]
+    },
+    "spinnerContext" : "page",
+    "tableName" : "userSimOrders",
+    "tableType" : "TABLE",
+    "properties" : [ ],
+    "relatedTables" : [ ],
+    "filterFields" : { },
+    "filterExpressions" : {
+      "condition" : "AND",
+      "rules" : [ {
+        "target" : "orderstatus",
+        "type" : "string",
+        "matchMode" : "anywhereignorecase",
+        "value" : "bind:'delivered'",
+        "required" : false,
+        "secondvalue" : "",
+        "isFirst" : true
+      }, {
+        "target" : "userid",
+        "type" : "long",
+        "matchMode" : "exact",
+        "value" : "bind:Variables.loggedInUser.dataSet.id",
+        "required" : false,
+        "secondvalue" : "",
+        "isFirst" : true
+      } ]
+    },
+    "package" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.UserSimOrders"
+  },
+  "inactiveLines" : {
+    "_id" : "wm-inactiveLines-wm.Variable-1769144740680",
+    "name" : "inactiveLines",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "id" : 4,
+      "name" : "John Doe",
+      "planType" : "Unlimited",
+      "isPrimary" : true,
+      "simType" : "eSIM",
+      "avatar" : "QM",
+      "avatarLabel" : "Unlimited"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "linesData" : {
+    "_id" : "wm-linesData-wm.Variable-1769144679255",
+    "name" : "linesData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "activeLines" : [ {
+        "id" : 1,
+        "name" : "John Doe",
+        "planType" : "Unlimited",
+        "isPrimary" : true,
+        "simType" : "eSIM",
+        "avatar" : "QM",
+        "avatarLabel" : "Unlimited"
+      }, {
+        "id" : 2,
+        "name" : "Sara Doe",
+        "planType" : "Lite",
+        "isPrimary" : false,
+        "simType" : "eSIM",
+        "avatar" : "QM",
+        "avatarLabel" : "Lite"
+      }, {
+        "id" : 3,
+        "name" : "Mickey Doe",
+        "planType" : "Unlimited",
+        "isPrimary" : true,
+        "simType" : "Physical SIM",
+        "avatar" : "QM",
+        "avatarLabel" : "Unlimited"
+      } ],
+      "inactiveLines" : [ {
+        "id" : 4,
+        "name" : "John Doe",
+        "planType" : "Unlimited",
+        "isPrimary" : true,
+        "simType" : "eSIM",
+        "avatar" : "QM",
+        "avatarLabel" : "Unlimited"
+      } ]
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false
+  }
+}

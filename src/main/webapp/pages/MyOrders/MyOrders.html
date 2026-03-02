@@ -1,0 +1,174 @@
+<wm-page name="page" pagetitle="My Orders">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="column" alignment="top-center" gap="4" width="fill" name="container24"
+                variant="custom:page-bg" wrap="false" clipcontent="false" class="container-page-bg"
+                padding="12px unset 80px unset" height="fill">
+                <wm-container direction="column" alignment="top-left" gap="18" name="container25_1"
+                    variant="custom:bg-transparent" wrap="false" clipcontent="false"
+                    class="container-bg-transparent col-lg-10 col-md-12 col-xs-12">
+                    <wm-breadcrumb dataset="bind:Variables.myAccountBreadCamp.dataSet" class="attribute-based"
+                        name="breadcrumb1" itemid="id" itemlabel="label" itemlink="link"></wm-breadcrumb>
+                    <wm-container direction="row" alignment="top-left" gap="18" width="fill" name="container25"
+                        class="container-bg-transparent" variant="bg-transparent" padding="unset 48px">
+                        <wm-label padding="unset" caption="My Account" class="h2" type="p" name="label1"
+                            variant="default:h2"></wm-label>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" name="container5" variant="custom:myprofile"
+                    clipcontent="false" class="col-lg-10 col-md-12 col-xs-12 rounded-3 container-myprofile">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="20%" name="container6"
+                        class="container-bg-transparent d-block border-end" variant="custom:bg-transparent"
+                        content="MyProfileLeftNav" clipcontent="false" height="fill" padding="32px 24px 32px 32px">
+                    </wm-container>
+                    <wm-container direction="column" alignment="top-left" gap="4" width="80%" name="container7"
+                        class="app-container-default" variant="default" height="fill" clipcontent="false" wrap="false"
+                        padding="32px">
+                        <wm-label padding="unset" caption="My Orders" class="label-h2-bold" type="p" name="label18"
+                            variant="h2-bold"></wm-label>
+                        <wm-list listclass="list-group" itemclass="list-group-item border-0 " template="true"
+                            template-name="Text with Avatar List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                            class="media-list list-myorders panel-no-shadow" statehandler="URL" name="ordersDataList1"
+                            dataset="bind:Variables.ordersData.dataSet" navigation="On-Demand" variant="myorders"
+                            nodatamessage="" pagesize="4">
+                            <wm-listtemplate layout="inline" name="listtemplate1">
+                                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="List"
+                                    class="container-bg-transparent" variant="bg-transparent" height="fill"
+                                    clipcontent="false">
+                                    <wm-container direction="row" alignment="middle-center" gap="4" width="112px"
+                                        name="container23" class="app-container-default" variant="default"
+                                        height="112px" clipcontent="false" overflow="No scrolling">
+                                        <wm-picture resizemode="contain" class="img-circle img-thumbnail p-4 border-0"
+                                            variant="thumbnail" width="112px" height="112px"
+                                            picturesource="bind:Variables.ordersData.dataSet[$i].productImage"
+                                            name="Picture"></wm-picture>
+                                    </wm-container>
+                                    <wm-container direction="column" alignment="middle-left" gap="4" width="hug"
+                                        wrap="false" class="app-container-default" variant="default" name="text"
+                                        height="fill" padding="unset 10px 8px 10px" clipcontent="false">
+                                        <wm-label padding="unset"
+                                            caption="bind:Variables.ordersData.dataSet[$i].productName"
+                                            class="label-h4-16-bold-black" type="p" variant="h4-16-bold-black"
+                                            show="true" required="required" name="Title"></wm-label>
+                                        <wm-container direction="row" alignment="middle-center" gap="30" width="fill"
+                                            name="container8" class="app-container-default" variant="default"
+                                            padding="2px unset unset unset">
+                                            <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                                name="container9" class="app-container-default border-end"
+                                                variant="default" wrap="false" clipcontent="false">
+                                                <wm-label padding="unset" caption="ORDER ID" class="label-h6-12-muted"
+                                                    type="p" name="label3" variant="h6-12-muted"></wm-label>
+                                                <wm-label name="label4"
+                                                    caption="bind:Variables.ordersData.dataSet[$i].orderId"
+                                                    class="label-h5-14-medium-black" variant="h5-14-medium-black">
+                                                </wm-label>
+                                            </wm-container>
+                                            <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                                name="container10" class="app-container-default border-end"
+                                                variant="default" wrap="false" clipcontent="false">
+                                                <wm-label padding="unset" caption="ORDERED DATE"
+                                                    class="label-h6-12-muted" type="p" name="label5"
+                                                    variant="h6-12-muted"></wm-label>
+                                                <wm-label name="label6"
+                                                    caption="bind:(Variables.ordersData.dataSet[$i].orderedDate )"
+                                                    class="label-h5-14-medium-black" variant="h5-14-medium-black">
+                                                </wm-label>
+                                            </wm-container>
+                                            <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                                name="container11" class="app-container-default" variant="default"
+                                                wrap="false" clipcontent="false">
+                                                <wm-label padding="unset" caption="PRICE" class="label-h6-12-muted"
+                                                    type="p" name="label7" variant="h6-12-muted"></wm-label>
+                                                <wm-label name="label8"
+                                                    caption="bind:Variables.ordersData.dataSet[$i].price"
+                                                    class="label-h5-14-medium-black" variant="h5-14-medium-black">
+                                                </wm-label>
+                                            </wm-container>
+                                        </wm-container>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="middle-center" gap="4" width="hug"
+                                        name="icon" class="app-container-default" variant="default" height="fill"
+                                        clipcontent="false" overflow="No scrolling">
+                                        <wm-button class="btn-btn-border-plans" caption="Track your Order" type="button"
+                                            name="button1" variant="btn-border-plans"
+                                            on-click="button1Click($event, widget, item, currentItemWidgets)">
+                                        </wm-button>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-listtemplate>
+                        </wm-list>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+    <wm-dialog name="trackOrderDialog" title="Track Order" closable="true" class="modal-dialog modal-sm"
+        variant="default:sm">
+        <wm-container name="dialogContent" direction="column" gap="16" alignment="top-left" width="fill" height="hug"
+            class="container-bg-white" variant="bg-white">
+            <wm-container name="orderIdSection" direction="row" gap="auto" alignment="end" width="fill" height="hug"
+                padding="unset unset 16px unset">
+                <wm-container name="orderIdLeft" direction="column" gap="8" alignment="top-left" width="hug"
+                    height="hug">
+                    <wm-label name="orderIdLabel" caption="Order ID"
+                        class="label-label-12-semibold  label-label-12-semibold" variant="label-12-semibold"></wm-label>
+                    <wm-label name="orderIdValue" caption="bind:Variables.trackOrderData.dataSet.orderId"
+                        class="label-h4-16-semibold-primary text-muted" variant="h4-16-semibold-primary"></wm-label>
+                </wm-container>
+                <wm-button name="refreshButton" caption="Refresh" iconclass="wi wi-refresh" class="btn-btn-border-plans"
+                    variant="btn-border-plans"></wm-button>
+            </wm-container>
+            <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container28"
+                variant="bg-primary-container" wrap="false" clipcontent="false"
+                class="container-bg-primary-container rounded-2" padding="16px">
+                <wm-container name="deliveryInfoSection" direction="row" gap="auto" alignment="center" width="fill"
+                    height="hug" class="app-container-default" variant="default">
+                    <wm-container name="deliveryEstimated" direction="column" gap="4" alignment="top-left" width="hug"
+                        height="hug">
+                        <wm-label name="estimatedLabel" caption="Estimated Delivery" class="label-h6-white"
+                            variant="h6-white"></wm-label>
+                        <wm-label name="estimatedValue"
+                            caption="bind:(Variables.trackOrderData.dataSet.estimatedDelivery | toDate: 'EEE MMM, dd yyyy- hh: mm a')"
+                            class="label-h6-white bold" variant="h6-white"></wm-label>
+                    </wm-container>
+                    <wm-container name="deliveryUpdated" direction="column" gap="4" alignment="top-right" width="hug"
+                        height="hug">
+                        <wm-label name="updatedValue"
+                            caption="bind:'Updated '+(Variables.trackOrderData.dataSet.updatedTime | toDate: 'EEE MMM, dd yyyy- hh: mm a')"
+                            class="label-h6-white" variant="h6-white"></wm-label>
+                    </wm-container>
+                </wm-container>
+                <wm-container name="progressSection" direction="column" gap="8" alignment="top-center" width="fill"
+                    height="hug" class="container-bg-transparent" variant="bg-transparent"
+                    padding="unset unset 24px unset">
+                    <wm-progress-bar name="shippingProgress" datavalue="50" minvalue="0" maxvalue="100"
+                        captionplacement="hidden" variant="filled:success" width="100%"
+                        class="app-progress progress-bar-success"></wm-progress-bar>
+                    <wm-label name="statusLabel" caption="bind:Variables.trackOrderData.dataSet.status" class="h6"
+                        variant="default:h6"></wm-label>
+                </wm-container>
+            </wm-container>
+            <wm-container name="productSection" direction="row" gap="12" alignment="middle-left" width="fill"
+                height="hug" class="container-bg-white-md container-bg-F8F7FA" padding="20px" variant="bg-F8F7FA">
+                <wm-picture name="productImage" picturesource="bind:Variables.trackOrderData.dataSet.productImage"
+                    width="40px" height="40px" class="app-picture img-rounded" alttext="Product image"></wm-picture>
+                <wm-container name="productDetails" direction="column" gap="4" alignment="top-left" width="fill"
+                    height="hug" clipcontent="false">
+                    <wm-label name="productName" caption="bind:Variables.trackOrderData.dataSet.productName"
+                        class="label-h4-16-medium-black" variant="h4-16-medium-black"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container31"
+                    class="app-container-default" variant="default"></wm-container>
+                <wm-label name="productPrice" caption="bind:Variables.trackOrderData.dataSet.price"
+                    class="label-h4-16-bold-black" variant="h4-16-bold-black"></wm-label>
+            </wm-container>
+            <wm-container name="dialogFooter" direction="row" gap="auto" alignment="center" width="fill" height="hug"
+                padding="20px">
+                <wm-button name="okayButton" caption="Okay" class="btn-filled btn-primary " width="100%"
+                    on-click="Widgets.trackOrderDialog.close()" variant="text:primary"></wm-button>
+            </wm-container>
+        </wm-container>
+    </wm-dialog>
+</wm-page>

@@ -1,0 +1,393 @@
+{
+  "nav" : {
+    "mapping" : {
+      "item" : {
+        "margin" : {
+          "value" : "{space.0.value}"
+        },
+        "padding" : {
+          "value" : "{space.2.value}"
+        }
+      },
+      "padding" : {
+        "value" : "{space.0.value}"
+      },
+      "states" : {
+        "active" : {
+          "item" : {
+            "background" : {
+              "value" : "{color.surface.@.value}"
+            }
+          }
+        },
+        "hover" : {
+          "item" : {
+            "background" : {
+              "value" : "{color.surface.container.low.@.value}"
+            }
+          }
+        },
+        "focus" : {
+          "item" : {
+            "background" : {
+              "value" : "{color.transparent.value}"
+            }
+          }
+        }
+      },
+      "border" : {
+        "radius" : {
+          "value" : "{radius.xs.value}"
+        }
+      }
+    },
+    "appearances" : {
+      "primary" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.transparent.value}"
+          },
+          "margin" : {
+            "value" : "{space.1.value}"
+          },
+          "padding" : {
+            "value" : "{space.2.value}"
+          },
+          "border" : {
+            "radius" : {
+              "value" : "{radius.xs.value}"
+            },
+            "width" : {
+              "value" : "{border.width.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "color" : {
+              "value" : "{color.inherit.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          },
+          "item" : {
+            "background" : {
+              "value" : "{color.error.container.@.value}"
+            },
+            "margin" : {
+              "value" : "{space.0.value}"
+            },
+            "padding" : {
+              "value" : "{space.2.value}"
+            },
+            "border" : {
+              "radius" : {
+                "value" : "{radius.none.value}"
+              },
+              "width" : {
+                "value" : "{border.width.0.value}"
+              },
+              "style" : {
+                "value" : "{border.style.base.value}"
+              },
+              "color" : {
+                "value" : "{color.inherit.value}"
+              }
+            },
+            "shadow" : {
+              "value" : "{elevation.shadow.none.value}"
+            },
+            "caret" : {
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            }
+          },
+          "states" : {
+            "active" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.surface.@.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  }
+                }
+              }
+            },
+            "hover" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.surface.container.low.@.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  }
+                }
+              }
+            },
+            "focus" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.transparent.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "MyProfile" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "border" : {
+            "radius" : {
+              "value" : "{radius.sm.value}"
+            },
+            "width" : {
+              "value" : "{border.width.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "color" : {
+              "value" : "{color.inherit.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          },
+          "item" : {
+            "background" : {
+              "value" : "{color.transparent.value}"
+            },
+            "margin" : {
+              "value" : "{space.0.value} {space.0.value} {space.2.value} {space.0.value}"
+            },
+            "padding" : {
+              "value" : "{space.2.value}"
+            },
+            "border" : {
+              "radius" : {
+                "value" : "{radius.none.value}"
+              },
+              "width" : {
+                "value" : "{border.width.0.value}"
+              },
+              "style" : {
+                "value" : "{border.style.base.value}"
+              },
+              "color" : {
+                "value" : "{color.inherit.value}"
+              }
+            },
+            "shadow" : {
+              "value" : "{elevation.shadow.none.value}"
+            },
+            "caret" : {
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            }
+          },
+          "states" : {
+            "active" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.primary.container.@.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  },
+                  "radius" : {
+                    "value" : "{radius.circle.value}"
+                  }
+                }
+              },
+              "background" : {
+                "value" : "{color.primary.container.@.value}"
+              },
+              "border" : {
+                "width" : {
+                  "value" : "{radius.circle.value}"
+                },
+                "color" : {
+                  "value" : "{color.on-secondary.fixed.variant.value}"
+                }
+              }
+            },
+            "hover" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.primary.container.@.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  }
+                }
+              },
+              "border" : {
+                "radius" : {
+                  "value" : "{radius.sm.value}"
+                }
+              },
+              "background" : {
+                "value" : "{color.primary.container.@.value}"
+              }
+            },
+            "focus" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.info.@.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  }
+                }
+              },
+              "background" : {
+                "value" : "{color.info.@.value}"
+              },
+              "border" : {
+                "color" : {
+                  "value" : "{color.info.@.value}"
+                }
+              }
+            }
+          }
+        }
+      },
+      "header" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.@.value}"
+          },
+          "margin" : {
+            "value" : "{space.0.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "border" : {
+            "radius" : {
+              "value" : "{radius.xs.value}"
+            },
+            "width" : {
+              "value" : "{border.width.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "color" : {
+              "value" : "{color.inherit.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          },
+          "item" : {
+            "background" : {
+              "value" : "{color.transparent.value}"
+            },
+            "margin" : {
+              "value" : "{space.0.value}"
+            },
+            "padding" : {
+              "value" : "{space.2.value}"
+            },
+            "border" : {
+              "radius" : {
+                "value" : "{radius.none.value}"
+              },
+              "width" : {
+                "value" : "{border.width.0.value}"
+              },
+              "style" : {
+                "value" : "{border.style.base.value}"
+              },
+              "color" : {
+                "value" : "{color.inherit.value}"
+              }
+            },
+            "shadow" : {
+              "value" : "{elevation.shadow.none.value}"
+            },
+            "caret" : {
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            }
+          },
+          "states" : {
+            "active" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.surface.@.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  }
+                }
+              }
+            },
+            "hover" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.surface.container.low.@.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  }
+                }
+              }
+            },
+            "focus" : {
+              "item" : {
+                "background" : {
+                  "value" : "{color.transparent.value}"
+                },
+                "border" : {
+                  "color" : {
+                    "value" : "{color.outline.variant.value}"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "primary" : {
+          "source" : "user"
+        },
+        "MyProfile" : {
+          "source" : "user"
+        },
+        "header" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

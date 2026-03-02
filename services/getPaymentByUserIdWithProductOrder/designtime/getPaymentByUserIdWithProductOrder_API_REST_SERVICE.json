@@ -1,0 +1,761 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "b2016111-3be7-4d4e-856c-65dc04ca656f",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "quickmobileservices-develop.onwavemaker.com",
+  "basePath" : "",
+  "tags" : [ {
+    "name" : "getPaymentByUserIdWithProductOrder"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/getPaymentByUserIdWithProductOrder/getPaymentUserId/paymentssDataWithImages" : {
+      "get" : {
+        "tags" : [ "getPaymentByUserIdWithProductOrder" ],
+        "operationId" : "getPaymentByUserIdWithProductOrder_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "offset",
+          "in" : "query",
+          "description" : "offset",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "name" : "limit",
+          "in" : "query",
+          "description" : "limit",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "name" : "userId",
+          "in" : "query",
+          "description" : "userId",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "name" : "url",
+          "in" : "query",
+          "description" : "url",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/getPaymentByUserIdWithProductOrder/getPaymentUserId",
+      "x-WM-TAG" : "getPaymentByUserIdWithProductOrder",
+      "x-WM-RELATIVE_PATH" : "/paymentssDataWithImages",
+      "x-WM-COMPLETE_PATH" : "${rest.getPaymentByUserIdWithProductOrder.scheme}://${rest.getPaymentByUserIdWithProductOrder.host}${rest.getPaymentByUserIdWithProductOrder.basepath}/getPaymentUserId/paymentssDataWithImages"
+    }
+  },
+  "definitions" : {
+    "Response.taxAmount" : {
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.taxAmount",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.attchmentEntryItem" : {
+      "required" : [ "@type", "description", "href", "id", "mimeType", "name", "url" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "mimeType" : {
+          "type" : "string"
+        },
+        "url" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.attchmentEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.productOrderItemEntryItem" : {
+      "required" : [ "@type", "action", "id", "itemPrice", "payment", "product", "productOffering", "quantity" ],
+      "properties" : {
+        "product" : {
+          "$ref" : "#/definitions/Response.product"
+        },
+        "quantity" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "productOffering" : {
+          "$ref" : "#/definitions/Response.productOffering"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "action" : {
+          "type" : "string"
+        },
+        "itemPrice" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.itemPriceEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "payment" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.paymentEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "id" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.productOrderItemEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.paymentEntryItem" : {
+      "required" : [ "@referredType", "@type", "href", "id", "name" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.paymentEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.paymentItemEntryItem" : {
+      "required" : [ "amount", "id", "item", "name", "taxAmount", "totalAmount" ],
+      "properties" : {
+        "totalAmount" : {
+          "$ref" : "#/definitions/Response.totalAmount"
+        },
+        "amount" : {
+          "$ref" : "#/definitions/Response.amount"
+        },
+        "item" : {
+          "$ref" : "#/definitions/Response.item"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "taxAmount" : {
+          "$ref" : "#/definitions/Response.taxAmount"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.paymentItemEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.productSpecification" : {
+      "required" : [ "@type", "id", "name", "version" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "version" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.productSpecification",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.amount" : {
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.amount",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.relatedPartyEntryItem" : {
+      "required" : [ "@type", "partyOrPartyRole", "role" ],
+      "properties" : {
+        "partyOrPartyRole" : {
+          "$ref" : "#/definitions/Response.partyOrPartyRole"
+        },
+        "role" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.relatedPartyEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.price" : {
+      "required" : [ "@type", "dutyFreeAmount", "taxIncludedAmount", "taxRate" ],
+      "properties" : {
+        "taxRate" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "taxIncludedAmount" : {
+          "$ref" : "#/definitions/Response.taxIncludedAmount"
+        },
+        "dutyFreeAmount" : {
+          "$ref" : "#/definitions/Response.dutyFreeAmount"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.price",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.totalAmount" : {
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.totalAmount",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.item" : {
+      "required" : [ "@referredType", "href", "id" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.item",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.taxIncludedAmount" : {
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.taxIncludedAmount",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.externalIdEntryItem" : {
+      "required" : [ "@type", "externalIdentifierType", "id", "owner" ],
+      "properties" : {
+        "owner" : {
+          "type" : "string"
+        },
+        "externalIdentifierType" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.externalIdEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "RootResponse" : {
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.dataEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.RootResponse",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.paymentMethod" : {
+      "required" : [ "@type", "bank", "code", "date", "description", "drawer", "payee" ],
+      "properties" : {
+        "payee" : {
+          "type" : "string"
+        },
+        "date" : {
+          "type" : "string"
+        },
+        "bank" : {
+          "type" : "string"
+        },
+        "code" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "drawer" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.paymentMethod",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.payer" : {
+      "required" : [ "@referredType", "href", "id", "name", "role" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "role" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.payer",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.noteEntryItem" : {
+      "required" : [ "@type", "author", "date", "id", "text" ],
+      "properties" : {
+        "date" : {
+          "type" : "string"
+        },
+        "author" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "text" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.noteEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.dataEntryItem" : {
+      "required" : [ "@type", "ProductOrder", "account", "amount", "channel", "description", "href", "id", "name", "payer", "paymentDate", "paymentItem", "paymentMethod", "status", "statusDate", "taxAmount", "totalAmount" ],
+      "properties" : {
+        "statusDate" : {
+          "type" : "string"
+        },
+        "amount" : {
+          "$ref" : "#/definitions/Response.amount"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "channel" : {
+          "$ref" : "#/definitions/Response.channel"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "payer" : {
+          "$ref" : "#/definitions/Response.payer"
+        },
+        "totalAmount" : {
+          "$ref" : "#/definitions/Response.totalAmount"
+        },
+        "paymentItem" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.paymentItemEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "paymentMethod" : {
+          "$ref" : "#/definitions/Response.paymentMethod"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "paymentDate" : {
+          "type" : "string"
+        },
+        "taxAmount" : {
+          "$ref" : "#/definitions/Response.taxAmount"
+        },
+        "account" : {
+          "$ref" : "#/definitions/Response.account"
+        },
+        "ProductOrder" : {
+          "$ref" : "#/definitions/Response.ProductOrder"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.dataEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.product" : {
+      "required" : [ "@type", "attchment", "isBundle", "productCharacteristic", "productSpecification" ],
+      "properties" : {
+        "isBundle" : {
+          "type" : "boolean"
+        },
+        "attchment" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.attchmentEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "productSpecification" : {
+          "$ref" : "#/definitions/Response.productSpecification"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "productCharacteristic" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productCharacteristicEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.product",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.ProductOrder" : {
+      "required" : [ "@type", "category", "channel", "description", "externalId", "href", "id", "note", "payment", "priority", "productOrderItem", "relatedParty", "requestedCompletionDate", "requestedStartDate", "state" ],
+      "properties" : {
+        "note" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.noteEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "channel" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.channelEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "externalId" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.externalIdEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "priority" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "productOrderItem" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productOrderItemEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "relatedParty" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.relatedPartyEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "requestedStartDate" : {
+          "type" : "string"
+        },
+        "payment" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/java.lang.Object"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "state" : {
+          "type" : "string"
+        },
+        "category" : {
+          "type" : "string"
+        },
+        "requestedCompletionDate" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.ProductOrder",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.channelEntryItem" : {
+      "required" : [ "@type", "channel", "role" ],
+      "properties" : {
+        "role" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "channel" : {
+          "$ref" : "#/definitions/Response.channel"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.channelEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.productOffering" : {
+      "required" : [ "@type", "id", "name" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.productOffering",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.partyOrPartyRole" : {
+      "required" : [ "@referredType", "@type", "href", "id", "name" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.partyOrPartyRole",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.productCharacteristicEntryItem" : {
+      "required" : [ "@type", "id", "name", "value", "valueType" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "valueType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.productCharacteristicEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.itemPriceEntryItem" : {
+      "required" : [ "@type", "description", "name", "price", "priceType" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "price" : {
+          "$ref" : "#/definitions/Response.price"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "priceType" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.itemPriceEntryItem",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.dutyFreeAmount" : {
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.dutyFreeAmount",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.account" : {
+      "required" : [ "@referredType", "description", "href", "id", "name" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.account",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "java.lang.Object" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.java.lang.Object",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    },
+    "Response.channel" : {
+      "required" : [ "@type", "id", "name" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPaymentByUserIdWithProductOrder.Response.channel",
+      "x-WM-TAGS" : [ "getPaymentByUserIdWithProductOrder" ]
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "paymentDataModel" : {
+    "_id" : "wm-paymentDataModel-wm.Variable-1769063716472",
+    "name" : "paymentDataModel",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "products" : [ {
+        "image" : "https://images.unsplash.com/photo-1632661674596-df8be070a5c5?w=100&h=100&fit=crop",
+        "name" : "Apple iPhone 14 Pro Max 128Gb",
+        "price" : "$1399"
+      }, {
+        "image" : "https://images.unsplash.com/photo-1556656793-08538906a9f8?w=100&h=100&fit=crop",
+        "name" : "Quick Mobile Unlimited Plans",
+        "price" : "$549"
+      } ],
+      "deviceCharges" : [ {
+        "itemName" : "iPhone 13",
+        "itemPrice" : "$999.00"
+      }, {
+        "itemName" : "Unlimited Plan",
+        "itemPrice" : "$30.00"
+      } ],
+      "totalCharges" : "$25.00",
+      "couponApplied" : "00.00",
+      "totalPayment" : "$1054.00"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "wsGetPaymentsByUserIdWithProductOrder" : {
+    "_id" : "wm-wsGetPaymentsByUserIdWithProductOrder-wm.ServiceVariable-1769083885962",
+    "name" : "wsGetPaymentsByUserIdWithProductOrder",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "offset",
+      "value" : "0",
+      "type" : "string"
+    }, {
+      "target" : "limit",
+      "value" : "1",
+      "type" : "string"
+    }, {
+      "target" : "userId",
+      "value" : "bind:Variables.loggedInUser.dataSet.id",
+      "type" : "string"
+    }, {
+      "target" : "url",
+      "value" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/Payments",
+      "type" : "string"
+    } ],
+    "type" : "getPaymentByUserIdWithProductOrder.RootResponse",
+    "service" : "getPaymentByUserIdWithProductOrder",
+    "operation" : "invoke",
+    "operationId" : "getPaymentByUserIdWithProductOrder_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsGetPaymentsByUserIdWithProductOrderonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getPaymentByUserIdWithProductOrder",
+    "spinnerContext" : "page"
+  }
+}

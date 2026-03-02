@@ -1,0 +1,245 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "0407767b-77f1-44ce-9917-ca43729c6f99",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "quickmobileservices-develop.onwavemaker.com",
+  "basePath" : "",
+  "tags" : [ {
+    "name" : "getPlansPostApI"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/getPlansPostApI/getPlansPostApI/plansdata" : {
+      "post" : {
+        "tags" : [ "getPlansPostApI" ],
+        "operationId" : "getPlansPostApI_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "Content-Type",
+          "in" : "header",
+          "description" : "Content-Type",
+          "required" : false,
+          "type" : "string",
+          "items" : {
+            "type" : "string"
+          },
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.String",
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "in" : "body",
+          "name" : "RequestBody",
+          "description" : "RequestBody",
+          "required" : false,
+          "schema" : {
+            "$ref" : "#/definitions/RootRequest"
+          },
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.Object"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/getPlansPostApI/getPlansPostApI",
+      "x-WM-TAG" : "getPlansPostApI",
+      "x-WM-RELATIVE_PATH" : "/plansdata",
+      "x-WM-COMPLETE_PATH" : "${rest.getPlansPostApI.scheme}://${rest.getPlansPostApI.host}${rest.getPlansPostApI.basepath}/getPlansPostApI/plansdata"
+    }
+  },
+  "definitions" : {
+    "Response.productSpecCharacteristicValueEntryItem" : {
+      "required" : [ "value" ],
+      "properties" : {
+        "value" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.Response.productSpecCharacteristicValueEntryItem",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    },
+    "Response.dataEntryItem" : {
+      "required" : [ "href", "id", "name", "prodSpecCharValueUse", "productOfferingPrice" ],
+      "properties" : {
+        "prodSpecCharValueUse" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.prodSpecCharValueUseEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "productOfferingPrice" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productOfferingPriceEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.Response.dataEntryItem",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    },
+    "Response.validFor" : {
+      "required" : [ "startDateTime" ],
+      "properties" : {
+        "startDateTime" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.Response.validFor",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    },
+    "Response.productOfferingPriceEntryItem" : {
+      "required" : [ "@type", "id", "name", "price", "priceType", "recurringChargePeriodLength", "recurringChargePeriodType", "validFor" ],
+      "properties" : {
+        "validFor" : {
+          "$ref" : "#/definitions/Response.validFor"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "price" : {
+          "$ref" : "#/definitions/Response.price"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "priceType" : {
+          "type" : "string"
+        },
+        "recurringChargePeriodType" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "recurringChargePeriodLength" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.Response.productOfferingPriceEntryItem",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    },
+    "Response.prodSpecCharValueUseEntryItem" : {
+      "required" : [ "id", "name", "productSpecCharacteristicValue" ],
+      "properties" : {
+        "name" : {
+          "type" : "string"
+        },
+        "productSpecCharacteristicValue" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productSpecCharacteristicValueEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "id" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.Response.prodSpecCharValueUseEntryItem",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    },
+    "RootRequest" : {
+      "required" : [ "categoriesToShow", "categoryIcons", "noMonths", "noOfCharsOnCategory", "nonRequiredFeilds", "productIcon", "referedProducts", "requiredFeilds" ],
+      "properties" : {
+        "referedProducts" : {
+          "type" : "string"
+        },
+        "noOfCharsOnCategory" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "categoriesToShow" : {
+          "type" : "string"
+        },
+        "requiredFeilds" : {
+          "type" : "string"
+        },
+        "categoryIcons" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/java.lang.Object"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "productIcon" : {
+          "type" : "string"
+        },
+        "noMonths" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "nonRequiredFeilds" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.RootRequest",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    },
+    "java.lang.Object" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.java.lang.Object",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    },
+    "Response.price" : {
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.Response.price",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    },
+    "RootResponse" : {
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.dataEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getPlansPostApI.RootResponse",
+      "x-WM-TAGS" : [ "getPlansPostApI" ]
+    }
+  }
+}

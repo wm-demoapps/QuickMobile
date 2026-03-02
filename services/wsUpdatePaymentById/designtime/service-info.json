@@ -1,0 +1,6 @@
+{
+  "id" : "wsUpdatePaymentById",
+  "type" : "RestService",
+  "title" : "wsUpdatePaymentById",
+  "mockEnabled" : false
+}

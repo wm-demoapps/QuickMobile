@@ -1,0 +1,1063 @@
+{
+  "container" : {
+    "appearances" : {
+      "radial-gradient" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.primary.container.2.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.5.value}"
+          }
+        }
+      },
+      "radius-md" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.transparent.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-primary" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.on-primary.fixed.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "8px"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-white-lg" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.on-primary.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.color6.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.xxl.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.2.value}"
+          }
+        }
+      },
+      "footer-container" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.container.high.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "ShopPhonePhoneImage" : {
+        "mapping" : {
+          "background" : {
+            "value" : "url('https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/image (9).png')"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-transparent" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.transparent.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-white-rounded" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.on-primary.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{border.width.2.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.circle.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "container-shop-plans-top-section" : {
+        "mapping" : {
+          "background" : {
+            "value" : "url('https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Plans_top_section.png')"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "DeviceDetailsOuter" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.container.high.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "devicedetails_takeLook" : {
+        "mapping" : {
+          "background" : {
+            "value" : "#f5f5f7ff"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "deviceDetailsGreatPowers" : {
+        "mapping" : {
+          "background" : {
+            "value" : "#f1f3fbff"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "DeviceDetailsBoostProductvity" : {
+        "mapping" : {
+          "background" : {
+            "value" : "#f1f3fbff"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-primary-container" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.primary.container.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.circle.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "faqs" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.container.medium-2.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "phones" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.lg.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-white" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.on-primary.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.color6.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "container-shoppingcart-top-section" : {
+        "mapping" : {
+          "background" : {
+            "value" : "linear-gradient(90deg, #F3E9FF 0%, #F7D9FF 50%, #F1E4FF 100%)"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-primary-main" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.primary.container.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.sm.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-white-md" : {
+        "mapping" : {
+          "background" : {
+            "value" : "rgba(255, 255, 255, 0.5)"
+          },
+          "border" : {
+            "color" : {
+              "value" : "rgba(27, 9, 71, 0.07)"
+            },
+            "width" : {
+              "value" : "{border.width.1.value}"
+            },
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "radius" : {
+              "value" : "12px"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-shoppingcart" : {
+        "mapping" : {
+          "background" : {
+            "value" : "linear-gradient(   170.96deg,   rgba(201, 0, 255, 0.32) 0%,   rgba(99, 180, 233, 0.0384) 55%,   rgba(255, 255, 255, 0) 100% )"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg_white_border_radius_8px" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.on-primary.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.background.@.value}"
+            },
+            "width" : {
+              "value" : "{border.width.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.sm.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-primary-circle" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.primary.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.circle.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-F8F7FA" : {
+        "mapping" : {
+          "background" : {
+            "value" : "#F8F7FA"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-EBE9F0" : {
+        "mapping" : {
+          "background" : {
+            "value" : "#EBE9F0"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "round-green" : {
+        "mapping" : {
+          "background" : {
+            "value" : "#2ABB24"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.circle.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "linear-gradient" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.on-primary.fixed.variant.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "rounded-footer" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.info.container.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{border.width.2.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.lg.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "select-device" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.on-primary.fixed.variant.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.primary.container.@.value}"
+            },
+            "width" : {
+              "value" : "{border.width.2.value}"
+            },
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "page-bg-color" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.border.gradient-page-bg-color.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "order-confm-list" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.border.color2.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.sm.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "container-shoppingItems" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.white.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "rgba(27, 9, 71, 0.07)"
+            },
+            "width" : {
+              "value" : "{border.width.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "12px"
+            }
+          },
+          "shadow" : {
+            "value" : "rgba(0, 0, 0, 0.03)"
+          }
+        }
+      },
+      "page-bg" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.border.gradient-page-bg-color-2.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "myprofile" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.white.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.sm.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.6.value}"
+          }
+        }
+      },
+      "recommended" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.border.gradient-recommended.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "bg-frequent" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.border.gradient-frquent.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "ordersummary" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.surface.container.lowest.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.color8.value}"
+            },
+            "width" : {
+              "value" : "{border.width.1.value}"
+            },
+            "style" : {
+              "value" : "{border.style.base.value}"
+            },
+            "radius" : {
+              "value" : "{radius.md.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      },
+      "trade" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.white.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.sm.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.6.value}"
+          }
+        }
+      },
+      "stepindicatior" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.transparent.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.border.@.value}"
+            },
+            "width" : {
+              "value" : "{space.0.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "radial-gradient" : {
+          "source" : "user"
+        },
+        "radius-md" : {
+          "source" : "user"
+        },
+        "bg-primary" : {
+          "source" : "user"
+        },
+        "bg-white-lg" : {
+          "source" : "user"
+        },
+        "footer-container" : {
+          "source" : "user"
+        },
+        "ShopPhonePhoneImage" : {
+          "source" : "user"
+        },
+        "bg-transparent" : {
+          "source" : "user"
+        },
+        "bg-white-rounded" : {
+          "source" : "user"
+        },
+        "container-shop-plans-top-section" : {
+          "source" : "user"
+        },
+        "DeviceDetailsOuter" : {
+          "source" : "user"
+        },
+        "devicedetails_takeLook" : {
+          "source" : "user"
+        },
+        "deviceDetailsGreatPowers" : {
+          "source" : "user"
+        },
+        "DeviceDetailsBoostProductvity" : {
+          "source" : "user"
+        },
+        "bg-primary-container" : {
+          "source" : "user"
+        },
+        "faqs" : {
+          "source" : "user"
+        },
+        "phones" : {
+          "source" : "user"
+        },
+        "bg-white" : {
+          "source" : "user"
+        },
+        "container-shoppingcart-top-section" : {
+          "source" : "user"
+        },
+        "bg-primary-main" : {
+          "source" : "user"
+        },
+        "bg-white-md" : {
+          "source" : "user"
+        },
+        "bg-shoppingcart" : {
+          "source" : "user"
+        },
+        "bg_white_border_radius_8px" : {
+          "source" : "user"
+        },
+        "bg-primary-circle" : {
+          "source" : "user"
+        },
+        "bg-F8F7FA" : {
+          "source" : "user"
+        },
+        "bg-EBE9F0" : {
+          "source" : "user"
+        },
+        "round-green" : {
+          "source" : "user"
+        },
+        "linear-gradient" : {
+          "source" : "user"
+        },
+        "rounded-footer" : {
+          "source" : "user"
+        },
+        "select-device" : {
+          "source" : "user"
+        },
+        "page-bg-color" : {
+          "source" : "user"
+        },
+        "order-confm-list" : {
+          "source" : "user"
+        },
+        "container-shoppingItems" : {
+          "source" : "user"
+        },
+        "page-bg" : {
+          "source" : "user"
+        },
+        "myprofile" : {
+          "source" : "user"
+        },
+        "recommended" : {
+          "source" : "user"
+        },
+        "bg-frequent" : {
+          "source" : "user"
+        },
+        "ordersummary" : {
+          "source" : "user"
+        },
+        "trade" : {
+          "source" : "user"
+        },
+        "stepindicatior" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

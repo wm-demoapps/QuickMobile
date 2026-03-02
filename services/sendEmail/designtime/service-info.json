@@ -1,0 +1,6 @@
+{
+  "id" : "sendEmail",
+  "type" : "RestService",
+  "title" : "sendEmail",
+  "mockEnabled" : false
+}

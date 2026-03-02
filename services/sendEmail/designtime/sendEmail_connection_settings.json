@@ -1,0 +1,32 @@
+{
+  "endpointAddress" : "https://notifications.onwavemaker.com/services/notificationProcessor/notifyUser",
+  "method" : "POST",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "{\n  \"type\": \"Email\",\n  \"payload\": {\n    \"to\": \"ravi.boppudi@wavemaker\",\n    \"cc\": \"\",\n    \"bcc\": \"\",\n    \"subject\": \"Quick Mobile Login OTP\",\n    \"templateId\": \"Quick Mobile_emai_1768901789392eu7ajc\",\n    \"displayName\": \"Quick Mobile\",\n    \"templateInput\": {\n      \"OTP\": \"string\"\n    }\n  }\n}",
+  "queryParams" : { },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Wed, 28 Jan 2026 12:23:24 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.Ysi4byCl" ],
+      "Cache-Control" : [ "no-cache, no-store, must-revalidate" ],
+      "Pragma" : [ "no-cache" ],
+      "Expires" : [ "Thu, 01 Jan 1970 00:00:00 GMT" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=1030" ]
+    },
+    "responseBody" : "{\"status\":\"SENT\",\"statusCode\":200}",
+    "convertedResponse" : null
+  }
+}

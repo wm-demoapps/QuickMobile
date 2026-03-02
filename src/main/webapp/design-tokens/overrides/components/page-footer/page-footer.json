@@ -1,0 +1,17 @@
+{
+  "footer" : {
+    "mapping" : {
+      "background" : {
+        "value" : "{color.surface.container.high.@.value}"
+      },
+      "border" : {
+        "color" : {
+          "value" : "{color.transparent.value}"
+        },
+        "width" : {
+          "value" : "0px 0px 0px 0px"
+        }
+      }
+    }
+  }
+}

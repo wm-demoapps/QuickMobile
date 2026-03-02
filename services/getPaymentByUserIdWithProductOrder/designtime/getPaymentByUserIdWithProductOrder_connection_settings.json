@@ -1,0 +1,36 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/getPaymentUserId/paymentssDataWithImages",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "offset" : "0",
+    "limit" : "1",
+    "userId" : "10",
+    "url" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/Payments"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Thu, 22 Jan 2026 12:09:51 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.Ap0Qiars" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=3047" ],
+      "ETag" : [ "\"0cc4cbea1cc2811293e11b6334cdb211f\"" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":[{\"statusDate\":\"2026-01-22T08:32:12.337874400Z\",\"amount\":{\"unit\":\"USD\",\"value\":829},\"@type\":\"Payment\",\"channel\":{\"name\":\"WEB Portal\",\"id\":\"channel1\"},\"description\":\"a payment example\",\"payer\":{\"@referredType\":\"Individual\",\"role\":\"payer\",\"name\":\"Annapurna.Kotte\",\"id\":\"10\",\"href\":\"https://host:port/partyManagement/v4/individual/3333333333333\"},\"totalAmount\":{\"unit\":\"USD\",\"value\":829},\"paymentItem\":[{\"totalAmount\":{\"unit\":\"USD\",\"value\":30},\"amount\":{\"unit\":\"USD\",\"value\":30},\"item\":{\"@referredType\":\"ProductOrder\",\"id\":\"67578218\",\"href\":\"https://host:port/productOrderingManagement/v5/productOrder/69833126\"},\"name\":\"5GB-3month\",\"id\":\"1\",\"taxAmount\":{\"unit\":\"USD\",\"value\":0}}],\"name\":\"Example\",\"paymentMethod\":{\"payee\":\"TMF Telco\",\"date\":\"2020-02-01T00:00:00.000Z\",\"bank\":\"National Bank\",\"code\":\"56564655165446\",\"@type\":\"Paypal\",\"description\":\"Paypal Payment\",\"drawer\":\"Jean Pontus\"},\"id\":\"85736970\",\"href\":\"https://host:port/paymentManagement/v4/payment/85736970\",\"paymentDate\":\"2026-01-22T08:32:12.337840486Z\",\"taxAmount\":{\"unit\":\"USD\",\"value\":0},\"account\":{\"@referredType\":\"PartyAccount\",\"name\":\"Telco fusion account\",\"description\":\"Jean Pontuss telco account\",\"id\":\"15463151\",\"href\":\"https://host:port/accountManagement/v4/account/15463151\"},\"ProductOrder\":{\"note\":[{\"date\":\"2026-01-21T08:13:59.509Z\",\"author\":\"Annapurna.kotte\",\"@type\":\"Note\",\"id\":\"10\",\"text\":\"This is a TMF product order illustration\"}],\"@type\":\"ProductOrder\",\"channel\":[{\"role\":\"Used channel for order capture\",\"@type\":\"RelatedChannel\",\"channel\":{\"@type\":\"ChannelRef\",\"name\":\"Online channel\",\"id\":\"1\"}}],\"description\":\"Product Order illustration sample\",\"externalId\":[{\"owner\":\"TMF\",\"externalIdentifierType\":\"POnumber\",\"@type\":\"ExternalIdentifier\",\"id\":\"456\"}],\"priority\":1,\"productOrderItem\":[{\"product\":{\"isBundle\":false,\"attchment\":[{\"@type\":\"AttachmentRefOrValue\",\"name\":\"planImage\",\"description\":\"PlanImage\",\"href\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/unlimitedPlan.png\",\"id\":\"planimage\",\"mimeType\":\"image/jpeg\",\"url\":\"https://pscdn.wavemakeronline.com/WaveXD/QuickMobile/modelimages/iphone-16-pink.jpg\"}],\"productSpecification\":{\"@type\":\"ProductSpecificationRef\",\"name\":\"5gb-spec\",\"id\":\"5gb-spec\",\"version\":\"1\"},\"@type\":\"Product\",\"productCharacteristic\":[{\"@type\":\"StringCharacteristic\",\"valueType\":\"string\",\"name\":\"Data\",\"id\":\"Char6\",\"value\":\"Unlimted\"}]},\"quantity\":1,\"productOffering\":{\"@type\":\"ProductOfferingRef\",\"name\":\"5gb-3m\",\"id\":\"5gb-3m\"},\"@type\":\"ProductOrderItem\",\"action\":\"add\",\"itemPrice\":[{\"@type\":\"OrderPrice\",\"price\":{\"taxRate\":0,\"@type\":\"Price\",\"taxIncludedAmount\":{\"unit\":\"USD\",\"value\":0},\"dutyFreeAmount\":{\"unit\":\"USD\",\"value\":30}},\"name\":\"5GB-3month\",\"priceType\":\"nonRecurring\",\"description\":\"5gb-3m\"}],\"payment\":[{\"@referredType\":\"CashPayment\",\"@type\":\"PaymentRef\",\"name\":\"Cash payment for access fee\",\"id\":\"2365\",\"href\":\"https://host:port/paymentManagement/v5/cashPayment/2365\"}],\"id\":\"110\"}],\"relatedParty\":[{\"partyOrPartyRole\":{\"@referredType\":\"Individual\",\"@type\":\"PartyRef\",\"name\":\"Joe Doe\",\"id\":\"456-dd-df45\",\"href\":\"https://host:port/partyManagement/v5/individual/456-dd-df45\"},\"role\":\"Seller\",\"@type\":\"RelatedPartyRefOrPartyRoleRef\"}],\"requestedStartDate\":\"2026-01-22T08:31:46.499108234Z\",\"payment\":[],\"id\":\"67578218\",\"href\":\"https://host:port/productOrderingManagement/v5/productOrder/67578218\",\"state\":\"acknowledged\",\"category\":\"B2C product order\",\"requestedCompletionDate\":\"2026-01-24T08:31:46.499149126Z\"},\"status\":\"initialized\"}]}",
+    "convertedResponse" : null
+  }
+}

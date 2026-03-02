@@ -1,0 +1,41 @@
+{
+  "page" : {
+    "appearances" : {
+      "p-md" : {
+        "mapping" : {
+          "content" : {
+            "padding" : {
+              "value" : "32px 60px"
+            }
+          }
+        }
+      },
+      "DeviceDetails" : {
+        "mapping" : {
+          "content" : {
+            "padding" : {
+              "value" : "146px,180px"
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "p-md" : {
+          "source" : "user"
+        },
+        "DeviceDetails" : {
+          "source" : "user"
+        }
+      }
+    },
+    "mapping" : {
+      "content" : {
+        "padding" : {
+          "value" : "{space.0.value}"
+        }
+      }
+    }
+  }
+}

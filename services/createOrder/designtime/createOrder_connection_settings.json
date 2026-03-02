@@ -1,0 +1,34 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/createOrder/order",
+  "method" : "POST",
+  "headers" : {
+    "Content-Type" : [ "application/json" ]
+  },
+  "redirectEnabled" : true,
+  "requestBody" : "{\n  \"category\": \"B2C product order\",\n  \"description\": \"Product Order illustration sample\",\n  \"externalId\": [\n    {\n      \"@type\": \"ExternalIdentifier\",\n      \"owner\": \"TMF\",\n      \"externalIdentifierType\": \"POnumber\",\n      \"id\": \"456\"\n    }\n  ],\n  \"priority\": \"1\",\n  \"requestedCompletionDate\": \"2019-05-02T08:13:59.506Z\",\n  \"requestedStartDate\": \"2019-05-03T08:13:59.506Z\",\n  \"channel\": [\n    {\n      \"role\": \"Used channel for order capture\",\n      \"@type\": \"RelatedChannel\",\n      \"channel\": {\n        \"id\": \"1\",\n        \"name\": \"Online channel\",\n        \"@type\": \"ChannelRef\"\n      }\n    }\n  ],\n  \"note\": [\n    {\n      \"id\": \"1\",\n      \"author\": \"Jean Pontus\",\n      \"date\": \"2019-04-30T08:13:59.509Z\",\n      \"text\": \"This is a TMF product order illustration\",\n      \"@type\": \"Note\"\n    }\n  ],\n  \"productOrderItem\": [\n    \n    {\n      \"id\": \"110\",\n      \"quantity\": 1,\n      \"action\": \"add\",\n      \"itemPrice\": [\n        {\n          \"description\": \"Access Fee\",\n          \"name\": \"Access Fee\",\n          \"@type\": \"OrderPrice\",\n          \"priceType\": \"nonRecurring\",\n          \"price\": {\n            \"taxRate\": 0,\n            \"@type\": \"Price\",\n            \"dutyFreeAmount\": {\n              \"unit\": \"EUR\",\n              \"value\": 0.99\n            },\n            \"taxIncludedAmount\": {\n              \"unit\": \"EUR\",\n              \"value\": 0.99\n            }\n          }\n        }\n      ],\n      \"payment\": [\n        {\n          \"id\": \"2365\",\n          \"href\": \"https://host:port/paymentManagement/v5/cashPayment/2365\",\n          \"name\": \"Cash payment for access fee\",\n          \"@type\": \"PaymentRef\",\n          \"@referredType\": \"CashPayment\"\n        }\n      ],\n      \"product\": {\n        \"isBundle\": false,\n        \"@type\": \"Product\",\n        \"productCharacteristic\": [\n          {\n            \"name\": \"TEL_MSISDN\",\n            \"id\": \"Char6\",\n            \"@type\": \"StringCharacteristic\",\n            \"value\": \"415 279 7439\",\n            \"valueType\": \"string\"\n          }\n        ],\n        \"productSpecification\": {\n          \"id\": \"14307\",\n          \"name\": \"Mobile Telephony\",\n          \"version\": \"1\",\n          \"@type\": \"ProductSpecificationRef\"\n        }\n      },\n      \"productOffering\": {\n        \"id\": \"14305\",\n        \"name\": \"TMF Mobile Telephony\",\n        \"@type\": \"ProductOfferingRef\"\n      },\n      \"@type\": \"ProductOrderItem\"\n    }\n  ],\n\"relatedParty\": [\n  {\n    \"role\": \"Seller\",\n    \"partyOrPartyRole\": {\n      \"id\": \"456-dd-df45\",\n      \"href\": \"https://host:port/partyManagement/v5/individual/456-dd-df45\",\n      \"name\": \"Joe Doe\",\n      \"@type\": \"PartyRef\",\n      \"@referredType\": \"Individual\"\n    },\n    \"@type\": \"RelatedPartyRefOrPartyRoleRef\"\n  },\n  {\n    \"role\": \"Customer\",\n    \"partyOrPartyRole\": {\n      \"id\": \"ff55-hjy4\",\n      \"href\": \"https://host:port/partyRoleManagement/v5/customer/ff55-hjy4\",\n      \"name\": \"Jean Pontus\",\n      \"@type\": \"PartyRoleRef\",\n      \"@referredType\": \"Customer\"\n    },\n    \"@type\": \"RelatedPartyRefOrPartyRoleRef\"\n  }\n],\n\"@type\": \"ProductOrder\"\n}",
+  "queryParams" : { },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Wed, 21 Jan 2026 14:04:01 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.zAzF1hT8" ],
+      "Cache-Control" : [ "no-cache, no-store, must-revalidate" ],
+      "Pragma" : [ "no-cache" ],
+      "Expires" : [ "Thu, 01 Jan 1970 00:00:00 GMT" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=1019" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":{\"note\":[{\"date\":\"2019-04-30T08:13:59.509Z\",\"author\":\"Jean Pontus\",\"@type\":\"Note\",\"id\":\"1\",\"text\":\"This is a TMF product order illustration\"}],\"@type\":\"ProductOrder\",\"channel\":[{\"role\":\"Used channel for order capture\",\"@type\":\"RelatedChannel\",\"channel\":{\"@type\":\"ChannelRef\",\"name\":\"Online channel\",\"id\":\"1\"}}],\"description\":\"Product Order illustration sample\",\"externalId\":[{\"owner\":\"TMF\",\"externalIdentifierType\":\"POnumber\",\"@type\":\"ExternalIdentifier\",\"id\":\"456\"}],\"priority\":1,\"productOrderItem\":[{\"product\":{\"isBundle\":false,\"productSpecification\":{\"@type\":\"ProductSpecificationRef\",\"name\":\"Mobile Telephony\",\"id\":\"14307\",\"version\":\"1\"},\"@type\":\"Product\",\"productCharacteristic\":[{\"@type\":\"StringCharacteristic\",\"valueType\":\"string\",\"name\":\"TEL_MSISDN\",\"id\":\"Char6\",\"value\":\"415 279 7439\"}]},\"quantity\":1,\"productOffering\":{\"@type\":\"ProductOfferingRef\",\"name\":\"TMF Mobile Telephony\",\"id\":\"14305\"},\"@type\":\"ProductOrderItem\",\"action\":\"add\",\"itemPrice\":[{\"@type\":\"OrderPrice\",\"price\":{\"taxRate\":0,\"@type\":\"Price\",\"taxIncludedAmount\":{\"unit\":\"EUR\",\"value\":0.99},\"dutyFreeAmount\":{\"unit\":\"EUR\",\"value\":0.99}},\"name\":\"Access Fee\",\"priceType\":\"nonRecurring\",\"description\":\"Access Fee\"}],\"payment\":[{\"@referredType\":\"CashPayment\",\"@type\":\"PaymentRef\",\"name\":\"Cash payment for access fee\",\"id\":\"2365\",\"href\":\"https://host:port/paymentManagement/v5/cashPayment/2365\"}],\"id\":\"110\"}],\"relatedParty\":[{\"partyOrPartyRole\":{\"@referredType\":\"Individual\",\"@type\":\"PartyRef\",\"name\":\"Joe Doe\",\"id\":\"456-dd-df45\",\"href\":\"https://host:port/partyManagement/v5/individual/456-dd-df45\"},\"role\":\"Seller\",\"@type\":\"RelatedPartyRefOrPartyRoleRef\"}],\"requestedStartDate\":\"2026-01-21T14:04:00.322927015Z\",\"payment\":[],\"id\":\"74007682\",\"href\":\"https://host:port/productOrderingManagement/v5/productOrder/74007682\",\"state\":\"acknowledged\",\"category\":\"B2C product order\",\"requestedCompletionDate\":\"2026-01-23T14:04:00.322976748Z\"}}",
+    "convertedResponse" : null
+  }
+}

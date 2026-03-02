@@ -1,0 +1,358 @@
+<wm-page name="page" pagetitle="Check Out">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="10" name="pagecontent">
+            <wm-container direction="column" alignment="middle-left" gap="4" width="fill" name="container29"
+                variant="page-bg" padding="44px 140px 120px 140px" wrap="false" class="container-page-bg">
+                <wm-label padding="unset" caption="Checkout" class="h2" type="p" name="label19" variant="default:h2">
+                </wm-label>
+                <wm-label padding="unset"
+                    caption="bind:Variables.wsGetCartByUserId.dataSet.data[$i].cartItem.length +&quot; ITEMS&quot;"
+                    class="label-h3-24-medium-632DE9 label-label-small-medium" type="p" name="label20"
+                    variant="label-small-medium"></wm-label>
+                <wm-wizard type="static" stepstyle="justified" class="app-wizard vertical number" name="wizard1"
+                    variant="vertical" enablenext="false">
+                    <wm-wizardstep name="wizardstep1" title="bind:appLocale.LABEL_ADDRESS_DETAILS" iconclass="">
+                        <wm-form errormessage="" captionposition="top" title=""
+                            enctype="application/x-www-form-urlencoded" itemsperrow="xs-2 sm-2 md-2 lg-2" method="post"
+                            dataset="bind:Variables.DBcreateAddress.dataSet" captionalign="left"
+                            name="createAddressesForm1" on-success="Widgets.wizard1.next();"
+                            class="form-controls-login-form">
+                            <wm-container direction="row" alignment="top-left" wrap="true" width="fill" columns="2"
+                                name="container2" class="app-container-default container-bg-transparent"
+                                variant="bg-transparent">
+                                <wm-container direction="row" alignment="middle-left"
+                                    class="col-sm-12 app-container-default" name="container3"
+                                    padding="unset unset unset 33px" width="fill" height="hug">
+                                    <wm-composite name="composite1">
+                                        <wm-label class="h2" caption="Address Details" name="label1"
+                                            variant="default:h2"></wm-label>
+                                    </wm-composite>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-left" gap="24" width="fill"
+                                    name="container21" clipcontent="false" padding="unset 32px" height="hug">
+                                    <wm-form-field name="Addresses_firstName" displayname="First Name" show="true"
+                                        placeholder="Enter text" type="string" key="Addresses.firstName" widget="text"
+                                        inputtype="text" readonly="true" required="true"
+                                        validationmessage="please enter first name " class="form-login-form"
+                                        variant="login-form"
+                                        defaultvalue="bind:App.Variables.loggedInUser.dataSet.userAttributes.firstName">
+                                    </wm-form-field>
+                                    <wm-form-field name="Addresses_lastName" displayname="Last Name" show="true"
+                                        placeholder="Enter text" type="string" key="Addresses.lastName" widget="text"
+                                        inputtype="text" readonly="true" required="true"
+                                        validationmessage="please enter last name " class="form-login-form"
+                                        variant="login-form"
+                                        defaultvalue="bind:App.Variables.loggedInUser.dataSet.userAttributes.lastName">
+                                    </wm-form-field>
+                                </wm-container>
+                                <wm-container direction="row" alignment="top-left" gap="24" width="fill"
+                                    name="container22" clipcontent="false" padding="unset 32px" height="hug">
+                                    <wm-form-field name="Addresses_addressLine1" displayname="Address Line1" show="true"
+                                        placeholder="Enter text" type="string" key="Addresses.addressLine1"
+                                        widget="text" inputtype="text" readonly="false"
+                                        validationmessage="please enter address line1" required="true"
+                                        class="form-login-form" variant="login-form"></wm-form-field>
+                                    <wm-form-field name="Addresses_addressLine2" displayname="Address Line2" show="true"
+                                        placeholder="Enter text" type="string" key="Addresses.addressLine2"
+                                        widget="text" inputtype="text" readonly="false"
+                                        validationmessage="please enter address line2" required="true"
+                                        class="form-login-form" variant="login-form"></wm-form-field>
+                                </wm-container>
+                                <wm-container direction="row" alignment="top-left" gap="24" width="fill"
+                                    name="container23" clipcontent="false" padding="unset 32px" height="hug">
+                                    <wm-form-field name="Addresses_city" displayname="City" show="true"
+                                        placeholder="Enter text" type="string" key="Addresses.city" widget="text"
+                                        inputtype="text" readonly="false" required="true"
+                                        validationmessage="please enter city" class="form-login-form"
+                                        variant="login-form"></wm-form-field>
+                                    <wm-form-field name="Addresses_phoneNumber" displayname="Phone Number" show="true"
+                                        placeholder="Enter text" type="string" key="Addresses.phoneNumber" widget="text"
+                                        inputtype="text" readonly="false" required="true"
+                                        validationmessage="please enter phone number" class="form-login-form"
+                                        variant="login-form" maxchars="10"></wm-form-field>
+                                </wm-container>
+                                <wm-container direction="row" alignment="top-left" gap="24" width="fill"
+                                    name="container24" clipcontent="false" padding="unset 32px" height="hug">
+                                    <wm-form-field name="Addresses_state" displayname="State" show="true"
+                                        placeholder="Enter text" type="string" key="Addresses.state" widget="text"
+                                        inputtype="text" readonly="false" required="true"
+                                        validationmessage="please enter state" class="form-login-form"
+                                        variant="login-form"></wm-form-field>
+                                    <wm-form-field name="Addresses_zipCode" displayname="Zip Code" show="true"
+                                        placeholder="Enter text" type="string" key="Addresses.zipCode" widget="text"
+                                        inputtype="text" readonly="false" required="true"
+                                        validationmessage="please enter zipcode" class="form-login-form"
+                                        variant="login-form" maxchars="6" updateon="default"></wm-form-field>
+                                </wm-container>
+                            </wm-container>
+                        </wm-form>
+                    </wm-wizardstep>
+                    <wm-wizardstep name="wizardstep2" title="bind:appLocale.LABEL_BILLING" iconclass="">
+                        <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container9_1"
+                            class="container-bg-white-lg" variant="bg-white-lg" height="fill" clipcontent="false"
+                            wrap="false" padding="34px">
+                            <wm-label padding="unset" caption="Order Summary" class="h2" type="p" name="label4"
+                                variant="default:h2"></wm-label>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container17_1"
+                                class="app-container-default" variant="default" padding="32px unset 16px unset">
+                                <wm-list listclass="list-group" itemclass="list-group-item" template="true"
+                                    template-name="Blank List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                    class="media-list list-shopping-cart" statehandler="URL"
+                                    name="wsGetOrderByOrderIdList1"
+                                    dataset="bind:Variables.wsGetOrderById.dataSet.data.productOrderItem"
+                                    navigation="None" variant="shopping-cart" loadingdatamsg="" loadingicon=""
+                                    on-beforedatarender="wsGetOrderByOrderIdList1Beforedatarender(widget, $data)">
+                                    <wm-listtemplate layout="inline" name="listtemplate3">
+                                        <wm-container direction="column" alignment="middle-left" width="fill"
+                                            class="app-container-default" variant="default" height="hug"
+                                            clipcontent="false" name="container15" wrap="false" padding="8px unset">
+                                            <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                                name="container32" variant="default" clipcontent="false">
+                                                <wm-container direction="row" alignment="middle-left" gap="16"
+                                                    width="fill" name="container17" variant="default"
+                                                    clipcontent="false">
+                                                    <wm-picture resizemode="cover" class="img-rounded"
+                                                        variant="default:rounded" width="40px" height="40px"
+                                                        picturesource="bind:Widgets.wsGetOrderByOrderIdList1.currentItem.product.attchment[$i].href"
+                                                        name="picture3"></wm-picture>
+                                                    <wm-label padding="unset"
+                                                        caption="bind:Widgets.wsGetOrderByOrderIdList1.currentItem.productOffering.name"
+                                                        class="label-h4-16-medium-black" type="p"
+                                                        variant="h4-16-medium-black" name="label9"></wm-label>
+                                                </wm-container>
+                                                <wm-label padding="unset"
+                                                    caption="bind:Widgets.wsGetOrderByOrderIdList1.currentItem.itemPrice[$i].price.dutyFreeAmount.value | toCurrency: '$'"
+                                                    class=" label-h4-16-bold-black" type="p" variant="h4-16-bold-black"
+                                                    name="label10"></wm-label>
+                                            </wm-container>
+                                            <wm-label padding="unset" caption="" class="p border-1 bordered-top "
+                                                type="p" variant="default:p" name="label23" width="100%"
+                                                show="bind:!(Widgets.wsGetOrderByOrderIdList1.currentItem.product.productSpecification.id === productId)">
+                                            </wm-label>
+                                        </wm-container>
+                                    </wm-listtemplate>
+                                </wm-list>
+                            </wm-container>
+                            <wm-container direction="column" alignment="top-left" width="fill" name="container27"
+                                variant="custom:bg-F8F7FA" wrap="false" clipcontent="false" class="container-bg-F8F7FA">
+                                <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                    name="container12" class="container-bg-transparent" variant="custom:bg-transparent"
+                                    wrap="false" padding="24px 30px">
+                                    <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                        name="container25" variant="default" wrap="false" clipcontent="false">
+                                        <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                            name="container28" variant="default" clipcontent="false"
+                                            padding="unset unset 20px unset">
+                                            <wm-label padding="unset" caption="DEVICE CHARGES"
+                                                class="label-h5-14-semi-584D71" type="p" name="label7"
+                                                variant="h5-14-semi-584D71"></wm-label>
+                                        </wm-container>
+                                        <wm-list listclass="list-group" itemclass="list-group-item border-0"
+                                            template="true" template-name="Blank List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                            class="media-list list-footer_links" statehandler="URL"
+                                            name="wsGetOrderByOrderIdList1_1"
+                                            dataset="bind:Variables.wsGetOrderById.dataSet.data.productOrderItem"
+                                            navigation="None" variant="custom:footer_links" loadingicon=""
+                                            loadingdatamsg="">
+                                            <wm-listtemplate layout="inline" name="listtemplate2">
+                                                <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                                    name="List" class="container-bg-transparent container-bg-F8F7FA"
+                                                    variant="custom:bg-F8F7FA" height="hug" clipcontent="false"
+                                                    padding="unset unset 20px unset">
+                                                    <wm-label padding="unset"
+                                                        caption="bind:Widgets.wsGetOrderByOrderIdList1_1.currentItem.productOffering.name"
+                                                        class="h5" type="p" name="label8" variant="default:h5">
+                                                    </wm-label>
+                                                    <wm-label padding="unset"
+                                                        caption="bind:Widgets.wsGetOrderByOrderIdList1_1.currentItem.itemPrice[$i].price.dutyFreeAmount.value  | toCurrency: '$': '2'"
+                                                        class="h4" type="p" name="label9_1" variant="default:h4">
+                                                    </wm-label>
+                                                </wm-container>
+                                            </wm-listtemplate>
+                                        </wm-list>
+                                        <wm-container direction="column" alignment="top-left" gap="20" width="fill"
+                                            name="container26" variant="default" wrap="false" clipcontent="false">
+                                            <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                                name="container14" class="container-bg-white container-bg-F8F7FA"
+                                                variant="custom:bg-F8F7FA">
+                                                <wm-label padding="unset" caption="Total Charges"
+                                                    class="label-h5-semibold text-secondary" type="p" name="label10_1"
+                                                    variant="h5-semibold"></wm-label>
+                                                <wm-label padding="unset"
+                                                    caption="bind:totalAmount | toCurrency: '$': '2'"
+                                                    class="label-h5-semibold" type="p" name="TotalChargesLbl"
+                                                    variant="h5-semibold"></wm-label>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                                class="container-bg-white container-bg-F8F7FA"
+                                                variant="custom:bg-F8F7FA" name="container15_1">
+                                                <wm-label padding="unset" caption="Coupon Applied"
+                                                    class="label-h5-semibold text-secondary" type="p"
+                                                    variant="h5-semibold" name="label12"></wm-label>
+                                                <wm-label padding="unset" caption="bind:0 | toCurrency: '$': '2'"
+                                                    class="label-h5-semibold" type="p" variant="h5-semibold"
+                                                    name="CouponAppliedLbl"></wm-label>
+                                            </wm-container>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                                <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                    class="container-bg-EBE9F0 rounded-top-0" variant="custom:bg-EBE9F0"
+                                    name="container16" padding="24px 30px">
+                                    <wm-label padding="unset" caption="Total due today"
+                                        class="label-h4-16-medium-black text-secondary" type="p"
+                                        variant="h4-16-medium-black" name="label14"></wm-label>
+                                    <wm-label padding="unset" caption="bind:totalAmount | toCurrency: '$': '2'"
+                                        class="label-px20-semi" type="p" variant="px20-semi" name="TotalduetodayLbl">
+                                    </wm-label>
+                                </wm-container>
+                            </wm-container>
+                        </wm-container>
+                    </wm-wizardstep>
+                    <wm-wizardstep name="wizardstep3" title="bind:appLocale.LABEL_CHECK_OUT" iconclass="">
+                        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container4"
+                            class="container-bg-transparent" variant="default" padding="36px unset 44px 33px">
+                            <wm-label padding="unset" caption="Billing" class="h2" type="p" name="label2"
+                                variant="default:h2"></wm-label>
+                        </wm-container>
+                        <wm-container direction="column" alignment="top-left" gap="8" width="fill" name="container5"
+                            class="container-bg-transparent" variant="bg-transparent" padding="unset unset unset 33px"
+                            wrap="false">
+                            <wm-label padding="unset" caption="Payment Type" class="p" type="p" name="label3"
+                                variant="default:p"></wm-label>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                name="containerswitch" class="app-container-default" variant="default">
+                                <wm-switch datavalue="Paypal" name="switch1"
+                                    dataset="bind:Variables.PaymentTypesModel.dataSet" datafield="All Fields"
+                                    displayfield="All Fields" on-click="switch1Click($event, widget)"
+                                    class="switch-secondary" variant="secondary" width="40%"></wm-switch>
+                            </wm-container>
+                            <wm-form errormessage="" captionposition="top" title="Card Payment Form"
+                                enctype="application/x-www-form-urlencoded" itemsperrow="xs-2 sm-2 md-2 lg-2"
+                                method="post" dataset="bind:Variables.stvCardPayment.dataSet" captionalign="left"
+                                name="stvCardPaymentForm1"
+                                show="bind:Variables.selectedPaymentType.dataSet.dataValue === 'Card'">
+                                <wm-container direction="row" alignment="top-left" wrap="true" width="fill" columns="2"
+                                    name="container6" class="container-bg-transparent" variant="bg-transparent">
+                                    <wm-form-field name="cardholdername" displayname="Card Holder Name" show="true"
+                                        placeholder="Enter text" type="string" key="cardholdername" widget="text"
+                                        inputtype="text" readonly="false" class="form-login-form" variant="login-form">
+                                    </wm-form-field>
+                                    <wm-form-field name="cardnumber" displayname="Card Number" show="true"
+                                        placeholder="Enter text" type="string" key="cardnumber" widget="text"
+                                        inputtype="text" readonly="false" class="form-login-form" variant="login-form">
+                                    </wm-form-field>
+                                    <wm-form-field name="ExpiryDate" displayname="Expiry Date" show="true"
+                                        placeholder="Enter text" type="string" key="ExpiryDate" widget="text"
+                                        inputtype="text" readonly="false" class="form-login-form" variant="login-form">
+                                    </wm-form-field>
+                                    <wm-form-field name="CVV" displayname="CVV" show="true" placeholder="Enter text"
+                                        type="string" key="CVV" widget="text" inputtype="text" readonly="false"
+                                        class="form-login-form" variant="login-form"></wm-form-field>
+                                </wm-container>
+                            </wm-form>
+                        </wm-container>
+                    </wm-wizardstep>
+                    <wm-wizardaction name="wizardaction1">
+                        <wm-anchor class="app-wizard-skip" caption="bind:appLocale.LABEL_SKIP" on-click="skip()"
+                            name="anchor1" show="false"></wm-anchor>
+                        <wm-container class="app-wizard-actions-right container-bg-white" name="container1"
+                            variant="custom:bg-white" width="fill" clipcontent="false" height="fill"
+                            alignment="middle-right" gap="4">
+                            <wm-button class="btn-filled btn-default" type="button" caption="bind:cancelbtnlabel()"
+                                show="bind:cancelable()" on-click="cancel()" name="button1" variant="filled:default">
+                            </wm-button>
+                            <wm-button class="btn-filled btn-default" type="button" iconclass="wi wi-chevron-left"
+                                caption="bind:previousbtnlabel()" show="bind:hasPreviousStep()" on-click="previous()"
+                                disabled="bind:disablePrevious()" name="button2" variant="filled:default"></wm-button>
+                            <wm-button class="btn-filled btn-primary" type="button" iconclass="wi wi-chevron-right"
+                                iconposition="right" caption="bind:nextbtnlabel()" show="bind:hasNextStep()"
+                                on-click="button3Click($event, widget)" disabled="bind:disableNext()" name="button3"
+                                variant="filled:primary"></wm-button>
+                            <wm-button class="btn-filled btn-primary" type="button" iconclass="wi wi-check"
+                                caption="bind:Variables.selectedPaymentType.dataSet.dataValue === 'Paypal' ? 'Make Payment With Paypal' : 'Make Payment With Card'"
+                                show="bind:hasNoNextStep()" on-click="button4Click($event, widget)"
+                                disabled="bind:disableDone() || Variables.selectedPaymentType.dataSet.dataValue === 'Card'"
+                                name="button4" variant="filled:primary"></wm-button>
+                        </wm-container>
+                    </wm-wizardaction>
+                </wm-wizard>
+                <wm-container direction="column" alignment="top-left" gap="4" width="hug" name="container33"
+                    variant="stepindicatior" wrap="false" class="container-stepindicatior">
+                    <wm-progress-bar datavalue="bind:Widgets.wizard1.currentStepIndex + 1" width="100px"
+                        name="progress_bar1" class="app-progress progress-bar-default mb-0" variant="filled:default"
+                        minvalue="1" maxvalue="3" dataset="bind:Widgets.wizard1.currentStepIndex + 1" height="4px">
+                    </wm-progress-bar>
+                    <wm-label padding="unset" caption="bind:('Step ' + (Widgets.wizard1.currentStepIndex + 1) + '/3')"
+                        class="h6 text-muted" type="p" name="label23_1" variant="default:h6"></wm-label>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+    <wm-dialog dialogtype="design-dialog" modal="true" title="Paypal Payment Gateway" iconclass=""
+        name="paypalpaymentgateway" class="modal-dialog modal-xs" variant="default:xs" closable="true" showheader="true"
+        on-opened="paypalpaymentgatewayOpened($event, widget)">
+        <wm-html name="html1">
+            <div id="paypal-button-container"></div>
+        </wm-html>
+    </wm-dialog>
+    <wm-dialog dialogtype="design-dialog" modal="true" title="" iconclass="" name="dialogConfirmation"
+        variant="login-dailog" closable="false" class="modal-login-dailog">
+        <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="container9"
+            class="app-container-default" variant="default" height="fill" clipcontent="false" wrap="false">
+            <wm-container direction="row" alignment="middle-center" gap="4" width="hug" name="container31"
+                class="container-round-green" variant="round-green" clipcontent="false" padding="15px">
+                <wm-icon name="icon1" class="icon-icon-md-white" variant="icon-md-white"
+                    iconclass="quickmobile qm-check"></wm-icon>
+            </wm-container>
+            <wm-container direction="column" alignment="middle-center" gap="8" width="hug" name="container19"
+                variant="default" wrap="false" padding="16px unset 40px unset">
+                <wm-label padding="unset" caption="Congratulations!" class="label-h2-bold" type="p" name="label17"
+                    variant="h2-bold"></wm-label>
+                <wm-label padding="unset" caption="Your order is placed." class="label-h6-surface" type="p"
+                    name="label16" variant="h6-surface"></wm-label>
+            </wm-container>
+            <wm-list listclass="list-group" itemclass="list-group-item " template="true" template-name="Blank List"
+                itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-order-items" statehandler="URL"
+                name="wsGetOrderByOrderIdList1_2" dataset="bind:Variables.wsGetOrderById.dataSet.data.productOrderItem"
+                navigation="None" variant="order-items"
+                on-beforedatarender="wsGetOrderByOrderIdList1_2Beforedatarender(widget, $data)">
+                <wm-listtemplate layout="inline" name="listtemplate3_1">
+                    <wm-container direction="column" alignment="middle-left" width="fill" name="List"
+                        class="container-bg-transparent" variant="bg-transparent" height="hug" wrap="false"
+                        clipcontent="false">
+                        <wm-container direction="row" alignment="middle-left" gap="16" width="fill" name="container30_1"
+                            variant="bg-transparent" clipcontent="false" class="container-bg-transparent" height="54px"
+                            padding="12px 16px">
+                            <wm-picture resizemode="cover" name="picture2" class="img-rounded" variant="default:rounded"
+                                picturesource="bind:Widgets.wsGetOrderByOrderIdList1_2.currentItem.product.attchment[$i].href">
+                            </wm-picture>
+                            <wm-label padding="unset"
+                                caption="bind:Widgets.wsGetOrderByOrderIdList1_2.currentItem.productOffering.name"
+                                class="label-h5-14-medium-black" type="p" name="label18" variant="h5-14-medium-black">
+                            </wm-label>
+                        </wm-container>
+                        <wm-label padding="unset" caption=" " class="border-1 bordered-top p" type="p" name="label21"
+                            variant="default:p" width="100%"
+                            show="bind:!(Widgets.wsGetOrderByOrderIdList1_2.currentItem.product.productSpecification.id === productId)">
+                        </wm-label>
+                    </wm-container>
+                </wm-listtemplate>
+            </wm-list>
+            <wm-container direction="column" alignment="middle-center" gap="20" width="fill" name="container20"
+                variant="default" wrap="false" height="hug" clipcontent="false" overflow="No scrolling"
+                padding="32px unset unset unset">
+                <wm-button class="btn-filled btn-primary" caption="Back to Home" type="button" margin="unset"
+                    name="button7_1" variant="filled:primary" width="100%"
+                    on-click="Actions.goToPage_Dashboard.invoke()"></wm-button>
+                <wm-anchor margin="unset 0.5em" name="anchor2" class="anchor-h5-14-medium-632DE9"
+                    variant="h5-14-medium-632DE9" caption="Track your Order"
+                    on-click="Actions.goToPage_MyOrders.invoke()"></wm-anchor>
+                <wm-anchor margin="unset 0.5em" class="anchor-h5-14-medium-632DE9" variant="h5-14-medium-632DE9"
+                    caption="Activate Sim" name="anchor3" on-click="Actions.goToPage_ActivateSim.invoke()"></wm-anchor>
+            </wm-container>
+        </wm-container>
+    </wm-dialog>
+</wm-page>

@@ -1,0 +1,1 @@
+export default {"quickmobile":["qm-arrow_long","qm-box","qm-cart","qm-check","qm-close","qm-coupon","qm-dollar","qm-dropdown","qm-eye-closed","qm-facebook","qm-home","qm-Information-circle","qm-instagram","qm-logout","qm-phone","qm-question_circle","qm-receipt","qm-settings","qm-sim-card","qm-steps-number","qm-transfer","qm-twitter","qm-user-rounded","qm-you-tube"]}

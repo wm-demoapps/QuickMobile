@@ -1,0 +1,91 @@
+<wm-page name="page" pagetitle="Shop Phones">
+    <wm-header content="header" name="header" class="header-bg-white" variant="bg-white"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent" variant="standard">
+            <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containermainouter"
+                class="container-faqs" variant="faqs" padding="40px" wrap="false">
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container1"
+                    class="container-ShopPhonePhoneImage" variant="ShopPhonePhoneImage" height="hug"
+                    backgroundrepeat="no-repeat" backgroundsize="cover" backgroundposition="center" clipcontent="false"
+                    padding="40px unset 40px 100px">
+                    <wm-container direction="column" alignment="middle-left" gap="20" name="container2"
+                        class="container-bg-transparent" variant="bg-transparent" height="fill" width="hug"
+                        clipcontent="false" wrap="false">
+                        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container3"
+                            clipcontent="false">
+                            <wm-icon name="icon1" variant="xs-time" iconclass="fa fa-clock-o" class="icon-xs-time">
+                            </wm-icon>
+                            <wm-label padding="unset" caption="Coming Soon" class="fs-label-small text-primary "
+                                type="p" name="label1" variant="text:primary" width="100%"></wm-label>
+                        </wm-container>
+                        <wm-label padding="unset" caption="Get up to $500 off  any i Phone" class="h1 bold" type="p"
+                            name="label2" variant="default:h1"></wm-label>
+                        <wm-container direction="row" alignment="middle-left" gap="4" width="hug" name="container5"
+                            class="container-bg-white-lg app-container-default p-1" variant="default" height="hug"
+                            clipcontent="false" overflow="No scrolling">
+                            <wm-text name="text1" placeholder="jane@example.com"
+                                class="form-control app-textbox form-shopphoneemail" variant="standard"></wm-text>
+                            <wm-button class="btn-sm-circle" caption="" type="button" margin="unset" name="button1"
+                                variant="sm-circle" iconclass="quickmobile qm-arrow_long fa-rotate-180" width="34px">
+                            </wm-button>
+                        </wm-container>
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="hug" name="container7"
+                            class="app-container-default" variant="default">
+                            <wm-container direction="row" alignment="top-left" gap="4" width="hug" name="container6"
+                                class="app-container-default" variant="default">
+                                <wm-picture resizemode="contain" name="picture3" class="img-rounded"
+                                    variant="default:rounded"
+                                    picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/User 5.svg">
+                                </wm-picture>
+                                <wm-picture resizemode="contain" name="picture2" class="img-rounded ms-n3"
+                                    variant="default:rounded"
+                                    picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/User 4.svg">
+                                </wm-picture>
+                                <wm-picture resizemode="contain" name="picture1" class="img-rounded ms-n3"
+                                    variant="default:rounded"
+                                    picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/User 3.svg">
+                                </wm-picture>
+                            </wm-container>
+                            <wm-label padding="unset" caption="4.5k people signed up" class="h6 text-muted" type="p"
+                                name="label3" variant="default:h6"></wm-label>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container8"
+                        class="container-bg-transparent" variant="bg-transparent"></wm-container>
+                </wm-container>
+            </wm-container>
+            <wm-container direction="column" alignment="top-left" gap="0" width="fill" name="container12"
+                variant="default" wrap="false" clipcontent="false">
+                <wm-container direction="column" alignment="middle-center" gap="8" width="fill" name="container8_1"
+                    class="container-faqs" variant="faqs" wrap="false" padding="40px unset unset unset">
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container9"
+                        class="container-bg-transparent" variant="bg-transparent" wrap="false">
+                        <wm-icon name="icon2" class="icon-xs-time" variant="xs-time" iconclass="quickmobile qm-phone">
+                        </wm-icon>
+                        <wm-label padding="unset" caption="Smart Phones" class="fs-label-small  text-primary " type="p"
+                            name="label4" variant="text:primary"></wm-label>
+                    </wm-container>
+                    <wm-label padding="unset" caption="Shop All Phones" class="h1" type="p" name="label5"
+                        variant="default:h1"></wm-label>
+                </wm-container>
+                <wm-container direction="row" alignment="middle-center" gap="8" width="fill" name="container10"
+                    class="container-faqs" variant="faqs" padding="30px 10px 40px 10px">
+                    <wm-tabs type="dynamic" statehandler="URL" name="tabs1" dataset="bind:Variables.stvBrands.dataSet"
+                        class="tabs-shopAPhone pt-2" variant="shopAPhone" nodatamessage="">
+                        <wm-repeat-template name="repeat_template1">
+                            <wm-tabpane title="bind:Variables.stvBrands.dataSet[$i]" name="tabpane4"
+                                content="DeviceList">
+                                <wm-param name="brandName" value="bind:Variables.stvBrands.dataSet[$i]" type="string">
+                                </wm-param>
+                                <wm-param name="fromPage" value="bind:'ShopPhones'" type="string"></wm-param>
+                            </wm-tabpane>
+                        </wm-repeat-template>
+                    </wm-tabs>
+                </wm-container>
+            </wm-container>
+            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container21"
+                class="app-container-default" variant="default" content="PartialFAQ"></wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+</wm-page>

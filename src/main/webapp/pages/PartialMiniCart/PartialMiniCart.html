@@ -1,0 +1,38 @@
+<wm-partial name="partial1">
+    <wm-container direction="row" alignment="center" gap="auto" width="fill" name="container1" class="container-default"
+        variant="default" height="fill" clipcontent="false">
+        <wm-container direction="column" alignment="top-left" gap="4" width="hug" name="container2"
+            class="container-default" variant="default" height="hug" clipcontent="false" overflow="No scrolling">
+            <wm-list name="cartItemsList" dataset="bind:Variables.wsGetCartByUserId.dataSet.data[0].cartItem"
+                itemsperrow="xs-1 sm-1 md-1 lg-1" listclass="list-group" itemclass="list-group-item border-0 p-0"
+                direction="horizontal" navigation="None" class="media-list" variant="standard">
+                <wm-listtemplate layout="inline" name="listtemplate_cart">
+                    <wm-container direction="row" alignment="middle-left" gap="8" width="fill" name="listItemContainer"
+                        height="hug" padding="unset unset unset 10px">
+                        <wm-picture name="itemIcon"
+                            picturesource="bind:Widgets.cartItemsList.currentItem.category[0].id === 'dataplans' ? 'https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/unlimitedPlan.png' :Widgets.cartItemsList.currentItem.productOffering.attachment[1].href"
+                            width="48px" height="48px" resizemode="cover"></wm-picture>
+                        <wm-container direction="column" alignment="top-left" gap="4" width="hug" name="itemDetails"
+                            height="hug">
+                            <wm-label name="itemTitle" caption="bind:Widgets.cartItemsList.currentItem.product.name"
+                                class="label-black" variant="black"></wm-label>
+                            <wm-container direction="row" alignment="middle-center" gap="4" width="hug"
+                                name="container5" variant="default">
+                                <wm-label name="itemSubtitle"
+                                    caption="bind:Widgets.cartItemsList.currentItem.category[0].id === 'dataplans' ?'1 Plan Added':'1 Phone Added'"
+                                    class="p" variant="default:p"></wm-label>
+                                <wm-anchor name="itemLink"
+                                    caption="bind:Widgets.cartItemsList.currentItem.category[0].id === 'dataplans' ?&quot;Change plan&quot;:&quot;Change phone&quot;"
+                                    class="anchor-p-medium-primary"
+                                    on-click="itemLinkClick($event, widget, item, currentItemWidgets)"
+                                    variant="p-medium-primary"></wm-anchor>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                </wm-listtemplate>
+            </wm-list>
+        </wm-container>
+        <wm-button class="btn-filled btn-primary" caption="bind:appLocale.LBL_Continue" type="button" name="button1"
+            variant="filled:primary" on-click="button1Click($event, widget)"></wm-button>
+    </wm-container>
+</wm-partial>

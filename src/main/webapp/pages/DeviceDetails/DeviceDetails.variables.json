@@ -1,0 +1,439 @@
+{
+  "staticVariable1" : {
+    "_id" : "wm-staticVariable1-wm.Variable-1767003589433",
+    "name" : "staticVariable1",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "label" : "Main Page",
+      "icon" : "glyphicon glyphicon-home",
+      "link" : "#/Main",
+      "id" : "Main",
+      "children" : [ {
+        "label" : "First Page",
+        "icon" : "wi wi-ellipsis-v",
+        "link" : "#/Page1",
+        "id" : "Page1",
+        "children" : [ {
+          "label" : "Sub Page1",
+          "id" : "subPage11",
+          "icon" : "wi wi-euro-symbol"
+        }, {
+          "label" : "Sub Page2",
+          "id" : "subPage12",
+          "icon" : "wi wi-euro-symbol",
+          "link" : "#/subPage12"
+        } ]
+      } ]
+    }, {
+      "label" : "Page2",
+      "id" : "Page2",
+      "icon" : "wi wi-euro-symbol",
+      "link" : "#/Page2"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvBrands" : {
+    "_id" : "wm-stvBrands-wm.Variable-1766996745589",
+    "name" : "stvBrands",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "stvCartItem" : {
+    "_id" : "wm-stvCartItem-wm.Variable-1767686086248",
+    "name" : "stvCartItem",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "action" : "add",
+      "quantity" : 1,
+      "status" : "active",
+      "@type" : "CartItem",
+      "id" : "apple-airpods-pro-2nd-gen",
+      "note" : [ {
+        "id" : "1",
+        "author" : "Jane Doe",
+        "text" : "Please include a charging case.",
+        "date" : "2025-09-03T13:02:03Z",
+        "@type" : "Note"
+      } ],
+      "product" : {
+        "name" : "Apple iPhone 16 Pro-Black-Titanium",
+        "@type" : "Product",
+        "productCharacteristic" : [ {
+          "name" : "Color",
+          "valueType" : "string",
+          "value" : "Black-Titanium",
+          "@type" : "StringCharacteristic"
+        } ],
+        "relatedParty" : [ {
+          "role" : "Customer",
+          "@type" : "RelatedPartyOrPartyRole",
+          "partyOrPartyRole" : {
+            "id" : "9866",
+            "href" : "https://mycsp.com:8080/tmfapi/partyManagement/v5/individual/9866",
+            "name" : "Sandy Smith",
+            "@type" : "PartyOrPartyRole",
+            "@referredType" : "Individual"
+          }
+        } ]
+      },
+      "productOffering" : {
+        "id" : "apple-iphone-16-pro-Black-Titanium",
+        "name" : "Apple iPhone 16 Pro-Black-Titanium",
+        "@type" : "ProductOfferingRef"
+      }
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvCartProdCharecterstics" : {
+    "_id" : "wm-stvCartProdCharecterstics-wm.Variable-1767690675473",
+    "name" : "stvCartProdCharecterstics",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "Color",
+      "valueType" : "string",
+      "value" : "Black-Titanium",
+      "@type" : "StringCharacteristic"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "stvColorOptions" : {
+    "_id" : "wm-stvColorOptions-wm.Variable-1767606158525",
+    "name" : "stvColorOptions",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvProdCharecterstic" : {
+    "_id" : "wm-stvProdCharecterstic-wm.Variable-1767689515975",
+    "name" : "stvProdCharecterstic",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "Battery",
+      "productSpecCharacteristicValue" : [ {
+        "value" : "~4300 mAh equivalent"
+      } ]
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "stvProductImages" : {
+    "_id" : "wm-stvProductImages-wm.Variable-1767089405143",
+    "name" : "stvProductImages",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "stvStorageOptions" : {
+    "_id" : "wm-stvStorageOptions-wm.Variable-1767616946025",
+    "name" : "stvStorageOptions",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvUpdateCartItem" : {
+    "_id" : "wm-stvUpdateCartItem-wm.Variable-1767769225459",
+    "name" : "stvUpdateCartItem",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvupdateCartitemIndividual" : {
+    "_id" : "wm-stvupdateCartitemIndividual-wm.Variable-1767771541312",
+    "name" : "stvupdateCartitemIndividual",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "itemTerm" : [ ],
+      "note" : [ {
+        "date" : "2025-09-03T13:02:03Z",
+        "author" : "Jane Doe",
+        "@type" : "Note",
+        "id" : "1",
+        "text" : "Please include a charging case."
+      } ],
+      "product" : {
+        "@type" : "Product",
+        "productCharacteristic" : [ {
+          "@type" : "StringCharacteristic",
+          "valueType" : "string",
+          "name" : "Color",
+          "value" : "Black-Titanium"
+        } ],
+        "name" : "Apple iPhone 16 Pro-Black-Titanium",
+        "relatedParty" : [ {
+          "partyOrPartyRole" : {
+            "@referredType" : "Individual",
+            "@type" : "PartyOrPartyRole",
+            "name" : "Sandy Smith",
+            "id" : "9866",
+            "href" : "https://mycsp.com:8080/tmfapi/partyManagement/v5/individual/9866"
+          },
+          "role" : "Customer",
+          "@type" : "RelatedPartyOrPartyRole"
+        } ]
+      },
+      "quantity" : "1",
+      "productOffering" : {
+        "@type" : "ProductOfferingRef",
+        "name" : "apple-iphone-16-black-128gb",
+        "id" : "apple-iphone-16-black-128gb"
+      },
+      "@type" : "CartItem",
+      "itemTotalPrice" : [ {
+        "@type" : "CartPrice",
+        "price" : {
+          "@type" : "Price",
+          "taxIncludedAmount" : {
+            "unit" : "USD",
+            "value" : 799
+          },
+          "dutyFreeAmount" : {
+            "unit" : "USD",
+            "value" : 799
+          }
+        },
+        "priceType" : "oneTime",
+        "description" : "oneTime",
+        "recurringChargePeriod" : ""
+      } ],
+      "action" : "add",
+      "itemPrice" : [ {
+        "@type" : "CartPrice",
+        "price" : {
+          "@type" : "Price",
+          "taxIncludedAmount" : {
+            "unit" : "USD",
+            "value" : 799
+          },
+          "dutyFreeAmount" : {
+            "unit" : "USD",
+            "value" : 799
+          }
+        },
+        "priceType" : "oneTime",
+        "description" : "oneTime",
+        "productOfferingPrice" : {
+          "@referredType" : "ProductOfferingPrice",
+          "@type" : "ProductOfferingPriceRef",
+          "name" : "iPhone 16 Price 128GB",
+          "id" : "iphone16-price-128gb",
+          "href" : ""
+        },
+        "recurringChargePeriod" : ""
+      } ],
+      "id" : "253e01bf-16bb-49d6-ae62-88c1a8136786",
+      "status" : "active"
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "stvUpdateCartTotalPrice" : {
+    "_id" : "wm-stvUpdateCartTotalPrice-wm.Variable-1767769547244",
+    "name" : "stvUpdateCartTotalPrice",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "wsCreateCart" : {
+    "_id" : "wm-wsCreateCart-wm.ServiceVariable-1767684889381",
+    "name" : "wsCreateCart",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\"@type\": \"ShoppingCart\",  \"cartItem\": [    {      \"action\": \"add\",      \"quantity\": 1,      \"status\": \"active\",      \"@type\": \"CartItem\",      \"id\":\"apple-iphone-16-black-128gb\",      \"note\": [        {            \"id\":\"1\",          \"author\": \"Jane Doe\",          \"text\": \"Please include a charging case.\",          \"date\": \"2025-09-03T13:02:03Z\",          \"@type\": \"Note\"        }      ],      \"product\": {        \"name\": \"Apple iPhone 16 Pro-Black-Titanium\",        \"@type\": \"Product\",        \"productCharacteristic\": [          {            \"name\": \"Color\",            \"valueType\": \"string\",            \"value\": \"Black-Titanium\",            \"@type\": \"StringCharacteristic\"          }        ],        \"relatedParty\": [         {           \"role\": \"Customer\",           \"@type\":\"RelatedPartyOrPartyRole\",           \"partyOrPartyRole\" :           {             \"id\": \"9866\",             \"href\": \"https://mycsp.com:8080/tmfapi/partyManagement/v5/individual/9866\",             \"name\": \"Sandy Smith\",             \"@type\": \"PartyOrPartyRole\",             \"@referredType\": \"Individual\"           }         }       ]      },      \"productOffering\": {        \"id\": \"apple-iphone-16-black-128gb\",        \"name\": \"apple-iphone-16-black-128gb\",        \"@type\": \"ProductOfferingRef\"      }         }  ],  \"relatedParty\": [   {     \"role\": \"customer\",     \"@type\": \"RelatedPartyOrPartyRole\",     \"partyOrPartyRole\" :     {       \"id\": \"9866\",       \"href\": \"https://mycsp.com:8080/tmf-api/partyManagement/v5/customer/9176\",       \"name\": \"Jack Smith\",       \"@type\": \"PartyRoleRef\",       \"@referredType\": \"Customer\"     }   } ]}",
+      "type" : "createCart.RootRequest"
+    } ],
+    "type" : "createCart.RootResponse",
+    "service" : "createCart",
+    "operation" : "invoke",
+    "operationId" : "createCart_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsCreateCartonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsCreateCartonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "createCart",
+    "spinnerContext" : "page"
+  },
+  "wsGetBrands" : {
+    "_id" : "wm-wsGetBrands-wm.ServiceVariable-1766997274361",
+    "name" : "wsGetBrands",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "brands",
+      "value" : "bind:'brands'",
+      "type" : "string"
+    } ],
+    "type" : "getBrands.RootResponse",
+    "service" : "getBrands",
+    "operation" : "invoke",
+    "operationId" : "getBrands_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsGetBrandsonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getBrands"
+  },
+  "wsGetCartByID" : {
+    "_id" : "wm-wsGetCartByID-wm.ServiceVariable-1767684757227",
+    "name" : "wsGetCartByID",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "cartId",
+      "value" : "bind:Variables.stvShoppingCartID.dataSet.dataValue",
+      "type" : "string"
+    } ],
+    "type" : "getCartById.RootResponse",
+    "service" : "getCartById",
+    "operation" : "invoke",
+    "operationId" : "getCartById_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsGetCartByIDonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsGetCartByIDonSuccess(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getCartById"
+  },
+  "wsGetMobileDetails" : {
+    "_id" : "wm-wsGetMobileDetails-wm.ServiceVariable-1767603560877",
+    "name" : "wsGetMobileDetails",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "modelName",
+      "value" : "bind:Variables.stvSelectedMobile.dataSet.modelName",
+      "type" : "string"
+    }, {
+      "target" : "color",
+      "value" : "bind:Variables.stvSelectedMobile.dataSet.color==''||Variables.stvSelectedMobile.dataSet.color==undefined?Variables.stvSelectedMobile.dataSet.defaultColor:Variables.stvSelectedMobile.dataSet.color",
+      "type" : "string"
+    }, {
+      "target" : "gb",
+      "value" : "bind:Variables.stvSelectedMobile.dataSet.gb==''||Variables.stvSelectedMobile.dataSet.gb==undefined?Variables.stvSelectedMobile.dataSet.defaultGB:Variables.stvSelectedMobile.dataSet.gb",
+      "type" : "string"
+    } ],
+    "type" : "getMobileDetailsEXP.RootResponse",
+    "service" : "getMobileDetailsEXP",
+    "operation" : "invoke",
+    "operationId" : "getMobileDetailsEXP_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsGetMobileDetailsonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsGetMobileDetailsonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getMobileDetailsEXP"
+  },
+  "wsUpdateCart" : {
+    "_id" : "wm-wsUpdateCart-wm.ServiceVariable-1767685033990",
+    "name" : "wsUpdateCart",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{    \"id\": \"cda46e7ffa074615b22cbe52c\",    \"href\": \"/tmf-api/shoppingcart/v4/shoppingCart/cda46e7ffa074615b22cbe52c\",    \"name\": \"Shopping Cart for Samsung Galaxy S24 Ultra-Titanium Yellow Apple AirTag 4 Pack \",    \"description\": \"Customer request to purchase the new iPhone 16 Pro and accessories.\",    \"@type\": \"ShoppingCart\",    \"status\": \"inPreparation\",    \"creationDate\": \"Thu Sep 25 2025 17:47:43 GMT+0000 (Coordinated Universal Time)\",    \"updateDate\": \"Fri Sep 26 2025 04:43:08 GMT+0000 (Coordinated Universal Time)\",    \"cartItem\": [        {            \"id\": \"samsung-galaxy-s24-ultra-Titanium Yellow\",            \"action\": \"add\",            \"quantity\": 1,            \"status\": \"active\",            \"@type\": \"CartItem\",            \"itemPrice\": [                {                    \"priceType\": \"One-time\",                    \"price\": {                        \"dutyFreeAmount\": {                            \"unit\": \"USD\",                            \"value\": 1299                        },                        \"taxIncludedAmount\": {                            \"unit\": \"USD\",                            \"value\": 1299                        },                        \"@type\": \"ProductOfferingPrice\"                    },                    \"productOfferingPrice\": {                        \"id\": \"s24ultra-price\",                        \"name\": \"Galaxy S24 Ultra Price\",                        \"@type\": \"ProductOfferingPriceRef\"                    }                }            ],            \"itemTotalPrice\": [                {                    \"priceType\": \"One-time\",                    \"price\": {                        \"dutyFreeAmount\": {                            \"unit\": \"USD\",                            \"value\": 1299                        },                        \"taxIncludedAmount\": {                            \"unit\": \"USD\",                            \"value\": 1299                        },                        \"@type\": \"ProductOfferingPrice\"                    }                }            ],            \"itemTerm\": [],            \"note\": [                {                    \"id\": \"1\",                    \"author\": \"Jane Doe\",                    \"text\": \"Please include a charging case.\",                    \"date\": \"Thu Sep 25 2025 16:15:01 GMT+0000 (Coordinated Universal Time)\",                    \"@type\": \"Note\"                }            ],            \"product\": {                \"name\": \"Samsung Galaxy S24 Ultra-Titanium Yellow\",                \"@type\": \"Product\",                \"productCharacteristic\": [                    {                        \"name\": \"Color\",                        \"valueType\": \"string\",                        \"value\": \"Titanium Yellow\",                        \"@type\": \"StringCharacteristic\"                    }                ],                \"relatedParty\": [                    {                        \"role\": \"Customer\",                        \"@type\": \"RelatedPartyOrPartyRole\",                        \"partyOrPartyRole\": {                            \"id\": \"9866\",                            \"href\": \"https://mycsp.com:8080/tmfapi/partyManagement/v5/individual/9866\",                            \"name\": \"Sandy Smith\",                            \"@type\": \"PartyOrPartyRole\",                            \"@referredType\": \"Individual\"                        }                    }                ]            },            \"productOffering\": {                \"id\": \"samsung-galaxy-s24-ultra-Titanium Yellow\",                \"name\": \"Samsung Galaxy S24 Ultra-Titanium Yellow\",                \"@type\": \"ProductOfferingRef\",                \"href\": \"\"            }        },        {            \"id\": \"1A\",            \"action\": \"add\",            \"quantity\": 1,            \"status\": \"active\",            \"@type\": \"CartItem\",            \"itemPrice\": [                {                    \"priceType\": \"One-time\",                    \"price\": {                        \"dutyFreeAmount\": {                            \"unit\": \"USD\",                            \"value\": 29.99                        },                        \"taxIncludedAmount\": {                            \"unit\": \"USD\",                            \"value\": 29.99                        },                        \"@type\": \"ProductOfferingPrice\"                    },                    \"productOfferingPrice\": {                        \"id\": \"\",                        \"name\": \"\",                        \"@type\": \"ProductOfferingPriceRef\"                    }                }            ],            \"itemTotalPrice\": [                {                    \"priceType\": \"One-time\",                    \"price\": {                        \"dutyFreeAmount\": {                            \"unit\": \"USD\",                            \"value\": 29.99                        },                        \"taxIncludedAmount\": {                            \"unit\": \"USD\",                            \"value\": 29.99                        },                        \"@type\": \"ProductOfferingPrice\"                    }                }            ],            \"itemTerm\": [],            \"note\": [                {                    \"id\": \"1\",                    \"author\": \"Jane Doe\",                    \"text\": \"Please include a charging case.\",                    \"date\": \"Thu Sep 25 2025 09:56:18 GMT+0000 (Coordinated Universal Time)\",                    \"@type\": \"Note\"                }            ],            \"product\": {                \"name\": \"Apple AirTag 4 Pack\",                \"@type\": \"Product\",                \"productCharacteristic\": [                    {                        \"name\": \"Color\",                        \"valueType\": \"string\",                        \"value\": \"Black-Titanium\",                        \"@type\": \"StringCharacteristic\"                    }                ],                \"relatedParty\": [                    {                        \"role\": \"Customer\",                        \"@type\": \"RelatedPartyOrPartyRole\",                        \"partyOrPartyRole\": {                            \"id\": \"9866\",                            \"href\": \"https://mycsp.com:8080/tmfapi/partyManagement/v5/individual/9866\",                            \"name\": \"Sandy Smith\",                            \"@type\": \"PartyOrPartyRole\",                            \"@referredType\": \"Individual\"                        }                    }                ]            },            \"productOffering\": {                \"id\": \"1A\",                \"name\": \"Apple AirTag 4 Pack\",                \"@type\": \"ProductOfferingRef\",                \"href\": \"\"            }        }    ],    \"cartTotalPrice\": [        {            \"priceType\": \"One-time\",            \"price\": {                \"dutyFreeAmount\": {                    \"unit\": \"USD\",                    \"value\": 1299                },                \"taxIncludedAmount\": {                    \"unit\": \"USD\",                    \"value\": 1299                },                \"@type\": \"ProductOfferingPrice\"            }        },        {            \"priceType\": \"One-time\",            \"price\": {                \"dutyFreeAmount\": {                    \"unit\": \"USD\",                    \"value\": 29.99                },                \"taxIncludedAmount\": {                    \"unit\": \"USD\",                    \"value\": 29.99                },                \"@type\": \"ProductOfferingPrice\"            }        }    ],    \"relatedParty\": [        {            \"role\": \"customer\",            \"@type\": \"RelatedPartyOrPartyRole\",            \"partyOrPartyRole\": {                \"id\": \"9176\",                \"name\": \"Jack Smith\",                \"@type\": \"PartyRoleRef\",                \"@referredType\": \"Customer\"            }        }    ]}",
+      "type" : "updateCartById.RootRequest"
+    }, {
+      "target" : "shoppingCartId",
+      "value" : "bind:Variables.stvShoppingCartID.dataSet.dataValue",
+      "type" : "string"
+    } ],
+    "type" : "updateCartById.RootResponse",
+    "service" : "updateCartById",
+    "operation" : "invoke",
+    "operationId" : "updateCartById_invoke",
+    "operationType" : "put",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsUpdateCartonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsUpdateCartonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "updateCartById",
+    "spinnerContext" : "page"
+  }
+}

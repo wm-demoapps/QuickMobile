@@ -1,0 +1,39 @@
+{
+  "getQRCode" : {
+    "_id" : "wm-getQRCode-wm.ServiceVariable-1769590150252",
+    "name" : "getQRCode",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "generateQRCode.RootResponse",
+    "service" : "generateQRCode",
+    "operation" : "invoke",
+    "operationId" : "generateQRCode_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "generateQRCode",
+    "spinnerContext" : "page"
+  },
+  "stvICCIDCODEForm" : {
+    "_id" : "wm-stvICCIDCODEForm-wm.Variable-1767788825640",
+    "name" : "stvICCIDCODEForm",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "iccidcode" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

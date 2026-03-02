@@ -1,0 +1,6 @@
+{
+  "id" : "getBrands",
+  "type" : "RestService",
+  "title" : "getBrands",
+  "mockEnabled" : false
+}

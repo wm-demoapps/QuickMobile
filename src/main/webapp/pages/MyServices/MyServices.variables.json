@@ -1,0 +1,30 @@
+{
+  "serviceCardsData" : {
+    "_id" : "wm-serviceCardsData-wm.Variable-1769099643810",
+    "name" : "serviceCardsData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "Activate a Line",
+      "icon" : "fa fa-star",
+      "navigation" : "goToPage_ActivateSim"
+    }, {
+      "name" : "Shop Phones",
+      "icon" : "fa fa-mobile",
+      "navigation" : "goToPage_ShopPhones"
+    }, {
+      "name" : "Shop Plans",
+      "icon" : "fa fa-list-alt",
+      "navigation" : "goToPage_ShopPlans"
+    }, {
+      "name" : "Add a Line",
+      "icon" : "fa fa-plus-square",
+      "navigation" : "AddLine"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

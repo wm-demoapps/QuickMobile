@@ -1,0 +1,57 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "45076595-1d32-449a-aa03-5007ab194767",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "mockoonapi-wavexd.onwavemaker.com",
+  "basePath" : "/mvno-dev",
+  "tags" : [ {
+    "name" : "deleteCartById"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/shoppingcartcrud/{id}" : {
+      "delete" : {
+        "tags" : [ "deleteCartById" ],
+        "operationId" : "deleteCartById_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "id",
+          "in" : "path",
+          "required" : true,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/shoppingcartcrud/{id}",
+      "x-WM-TAG" : "deleteCartById",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.deleteCartById.scheme}://${rest.deleteCartById.host}${rest.deleteCartById.basepath}/shoppingcartcrud/{id}"
+    }
+  },
+  "definitions" : {
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "deleteCartById.RootResponse",
+      "x-WM-TAGS" : [ "deleteCartById" ]
+    }
+  }
+}

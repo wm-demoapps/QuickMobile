@@ -1,0 +1,157 @@
+{
+  "stvLoginOTP" : {
+    "_id" : "wm-stvLoginOTP-wm.Variable-1767611362859",
+    "name" : "stvLoginOTP",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "email" : "",
+      "OTP" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvsendEmailOTP" : {
+    "_id" : "wm-stvsendEmailOTP-wm.Variable-1767609857985",
+    "name" : "stvsendEmailOTP",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "Email" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvUserRegisterForm" : {
+    "_id" : "wm-stvUserRegisterForm-wm.Variable-1767613916806",
+    "name" : "stvUserRegisterForm",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "FirstName" : "",
+      "LastName" : "",
+      "Email" : "",
+      "OTP" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "wsCreateUser" : {
+    "_id" : "wm-wsCreateUser1-wm.ServiceVariable-1767692253255",
+    "name" : "wsCreateUser",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "Users.email",
+      "value" : "bind:Widgets.stvUserRegisterFormForm1.formWidgets.Email.datavalue",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "Users.firstName",
+      "value" : "bind:Widgets.stvUserRegisterFormForm1.formWidgets.FirstName.datavalue",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "Users.lastName",
+      "value" : "bind:Widgets.stvUserRegisterFormForm1.formWidgets.LastName.datavalue",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "Users.otp",
+      "value" : "bind:\"LoginOTP\"",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "Users.password",
+      "value" : "bind:\"123456\"",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.Users",
+    "service" : "quickmobile",
+    "operation" : "createUsers",
+    "operationId" : "UsersController_createUsers",
+    "operationType" : "post",
+    "serviceType" : "DataService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsCreateUser1onSuccess(variable, data, options)",
+    "onError" : "wsCreateUser1onError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Users",
+    "spinnerContext" : "page"
+  },
+  "wsFindUserByEmail" : {
+    "_id" : "wm-wsFindUserByEmail4-wm.ServiceVariable-1767691649573",
+    "name" : "wsFindUserByEmail",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.Users",
+    "service" : "quickmobile",
+    "operation" : "filterUsers",
+    "operationId" : "UsersController_filterUsers",
+    "operationType" : "post",
+    "serviceType" : "DataService",
+    "dataSet" : [ ],
+    "isList" : true,
+    "maxResults" : 20,
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "Users"
+  },
+  "wsSendEmail" : {
+    "_id" : "wm-wsSendEmail-wm.ServiceVariable-1769603590858",
+    "name" : "wsSendEmail",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "RequestBody.payload.displayName",
+      "value" : "bind:\"Quick Mobile\"",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.payload.subject",
+      "value" : "bind:\"Quick Mobile Login OTP\"",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.payload.templateId",
+      "value" : "bind:\"Quick Mobile_emai_1768901789392eu7ajc\"",
+      "type" : "java.lang.String"
+    }, {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "bind:{\r\n  \"type\": \"Email\",\r\n  \"payload\": {\r\n    \"to\": \"\",\r\n    \"cc\": \"\",\r\n    \"bcc\": \"\",\r\n    \"subject\": \"Quick Mobile Login OTP\",\r\n    \"templateId\": \"Quick Mobile_emai_1768901789392eu7ajc\",\r\n    \"displayName\": \"Quick Mobile\",\r\n    \"templateInput\": {\r\n      \"OTP\": \"string\"\r\n    }\r\n  }\r\n}",
+      "type" : "sendEmail.RootRequest"
+    } ],
+    "type" : "sendEmail.RootResponse",
+    "service" : "sendEmail",
+    "operation" : "invoke",
+    "operationId" : "sendEmail_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsSendEmailonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsSendEmailonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "sendEmail",
+    "spinnerContext" : "page"
+  }
+}

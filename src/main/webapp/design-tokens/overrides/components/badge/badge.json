@@ -1,0 +1,12 @@
+{
+  "badge" : {
+    "mapping" : {
+      "background" : {
+        "value" : "{color.primary.@.value}"
+      },
+      "color" : {
+        "value" : "{color.on-primary.@.value}"
+      }
+    }
+  }
+}

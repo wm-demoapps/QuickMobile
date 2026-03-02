@@ -1,0 +1,811 @@
+{
+  "basePath" : "${rest.getCartById.basepath}",
+  "paths" : {
+    "/getCartByUser/cartDataWithOrderId" : {
+      "x-WM-BASE_PATH" : "/getCartByUser/cartDataWithOrderId",
+      "x-WM-TAG" : "getCartById",
+      "x-WM-RELATIVE_PATH" : "",
+      "get" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "getCartById_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "query",
+          "name" : "cartId",
+          "format" : "string",
+          "description" : "cartId",
+          "type" : "string",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "tags" : [ "getCartById" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-COMPLETE_PATH" : "${rest.getCartById.scheme}://${rest.getCartById.host}${rest.getCartById.basepath}/getCartByUser/cartDataWithOrderId"
+    }
+  },
+  "host" : "${rest.getCartById.host}",
+  "schemes" : [ "${rest.getCartById.scheme}" ],
+  "definitions" : {
+    "Response.itemTermEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.itemTermEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "description", "duration", "name" ],
+      "properties" : {
+        "duration" : {
+          "$ref" : "#/definitions/Response.duration"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.data" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.data",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "cartItem", "cartTotalPrice", "creationDate", "description", "href", "id", "name", "relatedParty", "status", "updateDate" ],
+      "properties" : {
+        "updateDate" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "creationDate" : {
+          "type" : "string"
+        },
+        "cartTotalPrice" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.cartTotalPriceEntryItem"
+          }
+        },
+        "relatedParty" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.relatedPartyEntryItem"
+          }
+        },
+        "cartItem" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.cartItemEntryItem"
+          }
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.productSpecification" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.productSpecification",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "brand", "href", "id", "name", "productSpecCharacteristic" ],
+      "properties" : {
+        "productSpecCharacteristic" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productSpecCharacteristicEntryItem"
+          }
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "brand" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.relatedPartyEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.relatedPartyEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "partyOrPartyRole", "role" ],
+      "properties" : {
+        "partyOrPartyRole" : {
+          "$ref" : "#/definitions/Response.partyOrPartyRole"
+        },
+        "role" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.categoryEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.categoryEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "id", "name" ],
+      "properties" : {
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.cartItemEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.cartItemEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "action", "category", "id", "itemPrice", "itemTerm", "itemTotalPrice", "note", "product", "productOffering", "quantity", "status" ],
+      "properties" : {
+        "itemTerm" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.itemTermEntryItem"
+          }
+        },
+        "note" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.noteEntryItem"
+          }
+        },
+        "product" : {
+          "$ref" : "#/definitions/Response.product"
+        },
+        "quantity" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "productOffering" : {
+          "$ref" : "#/definitions/Response.productOffering"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "itemTotalPrice" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.itemTotalPriceEntryItem"
+          }
+        },
+        "action" : {
+          "type" : "string"
+        },
+        "itemPrice" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.itemPriceEntryItem"
+          }
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "category" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.categoryEntryItem"
+          }
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.price" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.price",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "dutyFreeAmount", "percentage", "taxIncludedAmount", "taxRate", "unit", "value" ],
+      "properties" : {
+        "taxRate" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "unit" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "percentage" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "taxIncludedAmount" : {
+          "$ref" : "#/definitions/Response.taxIncludedAmount"
+        },
+        "value" : {
+          "format" : "double",
+          "type" : "number"
+        },
+        "dutyFreeAmount" : {
+          "$ref" : "#/definitions/Response.dutyFreeAmount"
+        }
+      }
+    },
+    "Response.productSpecCharacteristicValueEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.productSpecCharacteristicValueEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "isDefault", "value", "valueType" ],
+      "properties" : {
+        "isDefault" : {
+          "type" : "boolean"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "valueType" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.itemTotalPriceEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.itemTotalPriceEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "description", "name", "price", "priceAlteration", "priceType", "recurringChargePeriod" ],
+      "properties" : {
+        "price" : {
+          "$ref" : "#/definitions/Response.price"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "priceType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "recurringChargePeriod" : {
+          "type" : "string"
+        },
+        "priceAlteration" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.priceAlterationEntryItem"
+          }
+        }
+      }
+    },
+    "Response.productOfferingPrice" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.productOfferingPrice",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@referredType", "@type", "href", "id", "name" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.taxIncludedAmount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.taxIncludedAmount",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "format" : "double",
+          "type" : "number"
+        }
+      }
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.RootResponse",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "$ref" : "#/definitions/Response.data"
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.priceAlterationEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.priceAlterationEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "applicationDuration", "description", "name", "price", "priceType", "priority", "recurringChargePeriod" ],
+      "properties" : {
+        "applicationDuration" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "price" : {
+          "$ref" : "#/definitions/Response.price"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "priceType" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "priority" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "recurringChargePeriod" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.noteEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.noteEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "author", "date", "id", "text" ],
+      "properties" : {
+        "date" : {
+          "type" : "string"
+        },
+        "author" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "text" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.validFor" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.validFor",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "endDateTime", "startDateTime" ],
+      "properties" : {
+        "startDateTime" : {
+          "type" : "string"
+        },
+        "endDateTime" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.productOfferingTermEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.productOfferingTermEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "duration", "id" ],
+      "properties" : {
+        "duration" : {
+          "$ref" : "#/definitions/Response.duration"
+        },
+        "id" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.attachmentEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.attachmentEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@referredType", "@type", "description", "href", "id", "mimeType", "name", "url" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "mimeType" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "url" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.productSpecCharacteristicEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.productSpecCharacteristicEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "configurable", "extensible", "isUnique", "maxCardinality", "minCardinality", "name", "productSpecCharacteristicValue", "valueType" ],
+      "properties" : {
+        "minCardinality" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "valueType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "isUnique" : {
+          "type" : "boolean"
+        },
+        "productSpecCharacteristicValue" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productSpecCharacteristicValueEntryItem"
+          }
+        },
+        "extensible" : {
+          "type" : "boolean"
+        },
+        "configurable" : {
+          "type" : "boolean"
+        },
+        "maxCardinality" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.product" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.product",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "name", "productCharacteristic", "relatedParty" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "productCharacteristic" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productCharacteristicEntryItem"
+          }
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "relatedParty" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.relatedPartyEntryItem"
+          }
+        }
+      }
+    },
+    "Response.partyOrPartyRole" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.partyOrPartyRole",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@referredType", "@type", "href", "id", "name" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.productOffering" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.productOffering",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "attachment", "category", "description", "href", "id", "isBundle", "isSellable", "lifecycleStatus", "name", "prodSpecCharValueUse", "productOfferingPrice", "productOfferingTerm", "productSpecification" ],
+      "properties" : {
+        "isBundle" : {
+          "type" : "boolean"
+        },
+        "prodSpecCharValueUse" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.prodSpecCharValueUseEntryItem"
+          }
+        },
+        "productSpecification" : {
+          "$ref" : "#/definitions/Response.productSpecification"
+        },
+        "lifecycleStatus" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "isSellable" : {
+          "type" : "boolean"
+        },
+        "productOfferingPrice" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productOfferingPriceEntryItem"
+          }
+        },
+        "attachment" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.attachmentEntryItem"
+          }
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "category" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.categoryEntryItem"
+          }
+        },
+        "productOfferingTerm" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productOfferingTermEntryItem"
+          }
+        }
+      }
+    },
+    "Response.productCharacteristicEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.productCharacteristicEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "name", "value", "valueType" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "valueType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.dutyFreeAmount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.dutyFreeAmount",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "format" : "double",
+          "type" : "number"
+        }
+      }
+    },
+    "Response.itemPriceEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.itemPriceEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "description", "name", "price", "priceAlteration", "priceType", "productOfferingPrice", "recurringChargePeriod" ],
+      "properties" : {
+        "price" : {
+          "$ref" : "#/definitions/Response.price"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "priceType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "productOfferingPrice" : {
+          "$ref" : "#/definitions/Response.productOfferingPrice"
+        },
+        "recurringChargePeriod" : {
+          "type" : "string"
+        },
+        "priceAlteration" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.priceAlterationEntryItem"
+          }
+        }
+      }
+    },
+    "Response.productOfferingPriceEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.productOfferingPriceEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "id", "name", "price", "priceType", "recurringChargePeriodLength", "recurringChargePeriodType", "validFor" ],
+      "properties" : {
+        "validFor" : {
+          "$ref" : "#/definitions/Response.validFor"
+        },
+        "price" : {
+          "$ref" : "#/definitions/Response.price"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "priceType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "recurringChargePeriodType" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "recurringChargePeriodLength" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Response.prodSpecCharValueUseEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.prodSpecCharValueUseEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "id", "name", "productSpecCharacteristicValue" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "productSpecCharacteristicValue" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productSpecCharacteristicValueEntryItem"
+          }
+        },
+        "id" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.duration" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.duration",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "amount", "units" ],
+      "properties" : {
+        "amount" : {
+          "format" : "int32",
+          "type" : "integer"
+        },
+        "units" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.cartTotalPriceEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getCartById.Response.cartTotalPriceEntryItem",
+      "x-WM-TAGS" : [ "getCartById" ],
+      "required" : [ "@type", "description", "price", "priceType", "recurringChargePeriod" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "price" : {
+          "$ref" : "#/definitions/Response.price"
+        },
+        "priceType" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "recurringChargePeriod" : {
+          "type" : "string"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "ca507c23-57e0-4403-ac35-9eb4be47b456",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "getCartById"
+  } ]
+}

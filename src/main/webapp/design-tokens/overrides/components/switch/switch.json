@@ -1,0 +1,296 @@
+{
+  "switch" : {
+    "appearances" : {
+      "payment-switch" : {
+        "mapping" : {
+          "btn" : {
+            "height" : {
+              "@" : {
+                "value" : "40px"
+              }
+            },
+            "padding" : {
+              "value" : "{space.1.value} {space.4.value}"
+            },
+            "border" : {
+              "width" : {
+                "value" : "{border.width.1.value}"
+              },
+              "style" : {
+                "value" : "{border.style.base.value}"
+              },
+              "color" : {
+                "@" : {
+                  "value" : "{color.border.swutch-light-muted.value}"
+                }
+              }
+            },
+            "radius" : {
+              "value" : "{radius.base.value}"
+            },
+            "icon" : {
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            },
+            "background" : {
+              "@" : {
+                "value" : "{color.border.swutch-light-muted.value}"
+              }
+            },
+            "color" : {
+              "@" : {
+                "value" : "{color.on-background.@.value}"
+              }
+            },
+            "text-decoration" : {
+              "value" : "none"
+            },
+            "state" : {
+              "layer" : {
+                "color" : {
+                  "@" : {
+                    "value" : "{color.on-surface.@.value}"
+                  }
+                },
+                "opacity" : {
+                  "value" : "0"
+                }
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.hover.value}"
+                    }
+                  }
+                },
+                "background" : {
+                  "@" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                }
+              }
+            },
+            "focus" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.focus.value}"
+                    }
+                  }
+                },
+                "background" : {
+                  "@" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                }
+              }
+            },
+            "active" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.active.value}"
+                    }
+                  }
+                },
+                "background" : {
+                  "@" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                }
+              }
+            },
+            "selected" : {
+              "btn" : {
+                "background" : {
+                  "@" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                },
+                "color" : {
+                  "@" : {
+                    "value" : "{color.on-secondary.container.@.value}"
+                  }
+                },
+                "border" : {
+                  "color" : {
+                    "@" : {
+                      "value" : "{color.outline.@.value}"
+                    }
+                  }
+                },
+                "state" : {
+                  "layer" : {
+                    "color" : {
+                      "@" : {
+                        "value" : "{color.on-secondary.container.@.value}"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "secondary" : {
+        "mapping" : {
+          "btn" : {
+            "height" : {
+              "@" : {
+                "value" : "35px"
+              }
+            },
+            "padding" : {
+              "value" : "{space.1.value} {space.4.value}"
+            },
+            "border" : {
+              "width" : {
+                "value" : "{border.width.2.value}"
+              },
+              "style" : {
+                "value" : "{border.style.base.value}"
+              },
+              "color" : {
+                "@" : {
+                  "value" : "{color.switch-bg.@.value}"
+                }
+              }
+            },
+            "radius" : {
+              "value" : "6px"
+            },
+            "icon" : {
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            },
+            "background" : {
+              "@" : {
+                "value" : "{color.switch-bg.@.value}"
+              }
+            },
+            "color" : {
+              "@" : {
+                "value" : "{color.secondary.@.value}"
+              }
+            },
+            "text-decoration" : {
+              "value" : "none"
+            },
+            "state" : {
+              "layer" : {
+                "color" : {
+                  "@" : {
+                    "value" : "{color.on-secondary.container.@.value}"
+                  }
+                },
+                "opacity" : {
+                  "value" : "0"
+                }
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.hover.value}"
+                    }
+                  }
+                },
+                "background" : {
+                  "@" : {
+                    "value" : "{color.switch-bg.@.value}"
+                  }
+                }
+              }
+            },
+            "focus" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.focus.value}"
+                    }
+                  }
+                },
+                "background" : {
+                  "@" : {
+                    "value" : "{color.switch-bg.@.value}"
+                  }
+                }
+              }
+            },
+            "active" : {
+              "btn" : {
+                "state" : {
+                  "layer" : {
+                    "opacity" : {
+                      "value" : "{opacity.active.value}"
+                    }
+                  }
+                },
+                "background" : {
+                  "@" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                }
+              }
+            },
+            "selected" : {
+              "btn" : {
+                "background" : {
+                  "@" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                },
+                "color" : {
+                  "@" : {
+                    "value" : "{color.secondary.@.value}"
+                  }
+                },
+                "border" : {
+                  "color" : {
+                    "@" : {
+                      "value" : "{color.switch-bg.@.value}"
+                    }
+                  }
+                },
+                "state" : {
+                  "layer" : {
+                    "color" : {
+                      "@" : {
+                        "value" : "{color.on-secondary.container.@.value}"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "payment-switch" : {
+          "source" : "user"
+        },
+        "secondary" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

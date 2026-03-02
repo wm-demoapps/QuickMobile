@@ -1,0 +1,28 @@
+<wm-partial name="MyProfile" type="leftnav">
+    <wm-container direction="column" alignment="middle-left" width="fill" name="container1" variant="default:"
+        height="hug" gap="4" wrap="false">
+        <wm-breadcrumb dataset="bind:Variables.myAccountBreadCamp.dataSet" class="attribute-based" name="breadcrumb1"
+            itemid="id" itemlabel="label" itemlink="link"></wm-breadcrumb>
+        <wm-label padding="unset" caption="My Account" class="h1" type="p" name="label1" variant="default:h1">
+        </wm-label>
+    </wm-container>
+    <wm-nav name="leftnavigation" type="pills" layout="stacked" class="nav-primary" variant="custom:primary">
+        <wm-nav-item name="list_order">
+            <wm-anchor caption="Pending Orders" name="orderLink" iconclass="wi wi-file"
+                on-click="Actions.goToPage_MyProfile.invoke()">
+            </wm-anchor>
+        </wm-nav-item>
+        <wm-nav-item name="list_inventory">
+            <wm-anchor caption="Inventory" name="inventoryLink" iconclass="wi wi-tag"
+                on-click="Actions.goToPage_testnav.invoke()"></wm-anchor>
+        </wm-nav-item>
+        <wm-nav-item name="list_support">
+            <wm-anchor caption="Support Calls" name="supportLink" iconclass="wi wi-envelope"></wm-anchor>
+        </wm-nav-item>
+        <wm-nav-item name="nav_item5">
+            <wm-anchor name="anchor5" iconclass="wi wi-file" class="anchor-secondary-h6" variant="custom:secondary-h6">
+            </wm-anchor>
+        </wm-nav-item>
+        <wm-nav-item name="nav_item5_1"></wm-nav-item>
+    </wm-nav>
+</wm-partial>

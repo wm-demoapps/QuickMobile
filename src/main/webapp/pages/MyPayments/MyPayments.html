@@ -1,0 +1,38 @@
+<wm-page name="page" pagetitle="My Payments">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="column" alignment="top-center" gap="4" width="fill" name="container7_1"
+                variant="page-bg" wrap="false" class="container-page-bg" padding="12px unset 80px unset"
+                clipcontent="false">
+                <wm-container direction="column" alignment="top-left" gap="18" name="container24"
+                    variant="bg-transparent" wrap="false" clipcontent="false"
+                    class="container-bg-transparent col-lg-10 col-md-12 col-xs-12">
+                    <wm-breadcrumb dataset="bind:Variables.myAccountBreadCamp.dataSet" class="attribute-based"
+                        name="breadcrumb1" itemid="id" itemlabel="label" itemlink="link"></wm-breadcrumb>
+                    <wm-container direction="column" alignment="middle-left" gap="4" width="fill" name="container25"
+                        class="container-bg-transparent" variant="bg-transparent" wrap="false" clipcontent="false">
+                        <wm-label padding="unset" caption="My Account" class="h2" type="p" name="label1"
+                            variant="default:h2"></wm-label>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" name="container5" variant="custom:myprofile"
+                    clipcontent="false" class="col-lg-10 col-md-12 col-xs-12 rounded-3 container-myprofile">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="20%" name="container6"
+                        class="container-bg-transparent d-block border-end" variant="custom:bg-transparent"
+                        content="MyProfileLeftNav" clipcontent="false" height="fill" padding="32px 24px 32px 32px">
+                    </wm-container>
+                    <wm-container direction="column" alignment="top-left" gap="4" width="80%" name="container6_1"
+                        class="container-bg-transparent mb-12" variant="bg-transparent" wrap="false" height="fill"
+                        clipcontent="false" padding="32px">
+                        <wm-label padding="unset" caption="Payments" class="label-h2-bold" type="p" name="label2"
+                            variant="h2-bold"></wm-label>
+                        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container7"
+                            class="app-container-default d-block" variant="default" content="Payments"></wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+</wm-page>

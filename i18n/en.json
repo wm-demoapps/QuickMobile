@@ -1,0 +1,52 @@
+{
+  "messages" : {
+    "TXT_Click_here" : "click here",
+    "BTN_Explore_all_plans" : "Explore all plans",
+    "LBL_Smart_Phones" : "Smart Phones",
+    "LBL_LOGIN_APPLE" : "Login with Apple",
+    "LBL_Browse_all_plans" : "Browse all plans",
+    "LBL_FAQs" : "FAQs",
+    "BTN_See_More" : "See More",
+    "LBL_Latest" : "Latest",
+    "LBL_Simple_Steps" : "Simple Steps",
+    "LBL__NOT_SURE" : "Not sure which plan to choose? Try our Plan Quiz —",
+    "BTN_Buy_Now" : "Buy Now",
+    "LBL_Price_Plans" : "Price Plans",
+    "BTN_Select_Unlimited" : "Select",
+    "LBL_LETS_KEEP_IN_TOUCH" : "Lets keep in touch",
+    "TXT_Why_This_Plan" : "Why This Plan?",
+    "LABEL_SKIP" : "Skip »",
+    "LBL_LOGIN_CAPTION" : "Welcome to Quick Mobile",
+    "LABEL_BILLING" : "Billing",
+    "LBL_4_steps" : "4 steps. Zero hassle.",
+    "LBL_COPYRIGHTS" : "Copyright © 2025 Quick Mobile. All Rights Reserved",
+    "LABEL_CHECK_OUT" : "Check out",
+    "LBL_DASH_MOBILE_DESC" : "Take a closer look at our latest models and experience the perfect blend  of style and performance.",
+    "LBL_Continue" : "Continue",
+    "LBL_Yearly" : "Yearly",
+    "LBL_Start_Saving_On_Wireless_Today" : "Start Saving On Wireless Today",
+    "LBL_Monthly" : "Monthly",
+    "LBL_Your_Perfect_Mobile_Fit_Awaits" : "Your Perfect Mobile  Fit Awaits",
+    "LBL_Taxes_Fees_included" : "Taxes & Fees included",
+    "LBL_KEEP_TOUCH_DESC" : "Don’t miss out on fresh offers and updates from Quick Mobile.",
+    "LABEL_ADDRESS_DETAILS" : "Address Details",
+    "LBL_Frequently_Asked_Questions" : "Frequently Asked Questions",
+    "LBL_Dashbaord_PLAN_DESC" : "No Price Increases Ever!  |  Three 5G Networks  |  2 Minute Customer Care",
+    "LBL_Login_Desc" : "Nice to see you again",
+    "BTN_Explore_all_phones" : "Explore all phones",
+    "LBL_Broadband_Facts" : "Broadband Facts",
+    "LBL_ICCID_Code" : "ICCID Code",
+    "LBL_Need_New_Phone" : "Need a New Phone?"
+  },
+  "formats" : {
+    "date" : "MMM d, y",
+    "time" : "h:mm:ss a",
+    "currency" : "USD"
+  },
+  "files" : {
+    "angular" : "en",
+    "fullCalendar" : null,
+    "moment" : null
+  },
+  "prefabMessages" : { }
+}

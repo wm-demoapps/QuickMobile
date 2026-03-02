@@ -1,0 +1,492 @@
+<wm-page name="page" pagetitle="DeviceDetails">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="column" alignment="top-center" gap="8" width="fill" name="containerouterdetails"
+                class="container-page-bg" variant="page-bg" wrap="false">
+                <wm-container direction="column" alignment="top-left" gap="4" name="containerinnerdetails"
+                    class="container-bg-transparent col-lg-10 col-md-11 col-xs-11" variant="bg-transparent" wrap="false"
+                    clipcontent="false" padding="12px unset">
+                    <wm-container direction="column" alignment="top-left" gap="4" width="hug" name="container3"
+                        wrap="false" show="true" class="container-bg-transparent" variant="bg-transparent">
+                        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container1"
+                            class="app-container-default" variant="default">
+                            <wm-nav type="tabs" autoclose="outsideClick" name="nav1"
+                                dataset="bind:Variables.stvBrands.dataSet" layout="justified"
+                                selecteditem="bind:Variables.stvBrands.dataSet[Page.activetabindex]" show="false">
+                                <wm-nav-item name="nav_item1">
+                                    <wm-anchor caption="Link 1" name="anchor1" variant="standard"></wm-anchor>
+                                </wm-nav-item>
+                                <wm-nav-item name="nav_item2">
+                                    <wm-anchor caption="Link 2" name="anchor2" variant="standard"></wm-anchor>
+                                </wm-nav-item>
+                                <wm-nav-item name="nav_item3">
+                                    <wm-anchor caption="Link 3" name="anchor3" variant="standard"></wm-anchor>
+                                </wm-nav-item>
+                            </wm-nav>
+                        </wm-container>
+                        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container2"
+                            class="app-container-default" variant="default">
+                            <wm-breadcrumb dataset="bind:Variables.DeviceDetailsBreadCramp.dataSet"
+                                class="attribute-based" name="breadcrumb2"></wm-breadcrumb>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-center" gap="32" width="fill" name="container4"
+                        class="app-container-default" variant="default" wrap="true" show="true" padding="20px unset"
+                        columngap="32" clipcontent="false">
+                        <wm-container direction="column" alignment="top-center" gap="4" name="container6"
+                            class="container-bg-white rounded-3 col-lg-5 col-md-12 col-xs-12" variant="bg-white"
+                            wrap="false" padding="32px" clipcontent="false">
+                            <!-- <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                                name="container8" class="container-bg-white-lg" variant="bg-white-lg" wrap="false"> -->
+                            <wm-picture resizemode="contain" name="picture1" class="img-rounded"
+                                variant="default:rounded" width="400px" height="400px"
+                                picturesource="bind:(Variables.wsGetMobileDetails.dataSet.data[0].attachment | filter: {name: 'productimage'})[0].url">
+                            </wm-picture>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container40"
+                                class="container-bg-transparent" variant="bg-transparent">
+                                <wm-list listclass="list-group justify-content-center"
+                                    itemclass="list-group-item p-0 border-0" template="true" template-name="Text List"
+                                    itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-devicedetail"
+                                    statehandler="URL" name="stvProductImagesList1"
+                                    dataset="bind:Variables.stvProductImages.dataSet" navigation="Basic"
+                                    variant="devicedetail" direction="horizontal"
+                                    on-click="stvProductImagesList1Click($event, widget)" nodatamessage="">
+                                    <wm-listtemplate layout="inline" name="listtemplate4">
+                                        <wm-container direction="column" alignment="top-left" gap="0" width="fill"
+                                            wrap="false" class="app-container-default" variant="default"
+                                            name="list_text" height="hug">
+                                            <wm-picture resizemode="contain" name="picture7" class="img-rounded"
+                                                variant="default:rounded"
+                                                picturesource="bind:Widgets.stvProductImagesList1.currentItem.url"
+                                                width="80px" height="80px"></wm-picture>
+                                        </wm-container>
+                                    </wm-listtemplate>
+                                </wm-list>
+                            </wm-container>
+                            <!-- </wm-container> -->
+                        </wm-container>
+                        <wm-container direction="column" alignment="top-left" gap="12" height="hug" name="container5"
+                            class="app-container-default container-bg-white-lg container-bg-transparent col-lg-6 col-md-12 col-xs-12"
+                            variant="bg-transparent" clipcontent="false">
+                            <wm-container direction="column" alignment="top-left" gap="20" width="fill" height="hug"
+                                name="device_header_section" class="container-bg-transparent">
+                                <wm-label name="device_name"
+                                    caption="bind:Variables.wsGetMobileDetails.dataSet.data[0].name"
+                                    class="label-Secondary_36px_semibold" variant="Secondary_36px_semibold"></wm-label>
+                                <wm-container direction="row" alignment="center" gap="8" width="hug" height="hug"
+                                    name="price_container">
+                                    <wm-label name="device_price"
+                                        caption="bind: Variables.wsGetMobileDetails.dataSet.data[0].productOfferingPrice[0].price.value | toCurrency: '$': '2'"
+                                        class="label-h2-24-medium" variant="h2-24-medium"></wm-label>
+                                    <wm-label name="device_original_price"
+                                        caption="bind:Variables.wsGetMobileDetails.dataSet.data[0].productOfferingPrice[1] ? (Variables.wsGetMobileDetails.dataSet.data[0].productOfferingPrice[1].price.unit + Variables.wsGetMobileDetails.dataSet.data[0].productOfferingPrice[1].price.value) : ''"
+                                        class="h4 text-muted " variant="text:muted"></wm-label>
+                                </wm-container>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-left" gap="0" width="fill" height="hug"
+                                name="color_selection_section" class="container-bg-transparent" clipcontent="false"
+                                overflow="No scrolling">
+                                <wm-container direction="row" alignment="top-left" gap="4" width="20%"
+                                    name="container72" class="app-container-default" variant="default" wrap="false"
+                                    padding="11.5px unset" clipcontent="false">
+                                    <wm-label name="color_label" caption="Select color :"
+                                        class="fs-body-medium text-secondary" variant="text:secondary" width="100%">
+                                    </wm-label>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-left" gap="0" width="fill"
+                                    name="container53" class="app-container-default" variant="default"
+                                    clipcontent="false">
+                                    <wm-list listclass="list-group" itemclass="list-group-item" template="true"
+                                        template-name="Text List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                        class="media-list list-colors" statehandler="URL" name="stvColorOptionsList1"
+                                        dataset="bind:Variables.stvColorOptions.dataSet" navigation="Basic"
+                                        variant="colors" direction="horizontal"
+                                        on-select="stvColorOptionsList1Select(widget, $data)"
+                                        on-beforedatarender="stvColorOptionsList1Beforedatarender(widget, $data)"
+                                        selectfirstitem="false" on-render="stvColorOptionsList1Render(widget, $data)"
+                                        nodatamessage="">
+                                        <wm-listtemplate layout="inline" name="listtemplate2">
+                                            <wm-button class="btn-color-list" caption="" type="button" margin="unset"
+                                                name="button7" variant="color-list"
+                                                conditionalstyle="bind:{'background-color': Variables.stvColorOptions.dataSet[$i].hexaCode}"
+                                                on-click="button7Click($event, widget, item, currentItemWidgets)"
+                                                width="18px" height="18px"></wm-button>
+                                        </wm-listtemplate>
+                                    </wm-list>
+                                </wm-container>
+                            </wm-container>
+                            <wm-container direction="row" alignment="center" gap="8" width="fill" height="hug"
+                                name="storage_selection_row">
+                                <wm-list listclass="list-group" itemclass="list-group-item border-0" template="true"
+                                    template-name="Text List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                    class="media-list list-colors" statehandler="URL" name="stvStorageOptionsList1"
+                                    dataset="bind:Variables.stvStorageOptions.dataSet" navigation="Basic"
+                                    variant="colors" on-select="stvStorageOptionsList1Select(widget, $data)"
+                                    on-render="stvStorageOptionsList1Render(widget, $data)" direction="horizontal"
+                                    nodatamessage="">
+                                    <wm-listtemplate layout="inline" name="listtemplate3">
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container53_1" class="app-container-default" variant="default">
+                                            <wm-button class="btn-filled btn-default"
+                                                caption="bind:Widgets.stvStorageOptionsList1.currentItem.displayValue"
+                                                type="button" margin="unset" name="button4" variant="filled:default">
+                                            </wm-button>
+                                        </wm-container>
+                                    </wm-listtemplate>
+                                </wm-list>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-left" gap="16" width="fill" height="72"
+                                name="specifications_grid" class="container-bg-transparent" clipcontent="false">
+                                <wm-container direction="row" alignment="middle-left" gap="4" height="fill"
+                                    name="spec_screen" class="container-bg-white rounded-1 col-lg-4 col-md-4 col-xs-4"
+                                    clipcontent="false" variant="bg-white" padding="12px">
+                                    <wm-container direction="row" alignment="middle-left" gap="8" width="fill"
+                                        name="container67" variant="default" clipcontent="false">
+                                        <wm-icon name="screen_icon" iconclass="fa fa-mobile" class="fa-sm"
+                                            variant="default:sm"></wm-icon>
+                                        <wm-container direction="column" alignment="middle-left" gap="0" width="70%"
+                                            name="container54" variant="bg-transparent" wrap="false"
+                                            class="container-bg-transparent" clipcontent="false">
+                                            <wm-label name="screen_label" caption="Screen size" variant="Muted_Large"
+                                                class="fs-body-medium text-muted text-ellipsis"></wm-label>
+                                            <wm-label name="screen_value" caption="bind:getSpecValue('ScreenSize')"
+                                                class="label-h5-14-medium-black text-secondary text-ellipsis"
+                                                variant="h5-14-medium-black"></wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-left" gap="4" height="fill"
+                                    name="spec_cpu" class="container-bg-white rounded-1 col-lg-4 col-md-4 col-xs-4"
+                                    clipcontent="false" variant="bg-white" padding="12px">
+                                    <wm-container direction="row" alignment="middle-left" gap="8" width="fill"
+                                        name="container68" variant="default" clipcontent="false">
+                                        <wm-icon name="cpu_icon" iconclass="fa fa-microchip" class="fa-sm"
+                                            variant="default:sm"></wm-icon>
+                                        <wm-container direction="column" alignment="top-left" gap="0" width="70%"
+                                            name="container55" variant="bg-transparent" wrap="false"
+                                            class="container-bg-transparent" clipcontent="false">
+                                            <wm-label name="cpu_label" caption="CPU"
+                                                class="fs-body-medium text-muted text-ellipsis" variant="Muted_Large">
+                                            </wm-label>
+                                            <wm-label name="cpu_value" caption="bind:getSpecValue('CPU')"
+                                                class="label-h5-14-medium-black text-secondary text-ellipsis"
+                                                variant="h5-14-medium-black"></wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-left" height="fill" name="spec_cores"
+                                    class="container-bg-white rounded-1 col-lg-4 col-md-4 col-xs-4" clipcontent="false"
+                                    variant="bg-white" wrap="false" padding="12px">
+                                    <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                        name="container65" variant="default" clipcontent="false">
+                                        <wm-icon name="cores_icon" iconclass="fa fa-server" class="fa-sm"
+                                            variant="default:sm"></wm-icon>
+                                        <wm-container direction="column" alignment="top-left" gap="0" width="70%"
+                                            name="container56" variant="bg-transparent" wrap="false"
+                                            class="container-bg-transparent" clipcontent="false">
+                                            <wm-label name="cores_label" caption="Number of Cores"
+                                                class="fs-body-medium text-muted text-ellipsis" variant="Muted_Large">
+                                            </wm-label>
+                                            <wm-label name="cores_value" caption="bind:getSpecValue('Number Of Cores')"
+                                                class="label-h5-14-medium-black text-secondary text-ellipsis"
+                                                variant="h5-14-medium-black"></wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-left" gap="16" width="fill" height="72"
+                                name="specifications_grid2" class="container-bg-transparent" clipcontent="false">
+                                <wm-container direction="row" alignment="middle-left" gap="4" height="fill"
+                                    name="spec_camera_main"
+                                    class="container-bg-white rounded-1 col-lg-4 col-md-4 col-xs-4" clipcontent="false"
+                                    variant="bg-white" padding="12px">
+                                    <wm-container direction="row" alignment="middle-left" gap="8" width="fill"
+                                        name="container66" variant="default" clipcontent="false">
+                                        <wm-icon name="camera_main_icon" iconclass="fa fa-camera" class="fa-sm"
+                                            variant="default:sm"></wm-icon>
+                                        <wm-container direction="column" alignment="top-left" gap="0" width="70%"
+                                            name="container57" variant="bg-transparent" wrap="false"
+                                            class="container-bg-transparent" clipcontent="false">
+                                            <wm-label name="camera_main_label" caption="Main camera"
+                                                class="fs-body-medium text-muted text-ellipsis" variant="Muted_Large">
+                                            </wm-label>
+                                            <wm-label name="camera_main_value" caption="bind:getSpecValue('MainCamera')"
+                                                class="label-h5-14-medium-black text-secondary text-ellipsis"
+                                                variant="h5-14-medium-black"></wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-left" gap="4" height="fill"
+                                    name="spec_camera_front"
+                                    class="container-bg-white rounded-1 col-lg-4 col-md-4 col-xs-4" clipcontent="false"
+                                    variant="bg-white" padding="12px">
+                                    <wm-container direction="row" alignment="middle-left" gap="8" width="fill"
+                                        name="container70" variant="default" clipcontent="false">
+                                        <wm-icon name="camera_front_icon" iconclass="fa fa-camera" class="fa-sm"
+                                            variant="default:sm"></wm-icon>
+                                        <wm-container direction="column" alignment="top-left" gap="0" width="70%"
+                                            name="container58" variant="bg-transparent" wrap="false"
+                                            class="container-bg-transparent" clipcontent="false">
+                                            <wm-label name="camera_front_label" caption="Front-camera"
+                                                class="fs-body-medium text-muted text-ellipsis" variant="Muted_Large">
+                                            </wm-label>
+                                            <wm-label name="camera_front_value"
+                                                caption="bind:getSpecValue('FrontCamera')"
+                                                class="label-h5-14-medium-black text-secondary text-ellipsis"
+                                                variant="h5-14-medium-black"></wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-left" gap="4" height="fill"
+                                    name="spec_battery" class="container-bg-white rounded-1 col-lg-4 col-md-4 col-xs-4"
+                                    clipcontent="false" variant="bg-white" padding="12px">
+                                    <wm-container direction="row" alignment="middle-left" gap="8" width="fill"
+                                        name="container71" variant="default" clipcontent="false">
+                                        <wm-icon name="battery_icon" iconclass="fa fa-battery-full" class="fa-sm"
+                                            variant="default:sm"></wm-icon>
+                                        <wm-container direction="column" alignment="top-left" gap="0" width="70%"
+                                            name="container59" variant="bg-transparent" wrap="false"
+                                            class="container-bg-transparent" clipcontent="false">
+                                            <wm-label name="battery_label" caption="Battery capacity"
+                                                class="fs-body-medium text-muted text-ellipsis" variant="Muted_Large">
+                                            </wm-label>
+                                            <wm-label name="battery_value" caption="bind:getSpecValue('Battery')"
+                                                class="label-h5-14-medium-black text-secondary text-ellipsis"
+                                                variant="h5-14-medium-black"></wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-container>
+                            <wm-container direction="column" alignment="top-left" gap="8" width="fill" height="hug"
+                                name="description_section">
+                                <wm-label name="description_text"
+                                    caption="bind:Variables.wsGetMobileDetails.dataSet.data[0].description"
+                                    class="p  text-ellipsis" height="50px"></wm-label>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-left" gap="4" width="fill" height="hug"
+                                name="action_buttons_row">
+                                <wm-button name="btn_wishlist" caption="Add to Wishlist"
+                                    class="btn-secondary btn-outlined-default rounded-4"
+                                    on-tap="wishlist_btnTap($event, widget)" width="100%"></wm-button>
+                                <wm-button name="btn_add_cart" caption="Add to Cart"
+                                    class="btn-filled-primary btn-filled btn-secondary rounded-4"
+                                    variant="filled:secondary" width="100%"
+                                    on-click="btn_add_cartClick($event, widget)"></wm-button>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-center" gap="32" width="fill" height="hug"
+                                name="features_row">
+                                <wm-container direction="row" alignment="middle-center" gap="16" width="fill"
+                                    height="fill" name="feature_delivery" class="container-bg-transparent"
+                                    clipcontent="false">
+                                    <wm-icon name="delivery_icon" iconclass="fa fa-truck" class="fa-sm"
+                                        variant="default:sm"></wm-icon>
+                                    <wm-container direction="column" alignment="top-left" gap="4" width="hug"
+                                        name="container60" variant="default" wrap="false">
+                                        <wm-label name="delivery_label" caption="Free Delivery"
+                                            class="label-h6-12-meduim-itemcount text-muted"
+                                            variant="h6-12-meduim-itemcount"></wm-label>
+                                        <wm-label name="delivery_time" caption="1-2 day"
+                                            class="label-body_Medium_14px_medium_Text_Primary"
+                                            variant="body_Medium_14px_medium_Text_Primary"></wm-label>
+                                    </wm-container>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-center" gap="16" width="fill"
+                                    height="fill" name="feature_stock" class="container-bg-transparent"
+                                    clipcontent="false">
+                                    <wm-icon name="stock_icon" iconclass="fa fa-building" class="fa-sm"
+                                        variant="default:sm"></wm-icon>
+                                    <wm-container direction="column" alignment="top-left" gap="4" width="hug"
+                                        name="container61" variant="default" wrap="false">
+                                        <wm-label name="stock_label" caption="In Stock"
+                                            class="label-body_Small_12px_medium_Text_Secodary text-muted"
+                                            variant="body_Small_12px_medium_Text_Secodary"></wm-label>
+                                        <wm-label name="stock_status" caption="Today"
+                                            class="label-body_Medium_14px_medium_Text_Primary"
+                                            variant="body_Medium_14px_medium_Text_Primary"></wm-label>
+                                    </wm-container>
+                                </wm-container>
+                                <wm-container direction="row" alignment="middle-center" gap="16" width="fill"
+                                    height="fill" name="feature_guarantee" class="container-bg-transparent"
+                                    clipcontent="false" padding="unset unset unset 20px">
+                                    <wm-icon name="guarantee_icon" iconclass="fa fa-shield" class="fa-sm"
+                                        variant="default:sm"></wm-icon>
+                                    <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                        name="container62" variant="default" wrap="false" clipcontent="false">
+                                        <wm-label name="guarantee_label" caption="Guaranteed"
+                                            class="label-h6-12-meduim-itemcount text-muted"
+                                            variant="body_Small_12px_medium_Text_Secodary"></wm-label>
+                                        <wm-label name="guarantee_period" caption="1 year"
+                                            class="label-body_Medium_14px_medium_Text_Primary"
+                                            variant="body_Medium_14px_medium_Text_Primary"></wm-label>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="column" alignment="middle-left" gap="4" width="fill" name="container31"
+                        class="app-container-default" variant="default" wrap="false" padding="32px unset unset 70px">
+                        <wm-label padding="unset" caption="Get the highlights." class="h1" type="p" name="label25"
+                            variant="default:h1"></wm-label>
+                        <wm-container direction="column" alignment="middle-left" gap="4" width="fill"
+                            name="container31_1" class="app-container-default" variant="default" wrap="false"
+                            padding="30px unset unset unset">
+                            <wm-picture resizemode="contain" name="picture3" class="img-rounded"
+                                variant="default:rounded"
+                                picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Item [media-card-gallery-item-1].png"
+                                width="1000px" height="550px"></wm-picture>
+                        </wm-container>
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container32"
+                            class="app-container-default" variant="default">
+                            <wm-picture resizemode="contain" name="picture4" class="img-rounded"
+                                variant="default:rounded"
+                                picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Div [aap-media-card-gallery].png">
+                            </wm-picture>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container33"
+                        class="app-container-default" variant="default" wrap="false">
+                        <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container34"
+                            class="app-container-default" variant="default" padding="77px unset unset 72px"
+                            wrap="false">
+                            <wm-label padding="unset" caption="Take a closer look." class="h1" type="p" name="label26"
+                                variant="default:h1"></wm-label>
+                        </wm-container>
+                        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container35"
+                            class="container-bg-white" variant="bg-white">
+                            <wm-picture resizemode="contain" name="picture5" class="img-rounded"
+                                variant="default:rounded"
+                                picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Image.png">
+                            </wm-picture>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container36"
+                        class="app-container-default" variant="default">
+                        <wm-picture resizemode="contain" name="picture6" class="img-rounded" variant="default:rounded"
+                            picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Div [aap-product-viewer-fallback].png">
+                        </wm-picture>
+                    </wm-container>
+                    <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container37"
+                        class="app-container-default" variant="default" wrap="false">
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container38"
+                            class="container-devicedetails_takeLook" variant="devicedetails_takeLook"
+                            padding="unset unset 70px unset">
+                            <wm-picture resizemode="contain" name="picture7_1" class="img-rounded"
+                                variant="default:rounded"
+                                picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Image.svg">
+                            </wm-picture>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="row" alignment="middle-center" gap="0" width="fill" name="container39"
+                        class="container-bg-transparent mb-12" variant="bg-transparent">
+                        <wm-picture resizemode="cover" name="picture8" class="img-rounded" variant="default:rounded"
+                            picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Image (2).png">
+                        </wm-picture>
+                    </wm-container>
+                    <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="container40_1"
+                        class="container-deviceDetailsGreatPowers mb-12" variant="deviceDetailsGreatPowers"
+                        wrap="false">
+                        <wm-container direction="column" alignment="middle-center" gap="12" width="fill"
+                            name="container41" class="app-container-default " variant="default" wrap="false">
+                            <wm-picture resizemode="contain" name="picture9" class="img-rounded"
+                                variant="default:rounded"
+                                picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Image (1).svg">
+                            </wm-picture>
+                            <wm-label padding="unset" caption="Great powers come with " class="h3 bold mb-4" type="p"
+                                name="label27" variant="default:h3"></wm-label>
+                            <wm-label padding="unset" caption="great privacy." class="h3 bold" type="p" name="label28"
+                                variant="default:h3"></wm-label>
+                            <wm-container direction="row" alignment="top-center" gap="30" width="fill"
+                                name="container42" class="app-container-default" variant="default" padding="unset 230px"
+                                wrap="false">
+                                <wm-label padding="unset"
+                                    caption="bind:'Apple&nbsp;Intelligence is designed to '+'protect your privacy at every step. It’s'+'integrated into the core of iPhone '+'through on-device processing. So it’s '+'aware of your personal information '+'without collecting your personal '+'information.'"
+                                    class="p" type="p" name="label29" variant="default:p"></wm-label>
+                                <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                    name="container43" class="app-container-default" variant="default"
+                                    clipcontent="false">
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="hug"
+                                        name="container44" variant="default">
+                                        <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                            name="container45" variant="default" clipcontent="false" wrap="false">
+                                            <wm-label padding="unset" caption="And with " class="p" type="p"
+                                                name="label30" variant="default:p"></wm-label>
+                                            <wm-label padding="unset" caption="groundbreaking Private Cloud Compute"
+                                                class="p bold" type="p" name="label31" variant="default:p"></wm-label>
+                                            <wm-label padding="unset"
+                                                caption="bind:', Apple&nbsp;Intelligence can '+'draw on larger Apple-designed server-'+'based models, running on Apple '+'silicon, to handle more complex '+'requests for you while protecting your '+'privacy.'"
+                                                class="p" type="p" name="label32" variant="default:p"></wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                                name="container46" class="app-container-default" variant="default">
+                                <wm-anchor margin="unset 0.5em" name="anchor4" variant="deviceDetailsAnchor"
+                                    caption="Learn more about Apple Intelligence" class="anchor-deviceDetailsAnchor">
+                                </wm-anchor>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container48"
+                        class="container-DeviceDetailsBoostProductvity" variant="DeviceDetailsBoostProductvity">
+                        <wm-tabs type="static" statehandler="URL" name="tabs1" variant="standard">
+                            <wm-tabpane title="Boost your productivity" name="tabpane1">
+                                <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                                    name="container48_1" class="app-container-default" variant="default" wrap="false">
+                                    <wm-label padding="unset"
+                                        caption="Explore new tools that help you write, focus, and communicate."
+                                        class="p bold" type="p" name="label33" variant="default:p"></wm-label>
+                                    <wm-picture resizemode="contain" name="picture10" class="img-rounded"
+                                        variant="default:rounded"
+                                        picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Div [bento].png">
+                                    </wm-picture>
+                                </wm-container>
+                            </wm-tabpane>
+                            <wm-tabpane title="Express yourself visually" name="tabpane2">
+                                <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                                    name="container49" class="app-container-default" variant="default" wrap="false">
+                                    <wm-label padding="unset"
+                                        caption="Explore new tools that help you write, focus, and communicate."
+                                        class="p bold" type="p" name="label34" variant="default:p"></wm-label>
+                                    <wm-picture resizemode="contain" name="picture11" class="img-rounded"
+                                        variant="default:rounded"
+                                        picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Div [bento].png">
+                                    </wm-picture>
+                                </wm-container>
+                            </wm-tabpane>
+                            <wm-tabpane title="A new era for Siri" name="tabpane3">
+                                <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                                    name="container50" class="app-container-default" variant="default" wrap="false">
+                                    <wm-label padding="unset"
+                                        caption="Explore new tools that help you write, focus, and communicate."
+                                        class="p bold" type="p" name="label35" variant="default:p"></wm-label>
+                                    <wm-picture resizemode="contain" name="picture12" class="img-rounded"
+                                        variant="default:rounded"
+                                        picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Div [bento].png">
+                                    </wm-picture>
+                                </wm-container>
+                            </wm-tabpane>
+                        </wm-tabs>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container51"
+                        class="app-container-default" variant="default" content="DeviceList">
+                        <wm-param name="brandName" value="Apple" type="string"></wm-param>
+                        <wm-param name="fromPage" value="DeviceDetails" type="string"></wm-param>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container52"
+                        class="app-container-default" variant="default" content="PartialFAQ"></wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+    <wm-container name="containerMiniCart"
+        show="bind:(App.Variables.wsGetCartByUserId.dataSet &amp;&amp; App.Variables.wsGetCartByUserId.dataSet.data[0]&amp;&amp; App.Variables.wsGetCartByUserId.dataSet.data[0].cartItem.length>0)"
+        direction="column" gap="0" alignment="middle-left" width="fill" height="hug" class="container-bg-white bottom-0"
+        variant="bg-white" position="sticky" zindex="1" padding="24px 60px">
+        <wm-container name="partialContainer" content="PartialMiniCart" width="100%" clipcontent="false">
+            <wm-param name="toPageName" value="DeviceDetails" type="string"></wm-param>
+        </wm-container>
+    </wm-container>
+</wm-page>

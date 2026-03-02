@@ -1,0 +1,321 @@
+/* font families */
+@font-face {
+    font-family: 'Inter';
+    src: url('resources/fonts/Inter-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter-medium';
+    src: url('resources/fonts/Inter-Medium.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter-semibold';
+    src: url('resources/fonts/Inter-SemiBold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Inter-bold';
+    src: url('resources/fonts/Inter-Bold.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* project customization */
+.wm-app .app-label.text-primary {
+    background: var(--wm-color-primary);
+    -webkit-background-clip: text !important;
+}
+
+/* badge  */
+.wm-app a .badge,
+.wm-app .app-anchor .badge {
+    right: -10px;
+    top: 8px;
+    border: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-white);
+}
+
+/* default list */
+.wm-app .app-list-item {
+    border-radius: var(--wm-radius-lg) !important;
+    border: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-border-color5);
+}
+
+.wm-app .app-list-item.active {
+    border: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-transparent);
+}
+
+/* plans list */
+.wm-app .list-plans .app-list-item {
+    border-color: var(--wm-color-transparent) !important;
+    /* border-radius: var(--wm-radius-lg) !important; */
+}
+
+/* shopping cart list */
+.wm-app .list-shopping-cart .app-list-item {
+    border-color: var(--wm-color-transparent) !important;
+    /* border-radius: var(--wm-radius-lg) !important; */
+}
+
+.wm-app .list-plans .app-list-item.active {
+    border-color: var(--wm-color-primary-container) !important;
+    box-shadow: var(--wm-elevation-shadow-5) !important;
+    /* background: var(--wm-color-border-gradient-white) padding-box,
+        var(--wm-color-primary) border-box; */
+}
+
+.wm-app .list-plansinner .app-list-item.active {
+    box-shadow: none !important;
+}
+
+/* myoders list */
+.wm-app .list-myorders .app-list-item {
+    border-radius: var(--wm-radius-none) !important;
+}
+
+.wm-app .list-myorders .app-list-item:not(:last-child) {
+    border-bottom: var(--wm-border-width-base) dashed var(--wm-color-border) !important;
+}
+
+/* color list */
+.wm-app .list-colors .app-list-item {
+    border-width: var(--wm-border-width-0);
+}
+
+.wm-app .list-colors .app-list-item.active {
+    border-width: var(--wm-border-width-base);
+    border-color: var(--wm-color-primary-container);
+}
+
+/* services */
+.wm-app .list-servicesVariant .app-list-item {
+    border-radius: var(--wm-radius-sm) !important;
+}
+
+/* tabs */
+.wm-app .app-tabs .nav-tabs {
+    align-items: center;
+    justify-content: center;
+    gap: var(--wm-space-3);
+}
+
+.wm-app .tabs-shopAPhone.app-tabs .nav-tabs .tab-header .tab-heading {
+    border-radius: var(--wm-radius-xl);
+    min-width: 100px;
+}
+
+.wm-app .tabs-shopAPhone.app-tabs .nav-tabs .tab-header .tab-heading:hover {
+    --wm-tabs-item-heading-color: var(--wm-color-on-primary);
+}
+
+/* accordian */
+.wm-app .app-accordion-panel {
+    border: var(--wm-border-width-base) var(--wm-border-style-base) var(--wm-color-border-color5);
+}
+
+.wm-app .app-accordion-panel:has(.panel-heading.active) {
+    border-color: var(--wm-color-primary-container) !important;
+    box-shadow: var(--wm-elevation-shadow-5) !important;
+}
+
+.wm-app .app-accordion-panel .panel-heading .panel-action .wi-plus,
+.wm-app .app-accordion-panel .panel-heading .panel-action .wi-minus {
+    font-family: FontAwesome;
+}
+
+.wm-app .app-accordion-panel .panel-heading .panel-action .wi-plus:before {
+    content: "\f0dd";
+}
+
+.wm-app .app-accordion-panel .panel-heading .panel-action .wi-minus:before {
+    content: "\f0de";
+}
+
+/* buttons */
+.wm-app .btn-outlined.btn-primary {
+    border: 1px solid transparent;
+    /* Required for gradient border */
+    border-radius: 40px;
+    background: var(--wm-color-border-gradient-white) padding-box,
+        var(--wm-color-primary) border-box;
+}
+
+.wm-app .btn-outlined.btn-primary .btn-caption,
+.wm-app .btn-outlined.btn-primary .app-icon {
+    color: transparent;
+    -webkit-background-clip: text;
+    background-image: var(--wm-color-primary);
+}
+
+.wm-app .btn-check.btn {
+    position: absolute;
+    right: 0;
+}
+
+/* position */
+.wm-app .bottom-0 {
+    bottom: 0;
+}
+
+/* list */
+.wm-app .list-steps .app-list-item:nth-child(odd):not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    top: 30%;
+    width: 60px;
+    height: 30px;
+    background: url("https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Up_Arrow.svg") no-repeat center;
+    background-size: contain;
+}
+
+/* Up arrow after EVEN items (except last) */
+.wm-app .list-steps .app-list-item:nth-child(even):not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -60px;
+    bottom: 30%;
+    width: 60px;
+    height: 30px;
+    background: url("https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Down_Arrow.svg") no-repeat center;
+    background-size: contain;
+}
+
+/* form-control */
+.wm-app .app-composite-widget:has(.form-control:not(.ng-touched.ng-invalid):hover),
+.wm-app .app-composite-widget .form-control:hover,
+.wm-app .app-composite-widget.form-control:hover {
+    --wm-form-control-border-width: var(--wm-border-width-1);
+}
+
+.wm-app .form-control {
+    background: var(--wm-color-transparent);
+}
+
+/* wizard  vertical */
+.wm-app .app-wizard.vertical {
+    --wm-wizard-heading-width: 280px;
+}
+
+/* page background color */
+.wm-app .app-page-content {
+    /* background-image: linear-gradient(45deg, #FFFFFF 0%, rgba(99, 45, 233, 0.012) 12%, rgba(201, 0, 255, 0.08));
+    background-color: transparent !important; */
+}
+
+/* nav default is taking precedence so have written app.css*/
+.wm-app .nav-MyProfile.nav .app-nav-item:has(:hover) {
+    --wm-nav-item-background: var(--wm-color-primary-container) !important;
+    border-radius: var(--wm-radius-sm) !important;
+    /* --wm-nav-background: var(--wm-color-primary-container) !important; */
+}
+
+.wm-app .nav-MyProfile .app-nav-item:has(:hover) .icon-logos-footer,
+.wm-app .nav-MyProfile .app-nav-item:has(:active) .icon-logos-footer,
+.wm-app .nav-MyProfile .app-nav-item:has(:focus) .icon-logos-footer {
+    --wm-icon-color: var(--wm-color-surface);
+}
+
+.wm-app .nav-MyProfile.nav .app-nav-item:has(.active) {
+    --wm-nav-item-background: var(--wm-color-primary-container) !important;
+    border-radius: var(--wm-radius-sm) !important;
+}
+
+.wm-app .nav-MyProfile.nav .app-nav-item:has(.active) .anchor-myprofile,
+.wm-app .nav-MyProfile.nav .app-nav-item:has(.active) .icon-logos-footer {
+    --wm-icon-color: var(--wm-color-surface);
+    --wm-anchor-color: var(--wm-color-surface);
+}
+
+.wm-app .nav-MyProfile.nav .app-nav-item:has(:focus) {
+    --wm-nav-item-background: var(--wm-color-primary-container) !important;
+    border-radius: var(--wm-radius-sm) !important;
+}
+
+/* headernav */
+.wm-app .nav-header.nav .app-nav-item.active a {
+    --wm-anchor-color: var(--wm-color-secondary);
+    --wm-anchor-font-family: var(--wm-h2-font-family);
+}
+
+/* dialog */
+.wm-app .modal-backdrop {
+    --wm-modal-backdrop-opacity: 100%;
+    --wm-modal-backdrop-background: var(--wm-color-scrim-1);
+}
+
+/* wizard */
+.wm-app .app-wizard.wizard-quiz .app-wizard-heading .app-wizard-steps {
+    gap: 0;
+}
+
+.wm-app .app-wizard.wizard-quiz .app-wizard-heading .app-wizard-steps .app-wizard-step.disabled,
+.wm-app .app-wizard.wizard-quiz .app-wizard-heading .app-wizard-steps .app-wizard-step.current:not(:first-child) {
+    justify-content: flex-end;
+}
+
+.wm-app .app-wizard.wizard-quiz .app-wizard-heading .app-wizard-steps .app-wizard-step.disabled:not(.ng-star-inserted)::before {
+    content: "";
+    width: 100%;
+    height: 0;
+    position: relative;
+    display: block;
+    border-top: var(--wm-wizard-step-connector-width) var(--wm-wizard-step-connector-style) var(--wm-color-surface-container-low);
+}
+
+.wm-app .app-wizard.wizard-quiz .app-wizard-heading .app-wizard-steps .app-wizard-step.current:not(:first-child):not(.ng-star-inserted)::before {
+    content: "";
+    width: 100%;
+    height: 0;
+    position: relative;
+    display: block;
+    border-top: var(--wm-wizard-step-connector-width) var(--wm-wizard-step-connector-style) var(--wm-wizard-step-connector-color);
+}
+
+/* verticalwizard */
+.wm-app .app-wizard.vertical .app-wizard-heading .app-wizard-steps.nav-justified {
+    height: auto;
+}
+
+/* container */
+.wm-app .container-recommended.app-container.dashboard {
+    position: absolute;
+    top: -45px;
+    left: 22%;
+    padding: var(--wm-space-1) var(--wm-space-4);
+}
+
+.wm-app .container-recommended.app-container.plans {
+    position: absolute;
+    top: -38px;
+    left: 20%;
+    padding: var(--wm-space-1) var(--wm-space-4);
+}
+
+.wm-app .container-stepindicatior.app-container {
+    position: absolute;
+    bottom: 20%;
+    left: 14%;
+}
+
+.wm-app .container-recommended.cart.app-container {
+    position: absolute;
+    top: 2px;
+    z-index: 1;
+    left: 28px;
+}
+.wm-app .activatesimslider.app-container.container-stepindicatior {
+    bottom: 5%;
+    left: 10%;
+}
+
+/* select */
+.wm-app .brand.app-container .app-select-wrapper {
+    width: 100%;
+}

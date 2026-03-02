@@ -1,0 +1,89 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "52655498-1b4c-47f0-8c4e-463a0877fa54",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "quickmobileservices-develop.onwavemaker.com",
+  "basePath" : "/services",
+  "tags" : [ {
+    "name" : "getOrdersByUSerId"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/getOrderByUserId/ordersData" : {
+      "get" : {
+        "tags" : [ "getOrdersByUSerId" ],
+        "operationId" : "getOrdersByUSerId_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "userId",
+          "in" : "query",
+          "description" : "userId",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "name" : "url",
+          "in" : "query",
+          "description" : "url",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/getOrderByUserId/ordersData",
+      "x-WM-TAG" : "getOrdersByUSerId",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.getOrdersByUSerId.scheme}://${rest.getOrdersByUSerId.host}${rest.getOrdersByUSerId.basepath}/getOrderByUserId/ordersData"
+    }
+  },
+  "definitions" : {
+    "java.lang.Object" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getOrdersByUSerId.java.lang.Object",
+      "x-WM-TAGS" : [ "getOrdersByUSerId" ]
+    },
+    "RootResponse" : {
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/java.lang.Object"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getOrdersByUSerId.RootResponse",
+      "x-WM-TAGS" : [ "getOrdersByUSerId" ]
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "font" : {
+    "family" : {
+      "brand" : {
+        "value" : "Inter, Roboto, Arial, Helvetica, sans-serif"
+      }
+    }
+  },
+  "display" : {
+    "large" : {
+      "font-family" : {
+        "value" : "Inter-semibold, Roboto, Arial, Helvetica, sans-serif"
+      },
+      "font-size" : {
+        "value" : "60px"
+      },
+      "line-height" : {
+        "value" : "66px"
+      },
+      "letter-spacing" : {
+        "value" : "0.2px"
+      }
+    },
+    "medium" : {
+      "font-size" : {
+        "value" : "44px"
+      },
+      "font-family" : {
+        "value" : "Inter-bold, Roboto, Arial, Helvetica, sans-serif"
+      }
+    }
+  },
+  "h1" : {
+    "font-size" : {
+      "value" : "40px"
+    },
+    "line-height" : {
+      "value" : "46px"
+    },
+    "font-family" : {
+      "value" : "Inter-semibold, Roboto, Arial, Helvetica, sans-serif"
+    }
+  },
+  "h2" : {
+    "font-size" : {
+      "value" : "24px"
+    },
+    "line-height" : {
+      "value" : "normal"
+    },
+    "font-family" : {
+      "value" : "Inter-semibold, Roboto, Arial, Helvetica, sans-serif"
+    }
+  },
+  "h3" : {
+    "font-size" : {
+      "value" : "18px"
+    },
+    "line-height" : {
+      "value" : "22px"
+    },
+    "font-family" : {
+      "value" : "Inter-medium, Roboto, Arial, Helvetica, sans-serif"
+    }
+  },
+  "label" : {
+    "small" : {
+      "font-size" : {
+        "value" : "10px"
+      },
+      "line-height" : {
+        "value" : "14px"
+      },
+      "font-weight" : {
+        "value" : "400"
+      },
+      "font-family" : {
+        "value" : "Inter-semibold, Roboto, Arial, Helvetica, sans-serif"
+      }
+    },
+    "medium" : {
+      "font-size" : {
+        "value" : "13px"
+      },
+      "font-weight" : {
+        "value" : "400"
+      }
+    },
+    "large" : {
+      "font-family" : {
+        "value" : "Inter-medium, Roboto, Arial, Helvetica, sans-serif"
+      },
+      "font-weight" : {
+        "value" : "400"
+      },
+      "line-height" : {
+        "value" : "normal"
+      }
+    }
+  },
+  "h6" : {
+    "font-size" : {
+      "value" : "12px"
+    },
+    "line-height" : {
+      "value" : "14px"
+    }
+  },
+  "body" : {
+    "large" : {
+      "font-family" : {
+        "value" : "Inter-medium, Roboto, Arial, Helvetica, sans-serif"
+      }
+    },
+    "small" : {
+      "font-size" : {
+        "value" : "12px"
+      },
+      "font-family" : {
+        "value" : "Inter-medium, Roboto, Arial, Helvetica, sans-serif"
+      }
+    }
+  },
+  "h4" : {
+    "font-size" : {
+      "value" : "16px"
+    },
+    "line-height" : {
+      "value" : "20px"
+    }
+  },
+  "h5" : {
+    "font-size" : {
+      "value" : "14px"
+    },
+    "font-weight" : {
+      "value" : "500"
+    },
+    "line-height" : {
+      "value" : "normal"
+    },
+    "letter-spacing" : {
+      "value" : "0.1px"
+    }
+  },
+  "p" : {
+    "font-weight" : {
+      "value" : "400"
+    },
+    "font-family" : {
+      "value" : "Inter-medium, Roboto, Arial, Helvetica, sans-serif"
+    }
+  }
+}

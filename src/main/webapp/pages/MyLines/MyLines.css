@@ -1,0 +1,20 @@
+.avatar-purple {
+  background: linear-gradient(135deg, var(--wm-color-primary) 0%, var(--wm-color-secondary) 100%);
+  color: var(--wm-color-on-primary);
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--wm-radius-md);
+  font-weight: 600;
+}
+
+.sim-badge {
+  background: var(--wm-color-primary);
+  color: var(--wm-color-on-primary);
+  padding: var(--wm-space-1) var(--wm-space-2);
+  border-radius: var(--wm-radius-sm);
+  font-size: 12px;
+  display: inline-block;
+}

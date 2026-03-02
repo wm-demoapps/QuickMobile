@@ -1,0 +1,89 @@
+{
+  "basePath" : "${rest.getOrdersByUSerId.basepath}",
+  "paths" : {
+    "/getOrderByUserId/ordersData" : {
+      "x-WM-BASE_PATH" : "/getOrderByUserId/ordersData",
+      "x-WM-TAG" : "getOrdersByUSerId",
+      "x-WM-RELATIVE_PATH" : "",
+      "get" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "getOrdersByUSerId_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "query",
+          "name" : "userId",
+          "format" : "string",
+          "description" : "userId",
+          "type" : "string",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        }, {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "query",
+          "name" : "url",
+          "format" : "string",
+          "description" : "url",
+          "type" : "string",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "tags" : [ "getOrdersByUSerId" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-COMPLETE_PATH" : "${rest.getOrdersByUSerId.scheme}://${rest.getOrdersByUSerId.host}${rest.getOrdersByUSerId.basepath}/getOrderByUserId/ordersData"
+    }
+  },
+  "host" : "${rest.getOrdersByUSerId.host}",
+  "schemes" : [ "${rest.getOrdersByUSerId.scheme}" ],
+  "definitions" : {
+    "java.lang.Object" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getOrdersByUSerId.java.lang.Object",
+      "x-WM-TAGS" : [ "getOrdersByUSerId" ]
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getOrdersByUSerId.RootResponse",
+      "x-WM-TAGS" : [ "getOrdersByUSerId" ],
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/java.lang.Object"
+          }
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "52655498-1b4c-47f0-8c4e-463a0877fa54",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "getOrdersByUSerId"
+  } ]
+}

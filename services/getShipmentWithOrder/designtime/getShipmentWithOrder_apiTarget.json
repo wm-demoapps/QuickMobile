@@ -1,0 +1,238 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "45e8f6fa-ea06-4cb8-85de-02de38a693a9",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "quickmobileservices-develop.onwavemaker.com",
+  "basePath" : "/services",
+  "tags" : [ {
+    "name" : "getShipmentWithOrder"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/getShipmentWithOrder/shipmentwithOrderID" : {
+      "get" : {
+        "tags" : [ "getShipmentWithOrder" ],
+        "operationId" : "getShipmentWithOrder_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "name" : "orderId",
+          "in" : "query",
+          "description" : "orderId",
+          "required" : false,
+          "type" : "string",
+          "format" : "string",
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/getShipmentWithOrder/shipmentwithOrderID",
+      "x-WM-TAG" : "getShipmentWithOrder",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.getShipmentWithOrder.scheme}://${rest.getShipmentWithOrder.host}${rest.getShipmentWithOrder.basepath}/getShipmentWithOrder/shipmentwithOrderID"
+    }
+  },
+  "definitions" : {
+    "Response.addressFrom" : {
+      "required" : [ "city", "country", "postcode", "stateOrProvince", "streetName", "streetNr", "streetType" ],
+      "properties" : {
+        "country" : {
+          "type" : "string"
+        },
+        "streetName" : {
+          "type" : "string"
+        },
+        "streetType" : {
+          "type" : "string"
+        },
+        "stateOrProvince" : {
+          "type" : "string"
+        },
+        "city" : {
+          "type" : "string"
+        },
+        "streetNr" : {
+          "type" : "string"
+        },
+        "postcode" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getShipmentWithOrder.Response.addressFrom",
+      "x-WM-TAGS" : [ "getShipmentWithOrder" ]
+    },
+    "Response.dataEntryItem" : {
+      "required" : [ "addressFrom", "addressTo", "carrier", "carrierTrackingUrl", "checkpoint", "estimatedDeliveryDate", "href", "id", "order", "status", "statusChangeDate", "statusChangeReason", "trackingCode", "trackingDate", "weight" ],
+      "properties" : {
+        "statusChangeReason" : {
+          "type" : "string"
+        },
+        "checkpoint" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.checkpointEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "weight" : {
+          "type" : "integer",
+          "format" : "int32"
+        },
+        "trackingCode" : {
+          "type" : "string"
+        },
+        "trackingDate" : {
+          "type" : "string"
+        },
+        "estimatedDeliveryDate" : {
+          "type" : "string"
+        },
+        "addressTo" : {
+          "$ref" : "#/definitions/Response.addressTo"
+        },
+        "statusChangeDate" : {
+          "type" : "string"
+        },
+        "carrier" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "addressFrom" : {
+          "$ref" : "#/definitions/Response.addressFrom"
+        },
+        "carrierTrackingUrl" : {
+          "type" : "string"
+        },
+        "order" : {
+          "$ref" : "#/definitions/Response.order"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getShipmentWithOrder.Response.dataEntryItem",
+      "x-WM-TAGS" : [ "getShipmentWithOrder" ]
+    },
+    "Response.checkpointEntryItem" : {
+      "required" : [ "checkPost", "city", "country", "date", "message", "stateOrProvince", "status" ],
+      "properties" : {
+        "date" : {
+          "type" : "string"
+        },
+        "country" : {
+          "type" : "string"
+        },
+        "stateOrProvince" : {
+          "type" : "string"
+        },
+        "city" : {
+          "type" : "string"
+        },
+        "checkPost" : {
+          "type" : "string"
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getShipmentWithOrder.Response.checkpointEntryItem",
+      "x-WM-TAGS" : [ "getShipmentWithOrder" ]
+    },
+    "Response.addressTo" : {
+      "required" : [ "city", "country", "locality", "postcode", "stateOrProvince", "streetName", "streetNr", "streetType" ],
+      "properties" : {
+        "country" : {
+          "type" : "string"
+        },
+        "streetName" : {
+          "type" : "string"
+        },
+        "streetType" : {
+          "type" : "string"
+        },
+        "stateOrProvince" : {
+          "type" : "string"
+        },
+        "city" : {
+          "type" : "string"
+        },
+        "streetNr" : {
+          "type" : "string"
+        },
+        "postcode" : {
+          "type" : "string"
+        },
+        "locality" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getShipmentWithOrder.Response.addressTo",
+      "x-WM-TAGS" : [ "getShipmentWithOrder" ]
+    },
+    "Response.order" : {
+      "required" : [ "description", "href", "id", "name" ],
+      "properties" : {
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getShipmentWithOrder.Response.order",
+      "x-WM-TAGS" : [ "getShipmentWithOrder" ]
+    },
+    "RootResponse" : {
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.dataEntryItem"
+          },
+          "x-WM-IS_LIST" : true
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "getShipmentWithOrder.RootResponse",
+      "x-WM-TAGS" : [ "getShipmentWithOrder" ]
+    }
+  }
+}

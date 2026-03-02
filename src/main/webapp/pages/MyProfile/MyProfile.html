@@ -1,0 +1,184 @@
+<wm-page name="page" pagetitle="My Profile">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <!-- <wm-left-panel columnwidth="2" content="MyProfileCopy" name="leftpanel" variant="clipped:nav-drawer"
+            navheight="clipped"></wm-left-panel> -->
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="column" alignment="top-center" gap="4" width="hug" name="container13"
+                variant="page-bg" wrap="false" class="container-page-bg" padding="12px unset 80px unset">
+                <wm-container direction="column" alignment="top-left" gap="18" name="container12_1"
+                    variant="custom:bg-transparent" wrap="false"
+                    class="container-bg-transparent col-lg-10 col-md-12 col-xs-12" clipcontent="false">
+                    <wm-breadcrumb dataset="bind:Variables.myAccountBreadCamp.dataSet" class="attribute-based "
+                        name="breadcrumb1" itemid="id" itemlabel="label" itemlink="link"></wm-breadcrumb>
+                    <wm-container direction="row" alignment="top-left" gap="18" width="fill" name="container14"
+                        class="container-bg-transparent" variant="custom:bg-transparent">
+                        <wm-label padding="unset" caption="My Account" class="h2" type="p" name="label1"
+                            variant="default:h2"></wm-label>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" name="container1"
+                    class="col-lg-10 col-md-12 col-xs-12 rounded-3 container-myprofile" variant="myprofile"
+                    clipcontent="false">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="20%" name="container2"
+                        variant="custom:bg-transparent" clipcontent="false" content="MyProfileLeftNav"
+                        class="container-bg-transparent d-block border-end" padding="32px 24px 32px 32px" height="fill">
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="80%" name="container3"
+                        class="app-container-default" variant="default" clipcontent="false" padding="32px">
+                        <wm-container direction="column" alignment="bottom-left" gap="4" width="fill" name="container4"
+                            class="container-bg-transparent" variant="custom:bg-transparent" wrap="false">
+                            <wm-label padding="unset" caption="Profile" class="label-h2-bold mb-4" type="p"
+                                name="label3" variant="custom:h2-bold"></wm-label>
+                            <wm-picture resizemode="cover" name="picture1" class="img-circle" variant="default:circle"
+                                picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Frame 2121457846.png">
+                            </wm-picture>
+                            <wm-container class="app-container-default" name="container5" variant="default"
+                                alignment="top-left" direction="row" gap="4" padding="unset 16px" position="relative"
+                                width="fill" clipcontent="false">
+                                <wm-checkbox type="button" name="iconbutton_toggle1" selectedicon="wi wi-pencil"
+                                    unselectedicon="wi wi-pencil"></wm-checkbox>
+                            </wm-container>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container7"
+                                class="app-container-default" variant="default" wrap="false">
+                                <wm-form errormessage="" captionposition="top" title=""
+                                    enctype="application/x-www-form-urlencoded" itemsperrow="xs-2 sm-2 md-2 lg-2"
+                                    method="put" dataset="bind:Variables.QuickmobileEditUsers.dataSet"
+                                    captionalign="left" name="editUsersForm1" width="100%"
+                                    formdata="bind:Variables.DbGetUsers.firstRecord"
+                                    on-beforesubmit="editUsersForm1Beforesubmit($event, widget, $data)"
+                                    on-success="editUsersForm1Success($event, widget, $data)" class="panel-myprofile">
+                                    <wm-container direction="row" alignment="top-left" wrap="true" width="fill"
+                                        columns="2" name="container8" class="app-container-default" variant="default"
+                                        height="hug" clipcontent="false" overflow="No scrolling" gap="12" columngap="0">
+                                        <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                            name="container14_1" variant="default" class="app-container-default px-3">
+                                            <wm-label padding="unset" caption="PERSONAL DETAILS"
+                                                class="label-h6-12-muted" type="p" name="label3_1"
+                                                variant="h6-12-muted"></wm-label>
+                                            <wm-anchor margin="unset 0.5em" name="anchor2" class="anchor-primary-h6"
+                                                variant="primary-h6" caption="Edit"
+                                                on-click="anchor2Click($event, widget)"></wm-anchor>
+                                        </wm-container>
+                                        <wm-form-field name="Users_firstName" displayname="First Name" show="true"
+                                            placeholder="Enter text" type="string" key="Users.firstName" widget="text"
+                                            inputtype="text" readonly="false"
+                                            defaultvalue="bind:Variables.DbGetUsers.firstRecord.firstName"
+                                            class="form-MyProfilePersonalDetails"
+                                            variant="custom:MyProfilePersonalDetails"></wm-form-field>
+                                        <wm-form-field name="Users_lastName" displayname="Last Name" show="true"
+                                            placeholder="Enter text" type="string" key="Users.lastName" widget="text"
+                                            inputtype="text" readonly="false"
+                                            defaultvalue="bind:Variables.DbGetUsers.firstRecord.lastName"
+                                            class="form-MyProfilePersonalDetails"
+                                            variant="custom:MyProfilePersonalDetails"></wm-form-field>
+                                        <wm-form-field name="Users_phoneNumber" displayname="Phone Number" show="true"
+                                            placeholder="Enter text" type="string" key="Users.phoneNumber" widget="text"
+                                            inputtype="text" readonly="false"
+                                            defaultvalue="bind:Variables.DbGetUsers.firstRecord.phoneNumber"
+                                            class="form-MyProfilePersonalDetails"
+                                            variant="custom:MyProfilePersonalDetails"></wm-form-field>
+                                        <wm-form-field name="Users_email" displayname="Email" show="true"
+                                            placeholder="Enter text" type="string" key="Users.email" widget="text"
+                                            inputtype="text" readonly="false"
+                                            defaultvalue="bind:Variables.DbGetUsers.firstRecord.email"
+                                            class="form-MyProfilePersonalDetails"
+                                            variant="custom:MyProfilePersonalDetails"></wm-form-field>
+                                    </wm-container>
+                                    <wm-form-field name="Users_password" key="Users.password" type="string"
+                                        displayname="Password" widget="text" show="false"
+                                        defaultvalue="bind:Variables.DbGetUsers.firstRecord.password"
+                                        class="form-MyProfilePersonalDetails" variant="custom:MyProfilePersonalDetails">
+                                    </wm-form-field>
+                                    <wm-form-action key="reset" name="reset" display-name="Reset" show="false"
+                                        class="form-reset btn-default btn-filled" iconclass="wi wi-refresh"
+                                        title="Reset" disabled="false" widget-type="button" type="reset"
+                                        update-mode="true"></wm-form-action>
+                                    <wm-form-action key="save" name="save" display-name="Save" show="false"
+                                        class="form-save btn-primary btn-filled" iconclass="wi wi-save" title="Save"
+                                        disabled="false" widget-type="button" type="submit" update-mode="true">
+                                    </wm-form-action>
+                                </wm-form>
+                            </wm-container>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="hug" name="container6"
+                                class="app-container-default" variant="default" clipcontent="false">
+                                <wm-liveform errormessage="" title="" iconclass="" itemsperrow="xs-2 sm-2 md-2 lg-2"
+                                    defaultmode="Edit" dataset="bind:Variables.QuickmobileAddressesData.dataSet"
+                                    captionalign="left" captionposition="top" name="AddressesLiveForm1"
+                                    on-beforeservicecall="AddressesLiveForm1Beforeservicecall($event, $operation, $data, options)"
+                                    formdata="bind:Variables.DBGetAddress.firstRecord"
+                                    on-success="AddressesLiveForm1Success($event, $operation, $data)" width="100%"
+                                    class="panel-myprofile">
+                                    <wm-container direction="row" alignment="middle-left" wrap="true" width="fill"
+                                        columns="2" name="container11" class="app-container-default" variant="default"
+                                        height="hug" columngap="4" clipcontent="false" overflow="No scrolling">
+                                        <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                            name="container18" variant="default" class="app-container-default px-3">
+                                            <wm-label padding="unset" caption="ADDRESS DETAILS" class="p" type="p"
+                                                name="label4" variant="default:p"></wm-label>
+                                            <wm-anchor margin="unset 0.5em" name="anchor2_1" variant="primary-h6"
+                                                caption="Edit" on-click="anchor2_1Click($event, widget)"
+                                                class="anchor-primary-h6"></wm-anchor>
+                                        </wm-container>
+                                        <wm-form-field name="addressLine1" displayname="Address Line1" show="true"
+                                            primary-key="false" generator="assigned" placeholder="Enter text"
+                                            required="true" type="string" key="addressLine1" widget="text"
+                                            maxchars="255" inputtype="text" variant="custom:MyProfilePersonalDetails"
+                                            defaultvalue="bind:Variables.DBGetAddress.firstRecord.addressLine1"
+                                            class="form-MyProfilePersonalDetails input-lg"></wm-form-field>
+                                        <wm-form-field name="addressLine2" displayname="Address Line2" show="true"
+                                            primary-key="false" generator="assigned" placeholder="Enter text"
+                                            required="false" type="string" key="addressLine2" widget="text"
+                                            maxchars="255" inputtype="text" variant="custom:MyProfilePersonalDetails"
+                                            defaultvalue="bind:Variables.DBGetAddress.firstRecord.addressLine2"
+                                            class="form-MyProfilePersonalDetails"></wm-form-field>
+                                        <wm-form-field name="city" displayname="City" show="true" primary-key="false"
+                                            generator="assigned" placeholder="Enter text" required="true" type="string"
+                                            key="city" widget="text" maxchars="100" inputtype="text"
+                                            variant="custom:MyProfilePersonalDetails"
+                                            defaultvalue="bind:Variables.DBGetAddress.firstRecord.city"
+                                            class="form-MyProfilePersonalDetails"></wm-form-field>
+                                        <wm-form-field name="country" displayname="Country" show="true"
+                                            primary-key="false" generator="assigned" placeholder="Enter text"
+                                            required="false" type="string" key="country" widget="text" maxchars="100"
+                                            inputtype="text" variant="custom:MyProfilePersonalDetails"
+                                            defaultvalue="bind:Variables.DBGetAddress.firstRecord.country"
+                                            class="form-MyProfilePersonalDetails"></wm-form-field>
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container11_1" variant="default" clipcontent="false">
+                                            <wm-form-field name="state" displayname="State" show="true"
+                                                primary-key="false" generator="assigned" placeholder="Enter text"
+                                                required="true" type="string" key="state" widget="text" maxchars="100"
+                                                inputtype="text" variant="custom:MyProfilePersonalDetails"
+                                                defaultvalue="bind:Variables.DBGetAddress.firstRecord.state"
+                                                class="form-MyProfilePersonalDetails"></wm-form-field>
+                                            <wm-form-field name="zipCode" displayname="Zip Code" show="true"
+                                                primary-key="false" generator="assigned" placeholder="Enter text"
+                                                required="true" type="string" key="zipCode" widget="text" maxchars="20"
+                                                inputtype="text" variant="custom:MyProfilePersonalDetails"
+                                                defaultvalue="bind:Variables.DBGetAddress.firstRecord.zipCode"
+                                                class="form-MyProfilePersonalDetails"></wm-form-field>
+                                        </wm-container>
+                                    </wm-container>
+                                    <wm-form-field name="addressId" displayname="Address Id" show="false"
+                                        primary-key="true" generator="identity" placeholder="Enter Number"
+                                        required="true" type="integer" key="addressId" widget="number"
+                                        inputtype="number" step="0" variant="standard"></wm-form-field>
+                                    <wm-form-action key="reset" name="reset" display-name="Reset" show="false"
+                                        class="form-reset btn-default btn-filled" iconclass="wi wi-refresh"
+                                        title="Reset" action="reset()" disabled="false" widget-type="button"
+                                        type="button" update-mode="true"></wm-form-action>
+                                    <wm-form-action key="save" name="save" display-name="Save" show="false"
+                                        class="form-save btn-primary btn-filled" iconclass="wi wi-save" title="Save"
+                                        disabled="false" widget-type="button" type="submit" update-mode="true">
+                                    </wm-form-action>
+                                </wm-liveform>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+</wm-page>

@@ -1,0 +1,509 @@
+{
+  "basePath" : "${rest.wsCreatePayment.basepath}",
+  "paths" : {
+    "/createPayment/payment" : {
+      "post" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "wsCreatePayment_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "schema" : {
+            "$ref" : "#/definitions/RootRequest"
+          },
+          "in" : "body",
+          "name" : "RequestBody",
+          "description" : "RequestBody",
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.Object",
+          "required" : false
+        } ],
+        "tags" : [ "wsCreatePayment" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-BASE_PATH" : "/createPayment/payment",
+      "x-WM-TAG" : "wsCreatePayment",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.wsCreatePayment.scheme}://${rest.wsCreatePayment.host}${rest.wsCreatePayment.basepath}/createPayment/payment"
+    }
+  },
+  "host" : "${rest.wsCreatePayment.host}",
+  "schemes" : [ "${rest.wsCreatePayment.scheme}" ],
+  "definitions" : {
+    "Response.data" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.data",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@type", "account", "amount", "channel", "description", "href", "id", "name", "payer", "paymentDate", "paymentItem", "paymentMethod", "status", "statusDate", "taxAmount", "totalAmount" ],
+      "properties" : {
+        "statusDate" : {
+          "type" : "string"
+        },
+        "amount" : {
+          "$ref" : "#/definitions/Response.amount"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "channel" : {
+          "$ref" : "#/definitions/Response.channel"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "payer" : {
+          "$ref" : "#/definitions/Response.payer"
+        },
+        "totalAmount" : {
+          "$ref" : "#/definitions/Response.totalAmount"
+        },
+        "paymentItem" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.paymentItemEntryItem"
+          }
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "paymentMethod" : {
+          "$ref" : "#/definitions/Response.paymentMethod"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "paymentDate" : {
+          "type" : "string"
+        },
+        "taxAmount" : {
+          "$ref" : "#/definitions/Response.taxAmount"
+        },
+        "account" : {
+          "$ref" : "#/definitions/Response.account"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.paymentMethod" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.paymentMethod",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@type", "bank", "code", "date", "description", "drawer", "payee" ],
+      "properties" : {
+        "payee" : {
+          "type" : "string"
+        },
+        "date" : {
+          "type" : "string"
+        },
+        "bank" : {
+          "type" : "string"
+        },
+        "code" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "drawer" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.taxAmount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.taxAmount",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Request.paymentMethod" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.paymentMethod",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@type", "bank", "code", "date", "description", "drawer", "payee" ],
+      "properties" : {
+        "payee" : {
+          "type" : "string"
+        },
+        "date" : {
+          "type" : "string"
+        },
+        "bank" : {
+          "type" : "string"
+        },
+        "code" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "drawer" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.payer" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.payer",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@referredType", "href", "id", "name", "role" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "role" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.paymentItemEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.paymentItemEntryItem",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "amount", "id", "item", "name", "taxAmount", "totalAmount" ],
+      "properties" : {
+        "totalAmount" : {
+          "$ref" : "#/definitions/Response.totalAmount"
+        },
+        "amount" : {
+          "$ref" : "#/definitions/Response.amount"
+        },
+        "item" : {
+          "$ref" : "#/definitions/Response.item"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "taxAmount" : {
+          "$ref" : "#/definitions/Response.taxAmount"
+        }
+      }
+    },
+    "Response.amount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.amount",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Request.totalAmount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.totalAmount",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "format" : "double",
+          "type" : "number"
+        }
+      }
+    },
+    "Request.channel" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.channel",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "id", "name" ],
+      "properties" : {
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Request.item" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.item",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@referredType", "href", "id" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.account" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.account",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@referredType", "description", "href", "id", "name" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.totalAmount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.totalAmount",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Request.amount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.amount",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "format" : "double",
+          "type" : "number"
+        }
+      }
+    },
+    "Request.paymentItemEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.paymentItemEntryItem",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "amount", "id", "item", "name", "taxAmount", "totalAmount" ],
+      "properties" : {
+        "totalAmount" : {
+          "$ref" : "#/definitions/Request.totalAmount"
+        },
+        "amount" : {
+          "$ref" : "#/definitions/Request.amount"
+        },
+        "item" : {
+          "$ref" : "#/definitions/Request.item"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "taxAmount" : {
+          "$ref" : "#/definitions/Request.taxAmount"
+        }
+      }
+    },
+    "Request.payer" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.payer",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@referredType", "href", "id", "name", "role" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "role" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootRequest" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.RootRequest",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@type", "account", "amount", "channel", "description", "name", "payer", "paymentItem", "paymentMethod", "taxAmount", "totalAmount" ],
+      "properties" : {
+        "totalAmount" : {
+          "$ref" : "#/definitions/Request.totalAmount"
+        },
+        "amount" : {
+          "$ref" : "#/definitions/Request.amount"
+        },
+        "paymentItem" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Request.paymentItemEntryItem"
+          }
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "channel" : {
+          "$ref" : "#/definitions/Request.channel"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "paymentMethod" : {
+          "$ref" : "#/definitions/Request.paymentMethod"
+        },
+        "taxAmount" : {
+          "$ref" : "#/definitions/Request.taxAmount"
+        },
+        "payer" : {
+          "$ref" : "#/definitions/Request.payer"
+        },
+        "account" : {
+          "$ref" : "#/definitions/Request.account"
+        }
+      }
+    },
+    "Response.item" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.item",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@referredType", "href", "id" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Request.taxAmount" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.taxAmount",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "unit", "value" ],
+      "properties" : {
+        "unit" : {
+          "type" : "string"
+        },
+        "value" : {
+          "format" : "int32",
+          "type" : "integer"
+        }
+      }
+    },
+    "Request.account" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Request.account",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "@referredType", "description", "href", "id", "name" ],
+      "properties" : {
+        "@referredType" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.RootResponse",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "data", "message", "status" ],
+      "properties" : {
+        "data" : {
+          "$ref" : "#/definitions/Response.data"
+        },
+        "message" : {
+          "type" : "string"
+        },
+        "status" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.channel" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "wsCreatePayment.Response.channel",
+      "x-WM-TAGS" : [ "wsCreatePayment" ],
+      "required" : [ "id", "name" ],
+      "properties" : {
+        "name" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "5744285f-77b4-4dae-b72c-0387f96617b2",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "wsCreatePayment"
+  } ]
+}

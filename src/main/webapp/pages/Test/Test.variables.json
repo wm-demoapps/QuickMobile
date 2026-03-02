@@ -1,0 +1,34 @@
+{
+  "stv_testplans" : {
+    "_id" : "wm-stv_testplans-wm.Variable-1766144544894",
+    "name" : "stv_testplans",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "planname" : "Starter",
+      "planprice" : "15",
+      "planfeature1" : "Unlimited Talk, Text & Data",
+      "planfeature2" : "5G Nationwide & 4G LTE"
+    }, {
+      "planname" : "Unlimited",
+      "planprice" : "20",
+      "planfeature1" : "Unlimited Talk, Text & Data",
+      "planfeature2" : "5G Nationwide & 4G LTE"
+    }, {
+      "planname" : "Elite",
+      "planprice" : "25",
+      "planfeature1" : "Unlimited Talk, Text & Data",
+      "planfeature2" : "5G Nationwide & 4G LTE"
+    }, {
+      "planname" : "Unlimited+",
+      "planprice" : "45",
+      "planfeature1" : "Unlimited Talk, Text & Data",
+      "planfeature2" : "5G Nationwide & 4G LTE"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

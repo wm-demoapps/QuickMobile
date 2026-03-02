@@ -1,0 +1,28 @@
+{
+  "endpointAddress" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/productOfferingMobiles",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "brands" : "brands"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/mvno-dev",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Tue, 23 Dec 2025 07:36:50 GMT" ],
+      "Content-Type" : [ "application/json; charset=utf-8" ],
+      "Content-Length" : [ "4047" ],
+      "Connection" : [ "keep-alive" ],
+      "Access-Control-Allow-Origin" : [ "*" ],
+      "Access-Control-Allow-Methods" : [ "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS" ],
+      "Access-Control-Allow-Headers" : [ "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With" ]
+    },
+    "responseBody" : "{\"brands\":[{\"brandimage\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/Popular%20brands/Apple.svg\",\"brandName\":\"Apple\"}]}",
+    "convertedResponse" : null
+  }
+}

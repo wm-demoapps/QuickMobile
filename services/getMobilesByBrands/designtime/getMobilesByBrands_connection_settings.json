@@ -1,0 +1,28 @@
+{
+  "endpointAddress" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/productOfferingMobiles",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "brandName" : "Apple"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/mvno-dev",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Tue, 23 Dec 2025 10:26:17 GMT" ],
+      "Content-Type" : [ "application/json; charset=utf-8" ],
+      "Content-Length" : [ "4678" ],
+      "Connection" : [ "keep-alive" ],
+      "Access-Control-Allow-Origin" : [ "*" ],
+      "Access-Control-Allow-Methods" : [ "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS" ],
+      "Access-Control-Allow-Headers" : [ "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With" ]
+    },
+    "responseBody" : "{\"products\":[{\"modelName\":\"iPhone 16\",\"mobileName\":\"Apple iPhone 16-Black 128GB\",\"description\":\"Apple iPhone 16 with A17 chip, dual-camera system, and vibrant color options\",\"price\":\"799\",\"defaultColor\":\"Black\",\"modelImage\":\"https://pscdn.wavemakeronline.com/WaveXD/QuickMobile/modelimages/iphone-16-black.png\"}]}",
+    "convertedResponse" : null
+  }
+}

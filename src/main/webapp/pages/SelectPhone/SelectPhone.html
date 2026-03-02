@@ -1,0 +1,98 @@
+<wm-page name="page" pagetitle="Select Phone">
+    <wm-header content="header" name="header1"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container name="main_wrapper" direction="column" gap="32" alignment="top-center" width="fill"
+                height="fill" padding="32px 32px 40px 32px" class="container-page-bg-color" variant="page-bg-color"
+                clipcontent="false">
+                <wm-container name="header_container" direction="column" gap="16" alignment="top-center" width="fill"
+                    height="hug" class="container-bg-transparent" variant="bg-transparent">
+                    <wm-label name="title_label" caption="Select Phone" class="label-default label-h2 h1"
+                        variant="default:h1"></wm-label>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container13"
+                        class="container-bg-transparent" variant="bg-transparent">
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                            class="container-bg-transparent" variant="bg-transparent" name="container16_1">
+                            <wm-label name="subtitle_label"
+                                caption="Take a closer look at our latest models and experience the perfect blend of style and performance."
+                                class="label-h3-18-584D71 col-lg-6 text-center" variant="h3-18-584D71"></wm-label>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container9"
+                    variant="bg-transparent" class="container-bg-transparent">
+                    <wm-list listclass="list-group justify-content-center gap-6"
+                        itemclass="list-group-item p-0 col-lg-3 col-md-6 col-xs-12 border-0" template="true"
+                        template-name="Blank List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-colors"
+                        statehandler="URL" name="phoneOptionsModelList1"
+                        dataset="bind:Variables.phoneOptionsModel.dataSet" navigation="None" variant="colors"
+                        direction="horizontal" on-click="phoneOptionsModelList1Click($event, widget)">
+                        <wm-listtemplate layout="inline" name="listtemplate2">
+                            <wm-container direction="column" alignment="middle-left" gap="12" width="fill" name="List"
+                                variant="bg-transparent" height="hug" wrap="false" clipcontent="false"
+                                class="container-bg-transparent">
+                                <wm-container direction="column" alignment="top-center" width="fill" name="container11"
+                                    variant="bg-transparent" clipcontent="false" wrap="false"
+                                    conditionalclass="bind:Widgets.phoneOptionsModelList1.currentItemWidgets.label6 &amp;&amp; Widgets.phoneOptionsModelList1.currentItemWidgets.label6.caption === selectedOption?&quot;container-select-device&quot;:&quot;container-bg-white&quot;"
+                                    class="container-bg-transparent rounded-3" height="420px" gap="12">
+                                    <wm-container direction="row" alignment="center" width="fill" name="container16"
+                                        variant="bg-transparent" clipcontent="false" gap="auto"
+                                        class="container-bg-transparent" padding="24px">
+                                        <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                            name="container17" variant="bg-transparent"
+                                            class="container-bg-transparent">
+                                            <wm-container direction="row" alignment="center" gap="auto" width="hug"
+                                                name="container14" class="container-radial-gradient"
+                                                variant="radial-gradient" clipcontent="false" padding="6px 10px"
+                                                show="bind:Widgets.phoneOptionsModelList1.currentItemWidgets.label6 &amp;&amp; Widgets.phoneOptionsModelList1.currentItemWidgets.label6.caption ===&quot;Buy a new one&quot;">
+                                                <wm-label padding="unset" caption="Upto 40% off" class=" label-h6-white"
+                                                    type="p" name="label9" variant="h6-white"></wm-label>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-right" width="fill"
+                                            name="container15" variant="bg-transparent" clipcontent="false"
+                                            class="container-bg-transparent">
+                                            <wm-picture resizemode="cover" name="picture4" class="img-rounded"
+                                                variant="default:rounded"
+                                                picturesource="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/select.svg&quot;"
+                                                width="24px" height="24px"
+                                                show="bind:Widgets.phoneOptionsModelList1.currentItemWidgets.label6 &amp;&amp; Widgets.phoneOptionsModelList1.currentItemWidgets.label6.caption === selectedOption">
+                                            </wm-picture>
+                                            <wm-picture resizemode="cover" class="img-rounded" variant="default:rounded"
+                                                picturesource="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Radio_BTN.svg&quot;"
+                                                width="24px" height="24px" name="picture5"
+                                                show="bind:Widgets.phoneOptionsModelList1.currentItemWidgets.label6 &amp;&amp; Widgets.phoneOptionsModelList1.currentItemWidgets.label6.caption !==selectedOption">
+                                            </wm-picture>
+                                        </wm-container>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                                        name="container14_1" class="container-bg-transparent" variant="bg-transparent"
+                                        height="fill" clipcontent="false">
+                                        <wm-picture resizemode="cover" name="picture2" class="img-rounded"
+                                            variant="default:rounded"
+                                            picturesource="bind:Variables.phoneOptionsModel.dataSet[$i].imageUrl">
+                                        </wm-picture>
+                                    </wm-container>
+                                </wm-container>
+                                <wm-label padding="unset" caption="bind:Variables.phoneOptionsModel.dataSet[$i].title"
+                                    class="label-h3-semibold" type="p" name="label6" variant="h3-semibold"></wm-label>
+                                <wm-label padding="unset"
+                                    caption="bind:Variables.phoneOptionsModel.dataSet[$i].description"
+                                    class=" label-h6-surface" type="p" name="label8" variant="h6-surface"></wm-label>
+                            </wm-container>
+                        </wm-listtemplate>
+                    </wm-list>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+    <wm-container name="containerMiniCart"
+        show="bind:(App.Variables.wsGetCartByUserId.dataSet &amp;&amp; App.Variables.wsGetCartByUserId.dataSet.data[0]&amp;&amp; App.Variables.wsGetCartByUserId.dataSet.data[0].cartItem.length&gt;0)"
+        direction="column" gap="0" alignment="middle-left" width="fill" height="hug" class="container-bg-white bottom-0"
+        variant="bg-white" position="sticky" zindex="1" padding="24px 60px">
+        <wm-container name="partialContainer" content="PartialMiniCart" width="100%" clipcontent="false">
+            <wm-param name="toPageName" value="bind:selectedOption" type="string"></wm-param>
+        </wm-container>
+    </wm-container>
+</wm-page>

@@ -1,0 +1,6 @@
+{
+  "id" : "getMobileDetails",
+  "type" : "RestService",
+  "title" : "getMobileDetails",
+  "mockEnabled" : false
+}

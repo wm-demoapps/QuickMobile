@@ -1,0 +1,82 @@
+{
+  "radiobutton" : {
+    "mapping" : {
+      "states" : {
+        "checked" : {
+          "border" : {
+            "color" : {
+              "value" : "{color.primary.container.@.value}"
+            }
+          },
+          "state" : {
+            "layer" : {
+              "color" : {
+                "value" : "{color.primary.container.@.value}"
+              },
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          }
+        },
+        "hover" : {
+          "state" : {
+            "layer" : {
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          }
+        },
+        "focus" : {
+          "state" : {
+            "layer" : {
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          }
+        },
+        "active" : {
+          "state" : {
+            "layer" : {
+              "opacity" : {
+                "value" : "0"
+              }
+            }
+          }
+        }
+      },
+      "state" : {
+        "layer" : {
+          "opacity" : {
+            "value" : "0"
+          }
+        }
+      },
+      "size" : {
+        "value" : "20px"
+      },
+      "border" : {
+        "width" : {
+          "value" : "1.5px"
+        }
+      },
+      "indicator" : {
+        "size" : {
+          "value" : "12px"
+        }
+      },
+      "label" : {
+        "font-family" : {
+          "value" : "{body.medium.font-family.value}"
+        },
+        "color" : {
+          "@" : {
+            "value" : "{color.secondary.@.value}"
+          }
+        }
+      }
+    }
+  }
+}

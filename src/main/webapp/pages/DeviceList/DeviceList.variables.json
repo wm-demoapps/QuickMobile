@@ -1,0 +1,90 @@
+{
+  "stvBYOD" : {
+    "_id" : "wm-stvBYOD-wm.Variable-1766729734770",
+    "name" : "stvBYOD",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "modelName" : "Bring Your Own Phone",
+      "mobileName" : "Briong Your Own Phone",
+      "description" : "Elevate your style with the  sophisticated Lryx Watch, a perfect  blend of elegance ",
+      "price" : "0",
+      "defaultColor" : "Black",
+      "modelImage" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Own_Phone.png",
+      "checkNow" : true,
+      "buyNow" : false
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvColors" : {
+    "_id" : "wm-stvColors-wm.Variable-1766729659422",
+    "name" : "stvColors",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "colorName" : "Light Purple",
+      "colorCode" : "#E6D5F5"
+    }, {
+      "colorName" : "Light Green",
+      "colorCode" : "#A8D5BA"
+    }, {
+      "colorName" : "Light Blue",
+      "colorCode" : "#B0D4E3"
+    }, {
+      "colorName" : "Orange",
+      "colorCode" : "#FF6B35"
+    }, {
+      "colorName" : "Dark Blue",
+      "colorCode" : "#1B3A57"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvMobiles" : {
+    "_id" : "wm-stvMobiles-wm.Variable-1766729687475",
+    "name" : "stvMobiles",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "wsGetMobileByBramds" : {
+    "_id" : "wm-wsGetMobileByBramds-wm.ServiceVariable-1766729778893",
+    "name" : "wsGetMobileByBramds",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "brandName",
+      "value" : "bind:pageParams.brandName",
+      "type" : "string"
+    } ],
+    "type" : "getMobilesByBrands.RootResponse",
+    "service" : "getMobilesByBrands",
+    "operation" : "invoke",
+    "operationId" : "getMobilesByBrands_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsGetMobileByBramdsonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getMobilesByBrands",
+    "spinnerContext" : "page"
+  }
+}

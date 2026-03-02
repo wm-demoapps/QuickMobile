@@ -1,0 +1,115 @@
+<wm-partial name="footer" type="footer">
+    <wm-container direction="column" alignment="top-center" gap="4" width="fill" height="auto" name="footerlayout"
+        variant="footer-container" padding="20px unset" wrap="false" class="container-footer-container"
+        clipcontent="false">
+        <wm-container direction="row" alignment="top-left" gap="4" width="84%" name="footerrow" variant="default"
+            clipcontent="false" padding="20px unset 40px unset">
+            <wm-container direction="column" alignment="bottom-left" gap="30" width="50%" name="footerleft"
+                variant="default" wrap="false">
+                <wm-label padding="unset" caption="Quick Mobile" class=" h1" type="p" variant="default:h1"
+                    name="labelQuickMobile"></wm-label>
+                <wm-container direction="column" alignment="top-left" gap="12" width="hug" name="container10_1"
+                    class="container-radial-gradient p-6" variant="radial-gradient" wrap="false" height="hug">
+                    <wm-label padding="unset" caption="bind:appLocale.LBL_LETS_KEEP_IN_TOUCH" class="label-h3-white"
+                        type="p" name="label6" variant="h3-white"></wm-label>
+                    <wm-label padding="unset" caption="bind:appLocale.LBL_KEEP_TOUCH_DESC" class="label-h6-white"
+                        type="p" variant="h6-white" name="label7"></wm-label>
+                    <wm-container class="app-container-default mt-6" name="container11" variant="default" width="fill"
+                        height="hug" direction="row" gap="8" alignment="middle-center">
+                        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container19_1"
+                            class="container-bg_white_border_radius_8px" variant="bg_white_border_radius_8px">
+                            <wm-text name="text1" placeholder="Email Address" class="form-footer-form"
+                                variant="footer-form"></wm-text>
+                        </wm-container>
+                        <wm-button class="btn-filled btn-secondary rounded-1" caption="Get in Touch" type="button"
+                            margin="unset" name="button1" variant="filled:secondary" height="100%"></wm-button>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+            <wm-container direction="row" alignment="top-right" gap="4" width="50%" name="footerright" variant="default"
+                height="fill">
+                <wm-container direction="column" alignment="top-left" gap="18" width="fill" name="container5"
+                    class="app-container-default" variant="default" wrap="false">
+                    <wm-label padding="unset" caption="Quick Links" class="h5 text-secondary bold" type="p"
+                        name="labelQuickLinks" variant="default:h5"></wm-label>
+                    <wm-list template="true" template-name="Action List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                        class="media-list  list-footer_links" statehandler="URL" name="stvQuickLinksList1"
+                        dataset="bind:Variables.stvQuickLinks.dataSet" navigation="None" variant="footer_links"
+                        itemclass="list-group-item border-0" listclass="list-group">
+                        <wm-listtemplate layout="inline" name="listtemplate2">
+                            <wm-container class="app-container-default mb-4" name="container14" variant="default"
+                                width="fill" clipcontent="false" alignment="start" gap="auto">
+                                <wm-anchor name="anchor14" variant="standard"
+                                    caption="bind:Variables.stvQuickLinks.dataSet[$i].caption"
+                                    hyperlink="bind:Variables.stvQuickLinks.dataSet[$i].hyperlink"></wm-anchor>
+                            </wm-container>
+                        </wm-listtemplate>
+                    </wm-list>
+                </wm-container>
+                <wm-container direction="column" alignment="top-left" gap="18" width="fill"
+                    class="app-container-default" variant="default" wrap="false" name="container9">
+                    <wm-label padding="unset" caption="Products" class="h5 text-secondary bold" type="p"
+                        variant="default:p" name="labelProducts"></wm-label>
+                    <wm-list listclass="list-group" itemclass="list-group-item border-0" template="true"
+                        template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                        class="media-list list-footer_links" datafield="All Fields" statehandler="URL"
+                        name="stvProductsListList1" dataset="bind:Variables.stvProductsList.dataSet" navigation="None"
+                        variant="footer_links">
+                        <wm-listtemplate layout="inline" name="listtemplate3">
+                            <wm-container class="media-left app-container-default" name="container17" variant="default">
+                            </wm-container>
+                            <wm-container class="app-container-default mb-4" name="container18" variant="default">
+                                <wm-anchor name="anchor15" variant="standard"
+                                    caption="bind:Variables.stvProductsList.dataSet[$i].caption"></wm-anchor>
+                            </wm-container>
+                        </wm-listtemplate>
+                    </wm-list>
+                </wm-container>
+                <wm-container direction="column" alignment="top-left" gap="18" width="fill"
+                    class="app-container-default" variant="default" wrap="false" name="container10">
+                    <wm-label padding="unset" caption="Company" class="h5 text-secondary bold" type="p"
+                        variant="default:p" name="labelCompany"></wm-label>
+                    <wm-list listclass="list-group" itemclass="list-group-item border-0" template="true"
+                        template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                        class="media-list list-footer_links" datafield="All Fields" statehandler="URL"
+                        name="stvCompanyListList1" dataset="bind:Variables.stvCompanyList.dataSet" navigation="None"
+                        variant="footer_links">
+                        <wm-listtemplate layout="inline" name="listtemplate4">
+                            <wm-container class="media-left app-container-default" name="container19" variant="default">
+                            </wm-container>
+                            <wm-container class="app-container-default mb-4" name="container20" variant="default">
+                                <wm-anchor name="anchor16" variant="standard"
+                                    caption="bind:Variables.stvCompanyList.dataSet[$i].caption"></wm-anchor>
+                            </wm-container>
+                        </wm-listtemplate>
+                    </wm-list>
+                </wm-container>
+            </wm-container>
+        </wm-container>
+        <wm-container direction="row" alignment="center" gap="auto" width="84%" name="container8"
+            class="app-container-default border-top" variant="default" clipcontent="false">
+            <wm-container direction="row" alignment="top-left" gap="4" width="hug" name="container15"
+                class="app-container-default" variant="default" clipcontent="false">
+                <wm-label padding="unset" caption="bind:appLocale.LBL_COPYRIGHTS" class="p" type="p"
+                    name="labelCopyRights" variant="default:p"></wm-label>
+            </wm-container>
+            <wm-container direction="row" alignment="middle-right" gap="15" width="hug" name="containerlogos"
+                class="app-container-default" variant="default" clipcontent="false">
+                <wm-list listclass="list-group" itemclass="list-group-item border-0" template="true"
+                    template-name="Action List" itemsperrow="xs-4 sm-4 md-4 lg-4"
+                    class="media-list list-logo-footer d-flex align-items-end" statehandler="URL" name="stvLogosList1"
+                    dataset="bind:Variables.stvLogos.dataSet" navigation="None" direction="horizontal"
+                    disableitem="false" variant="logo-footer">
+                    <wm-listtemplate layout="inline" name="listtemplate1">
+                        <wm-container class="app-outlined-container rounded-5" name="containerlogoinner"
+                            variant="outlined" direction="row" gap="4" width="32px" clipcontent="false" height="32px"
+                            alignment="middle-center">
+                            <wm-icon name="icon2" class="icon-logos-footer" variant="logos-footer"
+                                iconclass="bind:Variables.stvLogos.dataSet[$i].icon"></wm-icon>
+                        </wm-container>
+                    </wm-listtemplate>
+                </wm-list>
+            </wm-container>
+        </wm-container>
+    </wm-container>
+</wm-partial>

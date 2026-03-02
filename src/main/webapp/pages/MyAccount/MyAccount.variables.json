@@ -1,0 +1,50 @@
+{
+  "breadcrumbData" : {
+    "_id" : "wm-breadcrumbData-wm.Variable-1768280555887",
+    "name" : "breadcrumbData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "label" : "Home",
+      "link" : "#/Main"
+    }, {
+      "label" : "Profile",
+      "link" : "#/Profile"
+    }, {
+      "label" : "My Account",
+      "link" : "#/MyAccount"
+    }, {
+      "label" : "Profile",
+      "link" : "#/Profile"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "getCartByIdServiceVar" : {
+    "_id" : "wm-getCartByIdServiceVar-wm.ServiceVariable-1767948334858",
+    "name" : "getCartByIdServiceVar",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "shoppingCartId",
+      "value" : "gPc2jredbRiPiwwKt6jgumNRS",
+      "type" : "string"
+    } ],
+    "type" : "getCartById.RootResponse",
+    "service" : "getCartById",
+    "operation" : "invoke",
+    "operationId" : "getCartById_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "controller" : "getCartById"
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "cartAPI" : {
+    "_id" : "wm-cartAPI-wm.ServiceVariable-1768297114046",
+    "name" : "cartAPI",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "createCart.RootResponse",
+    "service" : "createCart",
+    "operation" : "invoke",
+    "operationId" : "createCart_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "cartAPIonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "cartAPIonSuccess(variable, data)",
+    "onError" : "cartAPIonError(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "createCart",
+    "spinnerContext" : "page"
+  },
+  "filteredPlans" : {
+    "_id" : "wm-filteredPlans-wm.Variable-1767348081950",
+    "name" : "filteredPlans",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "getPlansServiceVar" : {
+    "_id" : "wm-getPlansServiceVar-wm.ServiceVariable-1766741811740",
+    "name" : "getPlansServiceVar",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : {
+        "referedProducts" : "plans",
+        "noMonths" : 1,
+        "noOfCharsOnCategory" : 2,
+        "productIcon" : "",
+        "categoryIcons" : [ ],
+        "categoriesToShow" : "",
+        "requiredFeilds" : "id,name,productOfferingPrice,prodSpecCharValueUse,href,icon",
+        "nonRequiredFeilds" : ""
+      },
+      "type" : "getPlansPostApI.RootRequest"
+    }, {
+      "target" : "Content-Type",
+      "value" : "application/json",
+      "type" : "string"
+    }, {
+      "target" : "RequestBody.noMonths",
+      "value" : "bind:0"
+    } ],
+    "type" : "getPlansPostApI.RootResponse",
+    "service" : "getPlansPostApI",
+    "operation" : "invoke",
+    "operationId" : "getPlansPostApI_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "getPlansServiceVaronBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "getPlansServiceVaronSuccess(variable, data)",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getPlansPostApI"
+  },
+  "planOptionsData" : {
+    "_id" : "wm-planOptionsData-wm.Variable-1766736607714",
+    "name" : "planOptionsData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "planName" : "5GB/Mon",
+      "dataAmount" : "5GB",
+      "isSelected" : true
+    }, {
+      "planName" : "15GB/mon",
+      "dataAmount" : "15GB",
+      "isSelected" : false
+    }, {
+      "planName" : "25GB/mon",
+      "dataAmount" : "25GB",
+      "isSelected" : false
+    }, {
+      "planName" : "35GB/mon",
+      "dataAmount" : "35GB",
+      "isSelected" : false
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "pvCartData" : {
+    "_id" : "wm-pvCartData-wm.Variable-1768820649187",
+    "name" : "pvCartData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "id" : "",
+      "cartItem" : [ ],
+      "relatedParty" : [ ],
+      "@type" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "selectedPlanId" : {
+    "_id" : "wm-selectedPlanId-wm.Variable-1768297114121",
+    "name" : "selectedPlanId",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "sv_updateCart" : {
+    "_id" : "wm-sv_updateCart-wm.ServiceVariable-1768297165537",
+    "name" : "sv_updateCart",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "updateCartById.RootResponse",
+    "service" : "updateCartById",
+    "operation" : "invoke",
+    "operationId" : "updateCartById_invoke",
+    "operationType" : "put",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "sv_updateCartonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "sv_updateCartonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "updateCartById",
+    "spinnerContext" : "page"
+  },
+  "svGetCartByUserId" : {
+    "_id" : "wm-svGetCartByUserId-wm.ServiceVariable-1768297160772",
+    "name" : "svGetCartByUserId",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "url",
+      "value" : "bind:\"https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/shoppingcartcrud\"",
+      "type" : "string"
+    } ],
+    "type" : "getCartByUserId.RootResponse",
+    "service" : "getCartByUserId",
+    "operation" : "invoke",
+    "operationId" : "getCartByUserId_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "svGetCartByUserIdonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "svGetCartByUserIdonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getCartByUserId",
+    "spinnerContext" : "page"
+  },
+  "uniquePlanTypes" : {
+    "_id" : "wm-uniquePlanTypes-wm.Variable-1767347962590",
+    "name" : "uniquePlanTypes",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  }
+}

@@ -1,0 +1,100 @@
+@font-face {
+  font-family: 'quickmobile';
+  src:  url('fonts/quickmobile.eot?5u2p3b');
+  src:  url('fonts/quickmobile.eot?5u2p3b#iefix') format('embedded-opentype'),
+    url('fonts/quickmobile.ttf?5u2p3b') format('truetype'),
+    url('fonts/quickmobile.woff?5u2p3b') format('woff'),
+    url('fonts/quickmobile.svg?5u2p3b#quickmobile') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+
+  src: url( quickmobile.ttf);}
+
+[class^="qm-"], [class*=" qm-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'quickmobile' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.qm-arrow_long:before {
+  content: "\e900";
+}
+.qm-box:before {
+  content: "\e901";
+}
+.qm-cart:before {
+  content: "\e902";
+}
+.qm-check:before {
+  content: "\e903";
+}
+.qm-close:before {
+  content: "\e904";
+}
+.qm-coupon:before {
+  content: "\e905";
+}
+.qm-dollar:before {
+  content: "\e906";
+}
+.qm-dropdown:before {
+  content: "\e907";
+}
+.qm-eye-closed:before {
+  content: "\e908";
+}
+.qm-facebook:before {
+  content: "\e909";
+}
+.qm-home:before {
+  content: "\e90a";
+}
+.qm-Information-circle:before {
+  content: "\e90b";
+}
+.qm-instagram:before {
+  content: "\e90c";
+}
+.qm-logout:before {
+  content: "\e90d";
+}
+.qm-phone:before {
+  content: "\e90e";
+}
+.qm-question_circle:before {
+  content: "\e90f";
+}
+.qm-receipt:before {
+  content: "\e910";
+}
+.qm-settings:before {
+  content: "\e911";
+}
+.qm-sim-card:before {
+  content: "\e912";
+}
+.qm-steps-number:before {
+  content: "\e913";
+}
+.qm-transfer:before {
+  content: "\e914";
+}
+.qm-twitter:before {
+  content: "\e915";
+}
+.qm-user-rounded:before {
+  content: "\e916";
+}
+.qm-you-tube:before {
+  content: "\e917";
+}

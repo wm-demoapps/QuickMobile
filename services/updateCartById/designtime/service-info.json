@@ -1,0 +1,6 @@
+{
+  "id" : "updateCartById",
+  "type" : "RestService",
+  "title" : "updateCartById",
+  "mockEnabled" : false
+}

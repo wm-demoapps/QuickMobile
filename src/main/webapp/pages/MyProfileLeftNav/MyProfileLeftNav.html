@@ -1,0 +1,59 @@
+<wm-partial name="partial1" type="leftnav">
+    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container1"
+        class="container-bg-transparent" variant="custom:bg-transparent" clipcontent="false" height="fill">
+        <wm-nav name="leftnavigationMyProfile" type="pills" layout="stacked" class="nav-MyProfile" variant="MyProfile"
+            width="100%" horizontalalign="left" height="100%">
+            <wm-nav-item name="list_dashboard1">
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container2"
+                    class="container-bg-transparent" variant="custom:bg-transparent" padding="unset 10px">
+                    <wm-anchor caption="My Profile" name="myprofile" iconclass="quickmobile qm-user-rounded"
+                        on-click="Actions.goToPage_MyProfile.invoke()" width="100%"
+                        class="justify-content-start anchor-myprofile" variant="myprofile"></wm-anchor>
+                    <wm-icon name="icon1" class="icon-logos-footer" variant="custom:logos-footer"
+                        iconclass="wi wi-keyboard-arrow-right"></wm-icon>
+                </wm-container>
+            </wm-nav-item>
+            <wm-nav-item name="list_order">
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container3"
+                    class="container-bg-transparent" variant="custom:bg-transparent" padding="unset 8px">
+                    <wm-anchor caption="My Orders" name="orderLink" iconclass="quickmobile qm-box"
+                        on-click="Actions.goToPage_MyOrders.invoke()" width="100%"
+                        class="justify-content-start anchor-myprofile" variant="myprofile"></wm-anchor>
+                    <wm-icon name="icon1" class="icon-logos-footer" variant="custom:logos-footer"
+                        iconclass="wi wi-keyboard-arrow-right"></wm-icon>
+                </wm-container>
+            </wm-nav-item>
+            <wm-nav-item name="list_inventory">
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container4"
+                    class="container-bg-transparent" variant="custom:bg-transparent" height="fill" clipcontent="false"
+                    padding="unset 10px">
+                    <wm-anchor caption="Payments" name="paymnetsLink" iconclass="quickmobile qm-receipt"
+                        on-click="Actions.goToPage_MyPayments.invoke()" width="100%"
+                        class="justify-content-start anchor-myprofile" variant="myprofile"></wm-anchor>
+                    <wm-icon name="icon1" class="icon-logos-footer" variant="custom:logos-footer"
+                        iconclass="wi wi-keyboard-arrow-right"></wm-icon>
+                </wm-container>
+            </wm-nav-item>
+            <wm-nav-item name="list_support">
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container5"
+                    class="container-bg-transparent" variant="custom:bg-transparent" padding="unset 10px">
+                    <wm-anchor caption="Lines" name="linesLink" iconclass="quickmobile qm-sim-card"
+                        on-click="Actions.goToPage_MyLines.invoke()" class="justify-content-start anchor-myprofile"
+                        width="100%" variant="myprofile"></wm-anchor>
+                    <wm-icon name="icon1" class="icon-logos-footer" variant="custom:logos-footer"
+                        iconclass="wi wi-keyboard-arrow-right"></wm-icon>
+                </wm-container>
+            </wm-nav-item>
+            <wm-nav-item name="nav_item5">
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container6"
+                    class="container-bg-transparent" variant="custom:bg-transparent" padding="unset 10px">
+                    <wm-anchor name="servicesLink" iconclass="quickmobile qm-settings" variant="myprofile"
+                        caption="Services" on-click="Actions.goToPage_MyServices.invoke()" width="100%"
+                        class="justify-content-start anchor-myprofile"></wm-anchor>
+                    <wm-icon name="icon1" class="icon-logos-footer" variant="custom:logos-footer"
+                        iconclass="wi wi-keyboard-arrow-right"></wm-icon>
+                </wm-container>
+            </wm-nav-item>
+        </wm-nav>
+    </wm-container>
+</wm-partial>

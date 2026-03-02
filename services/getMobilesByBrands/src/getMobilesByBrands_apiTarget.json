@@ -1,0 +1,94 @@
+{
+  "basePath" : "${rest.getMobilesByBrands.basepath}",
+  "paths" : {
+    "/productOfferingMobiles" : {
+      "x-WM-BASE_PATH" : "/productOfferingMobiles",
+      "x-WM-TAG" : "getMobilesByBrands",
+      "x-WM-RELATIVE_PATH" : "",
+      "get" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "getMobilesByBrands_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "x-WM-VARIABLE_KEY" : "",
+          "x-WM-EDITABLE" : false,
+          "in" : "query",
+          "name" : "brandName",
+          "format" : "string",
+          "description" : "brandName",
+          "type" : "string",
+          "required" : false,
+          "x-WM-VARIABLE_TYPE" : "PROMPT"
+        } ],
+        "tags" : [ "getMobilesByBrands" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-COMPLETE_PATH" : "${rest.getMobilesByBrands.scheme}://${rest.getMobilesByBrands.host}${rest.getMobilesByBrands.basepath}/productOfferingMobiles"
+    }
+  },
+  "host" : "${rest.getMobilesByBrands.host}",
+  "schemes" : [ "${rest.getMobilesByBrands.scheme}" ],
+  "definitions" : {
+    "Response.productsEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getMobilesByBrands.Response.productsEntryItem",
+      "x-WM-TAGS" : [ "getMobilesByBrands" ],
+      "required" : [ "defaultColor", "description", "mobileName", "modelImage", "modelName", "price" ],
+      "properties" : {
+        "modelName" : {
+          "type" : "string"
+        },
+        "defaultColor" : {
+          "type" : "string"
+        },
+        "price" : {
+          "type" : "string"
+        },
+        "description" : {
+          "type" : "string"
+        },
+        "modelImage" : {
+          "type" : "string"
+        },
+        "mobileName" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "getMobilesByBrands.RootResponse",
+      "x-WM-TAGS" : [ "getMobilesByBrands" ],
+      "required" : [ "products" ],
+      "properties" : {
+        "products" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.productsEntryItem"
+          }
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "99dd180d-c01b-44aa-b407-925215902f51",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "getMobilesByBrands"
+  } ]
+}

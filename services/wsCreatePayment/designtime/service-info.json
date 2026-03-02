@@ -1,0 +1,6 @@
+{
+  "id" : "wsCreatePayment",
+  "type" : "RestService",
+  "title" : "wsCreatePayment",
+  "mockEnabled" : false
+}

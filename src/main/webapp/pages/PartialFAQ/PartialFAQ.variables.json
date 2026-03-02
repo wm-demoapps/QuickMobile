@@ -1,0 +1,34 @@
+{
+  "faqData" : {
+    "_id" : "wm-faqData-wm.Variable-1766478915480",
+    "name" : "faqData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "question" : "Why switch to our mobile service?",
+      "answer" : "We provide high-speed 5G and 4G LTE coverage by partnering with the nation’s largest networks, but without the premium price tag. Our mission is to provide transparent, contract-free mobile plans and the latest devices to help you stay connected on your own terms.",
+      "isExpanded" : true
+    }, {
+      "question" : "What happens to my data if I cancel my subscription?",
+      "answer" : "Because our plans are prepaid, your service and remaining data will stay active until the end of your current billing cycle. Once the cycle ends, your account will close. If you wish to keep your phone number, please ensure you port it to a new carrier before your final day of service, as inactive numbers cannot be transferred.",
+      "isExpanded" : false
+    }, {
+      "question" : "How do I keep my current phone number?",
+      "answer" : "Transferring your existing number is a seamless two-step process built directly into our activation portal. First, you will need to provide your 19-digit ICCID code, which can be entered manually or scanned via a QR code to identify your new SIM. Once identified, you will move to the Porting Details step where you'll enter your phone number, Port-Out PIN, current carrier, and billing information to initiate the transfer. We recommend keeping your current service active until the process is complete to ensure a smooth transition.",
+      "isExpanded" : false
+    }, {
+      "question" : "What are the benefits of using our mobile service?",
+      "answer" : "Switching to our service allows you to enjoy premium 5G and 4G LTE coverage at a significantly lower cost than traditional carriers. We offer total flexibility with no long-term contracts, allowing you to change your data plan or cancel at any time without penalty. Additionally, our platform is designed for simplicity, supporting a Bring Your Own Phone model that lets you keep your current device while gaining access to transparent pricing and a high-speed network.",
+      "isExpanded" : false
+    }, {
+      "question" : "Add your FAQ question here",
+      "answer" : "Born out of a shared love of good design & quality products, we create considered solutions fit for the modern lifestyle. Always driven by passion, we work to empower others to live the same way.Born out of a shared love of good design & quality products, we create considered solutions fit for the modern lifestyle. Always driven by passion, we work to empower others to live the same way.",
+      "isExpanded" : false
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

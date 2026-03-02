@@ -1,0 +1,81 @@
+{
+  "migrationTaskDetailsList" : [ {
+    "onReleaseVersion" : "11.14",
+    "migrationVersion" : 1114.01,
+    "migrationMessages" : [ {
+      "msg" : "Updated ui-build.js file",
+      "args" : [ ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.14",
+    "migrationVersion" : 1114.02,
+    "migrationMessages" : [ {
+      "msg" : "Updated maven version from {} to  {} in {} file ",
+      "args" : [ "3.9.11", "3.9.12", "maven-wrapper.properties" ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.14",
+    "migrationVersion" : 1114.03,
+    "migrationMessages" : [ {
+      "msg" : "Updated build.xml file",
+      "args" : [ ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.14",
+    "migrationVersion" : 1114.04,
+    "migrationMessages" : [ {
+      "msg" : "Removed [{}] properties that are starting with ['build.\\*' and 'app.build.\\*'] from 'app.properties'.",
+      "args" : [ "app.build.ui.spa.enabled, app.build.ui.ng.config, app.build.ui.mode" ]
+    }, {
+      "msg" : "Resolved placeholders for properties such as [{}] in 'app.properties' with actual values from 'development.properties'.",
+      "args" : [ "app.proxy.port, app.cdnUrl, app.web.compression.mimetypes.excludePatterns, ...and 11 more." ]
+    }, {
+      "msg" : "Removed duplicate properties from the profile files: {} that matched the values in app.properties ",
+      "args" : [ "[ development: (app.proxy.port, app.cdnUrl, app.web.compression.mimetypes.excludePatterns, ...and 11 more.) ]; [ deployment: (app.proxy.port, app.cdnUrl, app.web.compression.mimetypes.excludePatterns, ...and 10 more.) ]" ]
+    }, {
+      "msg" : "Removed service properties from profile(s) [{}] that matched the default values in their respective service JSONs.",
+      "args" : [ "[ development : (38) ], [ deployment : (38) ]" ]
+    }, {
+      "msg" : "Removed '/src/conf' folder(s) from the service(s) [{}].",
+      "args" : [ "getBrands, getPlansPostApI, getMobilesByBrands" ]
+    }, {
+      "msg" : "Removed [{}] property source references from 'appPropertySourcesPlaceHolderConfigurer' bean in 'project-springapp.xml'.",
+      "args" : [ "locations , yamlLocations" ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.14",
+    "migrationVersion" : 1114.05,
+    "migrationMessages" : [ {
+      "msg" : "Upserted {} tokens in {}",
+      "args" : [ 1, "src/main/webapp/design-tokens/overrides/components/form-controls/form-controls.json" ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.14",
+    "migrationVersion" : 1114.06,
+    "migrationMessages" : [ {
+      "msg" : "Updated `app.web.compression.mimetypes.excludePatterns` to include `{}` in app.properties",
+      "args" : [ "text/event-stream" ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.14",
+    "migrationVersion" : 1114.07,
+    "migrationMessages" : [ {
+      "msg" : "Updated ui-build.js file",
+      "args" : [ ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.15",
+    "migrationVersion" : 1115.01,
+    "migrationMessages" : [ {
+      "msg" : "Updated optimizeUIBuild property value to true in build.xml",
+      "args" : [ ]
+    } ]
+  }, {
+    "onReleaseVersion" : "11.15",
+    "migrationVersion" : 1115.02,
+    "migrationMessages" : [ {
+      "msg" : "Removed prefabProperties.properties from the [{}] prefabs, as this file is no longer used",
+      "args" : [ "Google_SSO, QRCode" ]
+    } ]
+  } ]
+}

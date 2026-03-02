@@ -1,0 +1,32 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/createCart/cart",
+  "method" : "POST",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "{\"@type\": \"ShoppingCart\",\n  \"cartItem\": [\n    {\n      \"action\": \"add\",\n      \"quantity\": 1,\n      \"status\": \"active\",\n      \"@type\": \"CartItem\",\n      \"id\":\"apple-iphone-16-black-128gb\",\n      \"note\": [\n        {\n            \"id\":\"1\",\n          \"author\": \"Jane Doe\",\n          \"text\": \"Please include a charging case.\",\n          \"date\": \"2025-09-03T13:02:03Z\",\n          \"@type\": \"Note\"\n        }\n      ],\n      \"product\": {\n        \"name\": \"Apple iPhone 16 Pro-Black-Titanium\",\n        \"@type\": \"Product\",\n        \"productCharacteristic\": [\n          {\n            \"name\": \"Color\",\n            \"valueType\": \"string\",\n            \"value\": \"Black-Titanium\",\n            \"@type\": \"StringCharacteristic\"\n          }\n        ],\n        \"relatedParty\": [\n         {\n           \"role\": \"Customer\",\n           \"@type\":\"RelatedPartyOrPartyRole\",\n           \"partyOrPartyRole\" :\n           {\n             \"id\": \"9866\",\n             \"href\": \"https://mycsp.com:8080/tmfapi/partyManagement/v5/individual/9866\",\n             \"name\": \"Sandy Smith\",\n             \"@type\": \"PartyOrPartyRole\",\n             \"@referredType\": \"Individual\"\n           }\n\n         }\n       ]\n      },\n      \"productOffering\": {\n        \"id\": \"apple-iphone-16-black-128gb\",\n        \"name\": \"apple-iphone-16-black-128gb\",\n        \"@type\": \"ProductOfferingRef\"\n      }\n     \n    }\n  ],\n  \"relatedParty\": [\n   {\n     \"role\": \"customer\",\n     \"@type\": \"RelatedPartyOrPartyRole\",\n     \"partyOrPartyRole\" :\n     {\n       \"id\": \"9866\",\n       \"href\": \"https://mycsp.com:8080/tmf-api/partyManagement/v5/customer/9176\",\n       \"name\": \"Jack Smith\",\n       \"@type\": \"PartyRoleRef\",\n       \"@referredType\": \"Customer\"\n     }\n\n   }\n ]\n}",
+  "queryParams" : { },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Mon, 05 Jan 2026 16:24:16 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.Mv0KEnHJ" ],
+      "Cache-Control" : [ "no-cache, no-store, must-revalidate" ],
+      "Pragma" : [ "no-cache" ],
+      "Expires" : [ "Thu, 01 Jan 1970 00:00:00 GMT" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=2044" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":{\"updateDate\":\"2026-01-07T16:24:15.177314885Z\",\"validFor\":{\"startDateTime\":\"2026-01-05T16:24:15.177287598Z\",\"endDateTime\":\"2026-01-07T16:24:15.177299577Z\"},\"@type\":\"ShoppingCart\",\"name\":\"Shopping for apple-iphone-16-black-128gb\",\"description\":\"Customer request to purchase the apple-iphone-16-black-128gb\",\"id\":\"17d00d05307c4ed199b49c115\",\"href\":\"/tmf-api/shoppingcart/v4/shoppingCart/17d00d05307c4ed199b49c115\",\"creationDate\":\"2026-01-05T16:24:15.177219927Z\",\"cartTotalPrice\":[{\"@type\":\"CartPrice\",\"price\":{\"@type\":\"Price\",\"taxIncludedAmount\":{\"unit\":\"USD\",\"value\":799},\"dutyFreeAmount\":{\"unit\":\"USD\",\"value\":799}},\"priceType\":\"oneTime\",\"description\":\"oneTime\",\"recurringChargePeriod\":\"\"}],\"relatedParty\":[{\"partyOrPartyRole\":{\"@referredType\":\"Customer\",\"@type\":\"PartyRoleRef\",\"name\":\"Jack Smith\",\"id\":\"9866\",\"href\":\"https://mycsp.com:8080/tmf-api/partyManagement/v5/customer/9176\"},\"role\":\"customer\",\"@type\":\"RelatedPartyOrPartyRole\"}],\"cartItem\":[{\"itemTerm\":[],\"note\":[{\"date\":\"2025-09-03T13:02:03Z\",\"author\":\"Jane Doe\",\"@type\":\"Note\",\"id\":\"1\",\"text\":\"Please include a charging case.\"}],\"product\":{\"@type\":\"Product\",\"productCharacteristic\":[{\"@type\":\"StringCharacteristic\",\"valueType\":\"string\",\"name\":\"Color\",\"value\":\"Black-Titanium\"}],\"name\":\"Apple iPhone 16 Pro-Black-Titanium\",\"relatedParty\":[{\"partyOrPartyRole\":{\"@referredType\":\"Individual\",\"@type\":\"PartyOrPartyRole\",\"name\":\"Sandy Smith\",\"id\":\"9866\",\"href\":\"https://mycsp.com:8080/tmfapi/partyManagement/v5/individual/9866\"},\"role\":\"Customer\",\"@type\":\"RelatedPartyOrPartyRole\"}]},\"quantity\":\"1\",\"productOffering\":{\"@type\":\"ProductOfferingRef\",\"name\":\"apple-iphone-16-black-128gb\",\"id\":\"apple-iphone-16-black-128gb\"},\"@type\":\"CartItem\",\"itemTotalPrice\":[{\"@type\":\"CartPrice\",\"price\":{\"@type\":\"Price\",\"taxIncludedAmount\":{\"unit\":\"USD\",\"value\":799},\"dutyFreeAmount\":{\"unit\":\"USD\",\"value\":799}},\"priceType\":\"oneTime\",\"description\":\"oneTime\",\"recurringChargePeriod\":\"\"}],\"action\":\"add\",\"itemPrice\":[{\"@type\":\"CartPrice\",\"price\":{\"@type\":\"Price\",\"taxIncludedAmount\":{\"unit\":\"USD\",\"value\":799},\"dutyFreeAmount\":{\"unit\":\"USD\",\"value\":799}},\"priceType\":\"oneTime\",\"description\":\"oneTime\",\"productOfferingPrice\":{\"@referredType\":\"ProductOfferingPrice\",\"@type\":\"ProductOfferingPriceRef\",\"name\":\"iPhone 16 Price 128GB\",\"id\":\"iphone16-price-128gb\",\"href\":\"\"},\"recurringChargePeriod\":\"\"}],\"id\":\"1d721d60-a2b2-4b23-a824-88031e32c6f7\",\"status\":\"active\"}],\"status\":\"inPreparation\"}}",
+    "convertedResponse" : null
+  }
+}

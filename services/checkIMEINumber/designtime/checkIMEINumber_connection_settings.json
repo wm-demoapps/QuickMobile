@@ -1,0 +1,26 @@
+{
+  "endpointAddress" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/checkServiceQualification",
+  "method" : "POST",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "{\n    \"serviceQualificationItem\": [\n        {\n            \"@type\": \"ServiceQualificationItem\",\n            \"service\": {\n                \"supportingResource\": [\n                    {\n                       \n                        \"name\": \"IMEI\",\n                        \"value\": \"845644884545454\"\n                    }\n                ],\n                \"serviceSpecification\": {\n                    \"name\": \"Wireless Mobile\",\n                    \"@type\": \"ServiceSpecification\"\n                },\n                \"@type\": \"Service\"\n            }\n        }\n    ]\n}",
+  "queryParams" : { },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/mvno-dev",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Tue, 06 Jan 2026 19:54:39 GMT" ],
+      "Content-Type" : [ "application/json; charset=utf-8" ],
+      "Content-Length" : [ "1217" ],
+      "Connection" : [ "keep-alive" ],
+      "Access-Control-Allow-Origin" : [ "*" ],
+      "Access-Control-Allow-Methods" : [ "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS" ],
+      "Access-Control-Allow-Headers" : [ "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With" ]
+    },
+    "responseBody" : "{\"serviceQualificationItem\":[{\"@type\":\"ServiceQualificationItem\",\"service\":{\"serviceQualificationItem\":[{\"@type\":\"ServiceQualificationItem\",\"service\":{\"supportingResource\":[{\"name\":\"IMEI\",\"value\":\"845644884545454\"}],\"serviceSpecification\":{\"name\":\"Wireless Mobile\",\"@type\":\"ServiceSpecification\"},\"@type\":\"Service\"}}]},\"qualificationResult\":\"qualified\",\"state\":\"accepted\"}],\"checkServiceQualificationDate\":\"Tue Jan 06 2026 13:57:41 GMT+0000 (Coordinated Universal Time)\",\"provideAlternative\":false,\"provideUnavailabilityReason\":false,\"@type\":\"CheckServiceQualification\",\"state\":\"accepted\",\"qualificationResult\":\"qualified\",\"id\":\"5TTRsKGDNYAmvUw1apzHKzRNU\",\"href\":\"https://service-qualification.amdocs-dbs.com/checkServiceQualification/5TTRsKGDNYAmvUw1apzHKzRNU\"}",
+    "convertedResponse" : null
+  }
+}

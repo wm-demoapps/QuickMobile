@@ -1,0 +1,58 @@
+<wm-page name="page" pagetitle="My Services">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="column" alignment="top-center" gap="4" width="fill" name="container1"
+                variant="custom:page-bg" wrap="false" class="container-page-bg" clipcontent="false">
+                <wm-container direction="column" alignment="top-left" gap="18" name="container7"
+                    variant="custom:bg-transparent" wrap="false" clipcontent="false" padding="unset 40px"
+                    class="container-bg-transparent col-lg-10 col-md-12 col-xs-12">
+                    <wm-breadcrumb dataset="bind:Variables.myAccountBreadCamp.dataSet" class="attribute-based"
+                        name="breadcrumb1" itemid="id" itemlabel="label" itemlink="link"></wm-breadcrumb>
+                    <wm-container direction="row" alignment="top-left" gap="18" width="fill" name="container8"
+                        class="container-bg-transparent" variant="custom:bg-transparent">
+                        <wm-label padding="unset" caption="My Account" class="h2" type="p" name="label1"
+                            variant="default:h2"></wm-label>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" name="container12"
+                    class="col-lg-10 col-md-12 col-xs-12 rounded-3 container-myprofile" variant="custom:myprofile"
+                    clipcontent="false">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="20%" name="container2"
+                        class="container-bg-transparent d-block border-end" variant="custom:bg-transparent"
+                        clipcontent="false" content="MyProfileLeftNav" height="fill" padding="32px 24px 32px 32px">
+                    </wm-container>
+                    <wm-icon name="icon2" class="fa-xs" variant="default:xs"></wm-icon>
+                    <wm-container direction="column" alignment="top-left" gap="4" width="80%" name="container3"
+                        class="app-container-default" variant="default" clipcontent="false" wrap="false" padding="32px"
+                        height="fill">
+                        <wm-label padding="unset" caption="Services" class="label-h2-bold" type="p" name="label2"
+                            variant="custom:h2-bold"></wm-label>
+                        <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container5"
+                            class="container-bg-transparent" variant="custom:bg-transparent">
+                            <wm-list name="serviceCardsList" class="media-list list-servicesVariant"
+                                dataset="bind:Variables.serviceCardsData.dataSet" itemsperrow="xs-1 sm-3 md-3 lg-3"
+                                direction="horizontal" variant="custom:servicesVariant"
+                                listclass="list-group justify-content-between"
+                                itemclass="list-group-item col-lg-3 col-md-5 col-xs-12 me-4 mb-3">
+                                <wm-listtemplate name="listtemplate" layout="inline">
+                                    <wm-container name="serviceCard" class="container-bg-transparent" direction="row"
+                                        gap="12" alignment="middle-left" width="fill" height="fill"
+                                        on-click="serviceCardClick($event, widget, item, currentItemWidgets)"
+                                        clipcontent="false" variant="custom:bg-transparent">
+                                        <wm-icon name="serviceIcon" class="service-icon icon-servicesIcon"
+                                            iconclass="bind:Variables.serviceCardsData.dataSet[$i].icon" iconsize="2x"
+                                            variant="custom:servicesIcon"></wm-icon>
+                                        <wm-label name="serviceLabel" class="service-label label-service-label"
+                                            caption="bind:Variables.serviceCardsData.dataSet[$i].name"></wm-label>
+                                    </wm-container>
+                                </wm-listtemplate>
+                            </wm-list>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+</wm-page>

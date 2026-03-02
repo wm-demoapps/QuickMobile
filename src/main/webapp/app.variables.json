@@ -1,0 +1,640 @@
+{
+  "appNotification" : {
+    "_id" : "wm-appErrorHandler-wm.NotificationVariable-1454664620943",
+    "name" : "appNotification",
+    "owner" : "App",
+    "category" : "wm.NotificationVariable",
+    "dataBinding" : [ {
+      "target" : "class",
+      "value" : "Error",
+      "type" : "list"
+    }, {
+      "target" : "toasterPosition",
+      "value" : "bottom right",
+      "type" : "list"
+    } ],
+    "operation" : "toast"
+  },
+  "DeviceDetailsBreadCramp" : {
+    "_id" : "wm-DeviceDetailsBreadCramp-wm.Variable-1767003276460",
+    "name" : "DeviceDetailsBreadCramp",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "label" : "Home",
+      "icon" : "",
+      "link" : "#/Main",
+      "id" : "Main",
+      "children" : [ ]
+    }, {
+      "label" : "Phones",
+      "icon" : "",
+      "link" : "#/ShopPhones",
+      "id" : "ShopPhones",
+      "children" : [ ]
+    }, {
+      "label" : "Apple",
+      "icon" : "",
+      "link" : "#/DeviceDetails",
+      "id" : "Apple",
+      "children" : [ ]
+    }, {
+      "label" : "iphone",
+      "icon" : "",
+      "link" : "#/DeviceDetails",
+      "id" : "iphone",
+      "children" : [ ]
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "goToPage_ActivateSim" : {
+    "_id" : "wm-goToPage_ActivateSim-wm.NavigationVariable-1767789295786",
+    "name" : "goToPage_ActivateSim",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "ActivateSim",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_CheckOut" : {
+    "_id" : "wm-goToPage_CheckOut-wm.NavigationVariable-1767786539866",
+    "name" : "goToPage_CheckOut",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "CheckOut",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Common" : {
+    "_id" : "wm-goToPage_Common-wm.NavigationVariable-1767612677749",
+    "name" : "goToPage_Common",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "Common",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Dashboard" : {
+    "_id" : "wm-goToPage_Dashboard-wm.NavigationVariable-1766040346548",
+    "name" : "goToPage_Dashboard",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "Dashboard",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_DeviceDetails" : {
+    "_id" : "wm-goToPage_DeviceDetails-wm.NavigationVariable-1766745688058",
+    "name" : "goToPage_DeviceDetails",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "DeviceDetails",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_DeviceList" : {
+    "_id" : "wm-goToPage_DeviceList-wm.NavigationVariable-1766735083636",
+    "name" : "goToPage_DeviceList",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "DeviceList",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Main" : {
+    "_id" : "wm-wm.NavigationVariable1389180517517",
+    "name" : "goToPage_Main",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "operation" : "gotoPage",
+    "pageName" : "Main"
+  },
+  "goToPage_MyAccount" : {
+    "_id" : "wm-goToPage_MyAccount-wm.NavigationVariable-1767849976134",
+    "name" : "goToPage_MyAccount",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "MyAccount",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_MyLines" : {
+    "_id" : "wm-goToPage_MyLines-wm.NavigationVariable-1769144269114",
+    "name" : "goToPage_MyLines",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "MyLines",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_MyOrders" : {
+    "_id" : "wm-goToPage_MyOrders-wm.NavigationVariable-1768816863704",
+    "name" : "goToPage_MyOrders",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "MyOrders",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_MyPayments" : {
+    "_id" : "wm-goToPage_MyPayments-wm.NavigationVariable-1769060742224",
+    "name" : "goToPage_MyPayments",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "MyPayments",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_MyProfile" : {
+    "_id" : "wm-goToPage_MyProfile-wm.NavigationVariable-1768285500884",
+    "name" : "goToPage_MyProfile",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "MyProfile",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_MyServices" : {
+    "_id" : "wm-goToPage_MyServices-wm.NavigationVariable-1769099120223",
+    "name" : "goToPage_MyServices",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "MyServices",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_PartialFAQ" : {
+    "_id" : "wm-goToPage_PartialFAQ-wm.NavigationVariable-1766478914622",
+    "name" : "goToPage_PartialFAQ",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "PartialFAQ",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_PartialMiniCart" : {
+    "_id" : "wm-goToPage_PartialMiniCart-wm.NavigationVariable-1766730021273",
+    "name" : "goToPage_PartialMiniCart",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "PartialMiniCart",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Payments" : {
+    "_id" : "wm-goToPage_Payments-wm.NavigationVariable-1769063906968",
+    "name" : "goToPage_Payments",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "Payments",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_SelectPhone" : {
+    "_id" : "wm-goToPage_SelectPhone-wm.NavigationVariable-1766484396419",
+    "name" : "goToPage_SelectPhone",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "SelectPhone",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_ShopPhones" : {
+    "_id" : "wm-goToPage_ShopPhones-wm.NavigationVariable-1765967109113",
+    "name" : "goToPage_ShopPhones",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "ShopPhones",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_ShoppingCart" : {
+    "_id" : "wm-goToPage_ShoppingCart-wm.NavigationVariable-1768979442582",
+    "name" : "goToPage_ShoppingCart",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "ShoppingCart",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_ShopPlans" : {
+    "_id" : "wm-goToPage_ShopPlans-wm.NavigationVariable-1766742099593",
+    "name" : "goToPage_ShopPlans",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "ShopPlans",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_TakeAQuiz" : {
+    "_id" : "wm-goToPage_TakeAQuiz-wm.NavigationVariable-1768542732061",
+    "name" : "goToPage_TakeAQuiz",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "TakeAQuiz",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_Test" : {
+    "_id" : "wm-goToPage_Test-wm.NavigationVariable-1766053672064",
+    "name" : "goToPage_Test",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "Test",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "goToPage_testnav" : {
+    "_id" : "wm-goToPage_testnav-wm.NavigationVariable-1769591794904",
+    "name" : "goToPage_testnav",
+    "owner" : "App",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ ],
+    "operation" : "gotoPage",
+    "pageName" : "testnav",
+    "dataSet" : [ ],
+    "pageTransitions" : "none"
+  },
+  "loggedInUser" : {
+    "_id" : "wm-loggedInUser-wm.Variable-1767620812556",
+    "name" : "loggedInUser",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "name" : "",
+      "id" : "",
+      "tenantId" : "",
+      "isAuthenticated" : false,
+      "isSecurityEnabled" : true,
+      "roles" : [ ]
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "loginAction" : {
+    "_id" : "wm-loginAction-wm.LoginVariable-1767620812556",
+    "name" : "loginAction",
+    "owner" : "App",
+    "category" : "wm.LoginVariable",
+    "dataBinding" : [ {
+      "target" : "j_username",
+      "value" : "bind:Widgets.LoginForm.formWidgets.loginEmail.datavalue"
+    }, {
+      "target" : "j_password",
+      "value" : "bind:\"123456\""
+    } ],
+    "dataSet" : {
+      "j_username" : "",
+      "j_password" : "",
+      "j_rememberme" : false
+    },
+    "type" : "string",
+    "saveInPhonegap" : false,
+    "onSuccess" : "loginActiononSuccess(variable, data, options)",
+    "onError" : "loginActiononError(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "spinnerContext" : "page",
+    "useDefaultSuccessHandler" : false
+  },
+  "logoutAction" : {
+    "_id" : "wm-logoutAction-wm.LogoutVariable-1767620812556",
+    "name" : "logoutAction",
+    "owner" : "App",
+    "category" : "wm.LogoutVariable",
+    "type" : "string",
+    "saveInPhonegap" : false,
+    "onSuccess" : "logoutActiononSuccess(variable, data, options)",
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "redirectTo" : "Dashboard",
+    "useDefaultSuccessHandler" : false,
+    "spinnerContext" : "page"
+  },
+  "myAccountBreadCamp" : {
+    "_id" : "wm-myAccountBreadCamp-wm.Variable-1768285389416",
+    "name" : "myAccountBreadCamp",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "label" : "Home",
+      "icon" : "glyphicon glyphicon-home",
+      "link" : "#/Dashboard",
+      "id" : "Main",
+      "children" : [ {
+        "label" : "My Account",
+        "icon" : "",
+        "link" : "#/MyAccount",
+        "id" : "MyAccount",
+        "children" : [ {
+          "label" : "Profile",
+          "id" : "MyProfile",
+          "icon" : "",
+          "link" : "/#MyProfile"
+        }, {
+          "label" : "My Orders",
+          "id" : "MyOrders",
+          "icon" : "",
+          "link" : "/#MyOrders"
+        }, {
+          "label" : "Payments",
+          "id" : "MyPayments",
+          "icon" : "",
+          "link" : "/#MyPayments"
+        }, {
+          "label" : "Lines",
+          "id" : "MyLines",
+          "icon" : "",
+          "link" : "/#MyLines"
+        }, {
+          "label" : "Services",
+          "id" : "MyServices",
+          "icon" : "",
+          "link" : "/#MyServices"
+        } ]
+      } ]
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "prevPageName" : {
+    "_id" : "wm-prevPageName-wm.Variable-1768289754409",
+    "name" : "prevPageName",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "stvCartItems" : {
+    "_id" : "wm-stvCartItems-wm.Variable-1767695203498",
+    "name" : "stvCartItems",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvEditMobileId" : {
+    "_id" : "wm-stvEditMobileId-wm.Variable-1767776449686",
+    "name" : "stvEditMobileId",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "dataValue" : ""
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvFromPageToCart" : {
+    "_id" : "wm-stvFromPageToCart-wm.Variable-1767694217774",
+    "name" : "stvFromPageToCart",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "dataValue" : "Cart"
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvOrderId" : {
+    "_id" : "wm-orderId-wm.Variable-1769500481183",
+    "name" : "stvOrderId",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "stvselecteddevice" : {
+    "_id" : "wm-stvselecteddevice-wm.Variable-1768318623157",
+    "name" : "stvselecteddevice",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "dataValue" : "BringYourPhone"
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvSelectedMobile" : {
+    "_id" : "wm-stvSelectedMobile-wm.Variable-1766746124591",
+    "name" : "stvSelectedMobile",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : { },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "stvShoppingCartID" : {
+    "_id" : "wm-stvShoppingCartID-wm.Variable-1767688876221",
+    "name" : "stvShoppingCartID",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "dataValue" : ""
+    },
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvSIMTypeAndPortChck" : {
+    "_id" : "wm-stvSIMTypeAndPortChck-wm.Variable-1769490290788",
+    "name" : "stvSIMTypeAndPortChck",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "SIMType" : "ESIM",
+      "portCheck" : false
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvUpdateCartWithUserLogin" : {
+    "_id" : "wm-stvUpdateCartWithUserLogin-wm.Variable-1767952304130",
+    "name" : "stvUpdateCartWithUserLogin",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : { },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvUserInfo" : {
+    "_id" : "wm-modelData-wm.Variable-1767943923247",
+    "name" : "stvUserInfo",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "supportedLocale" : {
+    "_id" : "wm-wm.Variable1402640443182",
+    "name" : "supportedLocale",
+    "owner" : "App",
+    "category" : "wm.Variable",
+    "dataSet" : {
+      "en" : "English"
+    },
+    "type" : "string",
+    "isList" : false,
+    "saveInPhonegap" : false
+  },
+  "wsGetCartByUserId" : {
+    "_id" : "wm-wsGetCartByUserId-wm.ServiceVariable-1767940686600",
+    "name" : "wsGetCartByUserId",
+    "owner" : "App",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "userId",
+      "value" : "10",
+      "type" : "string"
+    }, {
+      "target" : "url",
+      "value" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/shoppingcartcrud",
+      "type" : "string"
+    } ],
+    "type" : "getCartByUserId.RootResponse",
+    "service" : "getCartByUserId",
+    "operation" : "invoke",
+    "operationId" : "getCartByUserId_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsGetCartByUserIdonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsGetCartByUserIdonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getCartByUserId",
+    "spinnerContext" : "page"
+  },
+  "wsUpdateCartWithLoggedUser" : {
+    "_id" : "wm-wsUpdateCartWithLoggedUser-wm.ServiceVariable-1767952593264",
+    "name" : "wsUpdateCartWithLoggedUser",
+    "owner" : "App",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "bind:Variables.wsGetCartByUserId.dataSet.data",
+      "type" : "updateCartById.RootRequest"
+    }, {
+      "target" : "shoppingCartId",
+      "value" : "bind:Variables.wsGetCartByUserId.dataSet.data[$i].id",
+      "type" : "string"
+    }, {
+      "target" : "RequestBody.relatedParty.partyOrPartyRole.id",
+      "value" : "bind:Variables.wsGetCartByUserId.dataSet.data.id",
+      "type" : "java.lang.String"
+    }, {
+      "target" : "RequestBody.relatedParty.partyOrPartyRole.name",
+      "value" : "bind:Variables.stvUserInfo.dataSet.name",
+      "type" : "java.lang.String"
+    } ],
+    "type" : "updateCartById.RootResponse",
+    "service" : "updateCartById",
+    "operation" : "invoke",
+    "operationId" : "updateCartById_invoke",
+    "operationType" : "put",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsUpdateCartWithLoggedUseronBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsUpdateCartWithLoggedUseronSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "updateCartById",
+    "spinnerContext" : "page"
+  }
+}

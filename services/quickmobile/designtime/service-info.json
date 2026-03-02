@@ -1,0 +1,7 @@
+{
+  "id" : "quickmobile",
+  "type" : "DataService",
+  "packageNames" : [ "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile" ],
+  "title" : "quickmobile",
+  "mockEnabled" : false
+}

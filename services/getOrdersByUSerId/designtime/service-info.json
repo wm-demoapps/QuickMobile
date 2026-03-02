@@ -1,0 +1,6 @@
+{
+  "id" : "getOrdersByUSerId",
+  "type" : "RestService",
+  "title" : "getOrdersByUSerId",
+  "mockEnabled" : false
+}

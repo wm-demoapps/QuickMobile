@@ -1,0 +1,38 @@
+{
+  "cartItemsModel" : {
+    "_id" : "wm-cartItemsModel-wm.Variable-1766729857004",
+    "name" : "cartItemsModel",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "goToShippingCart" : {
+    "_id" : "wm-goToShippingCart-wm.NavigationVariable-1768910432243",
+    "name" : "goToShippingCart",
+    "owner" : "Page",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ {
+      "target" : "pageName",
+      "value" : "ShippingCart",
+      "type" : "string"
+    } ],
+    "operation" : "gotoPage"
+  },
+  "goToShopPlans" : {
+    "_id" : "wm-goToShopPlans-wm.NavigationVariable-1767784868433",
+    "name" : "goToShopPlans",
+    "owner" : "Page",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ {
+      "target" : "pageName",
+      "value" : "ShopPlans",
+      "type" : "string"
+    } ],
+    "operation" : "gotoPage"
+  }
+}

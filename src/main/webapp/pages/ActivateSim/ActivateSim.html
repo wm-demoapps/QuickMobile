@@ -1,0 +1,387 @@
+<wm-page name="page" pagetitle="Activate Sim">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="container78"
+                variant="page-bg-color" wrap="false" padding="40px 20px" class="container-page-bg-color"
+                clipcontent="false" height="fill">
+                <wm-container direction="column" alignment="top-left" gap="4" name="container41"
+                    class="col-lg-11 col-md-10 col-xs-12 container-bg-transparent" variant="bg-transparent" wrap="false"
+                    clipcontent="false">
+                    <wm-container direction="column" alignment="top-left" gap="4" width="hug" name="container79"
+                        variant="bg-transparent" wrap="false" padding="unset unset 24px unset"
+                        class="container-bg-transparent">
+                        <wm-label padding="unset" caption="Activate Sim" class="label-h2-24-semibold-primary" type="p"
+                            name="label49" variant="h2-24-semibold-primary"></wm-label>
+                        <wm-label padding="unset" caption="Fill the required information*"
+                            class="label-h5-14-semi-584D71" type="p" variant="h5-14-semi-584D71" name="label50">
+                        </wm-label>
+                    </wm-container>
+                    <wm-container direction="column" alignment="middle-left" gap="4" width="fill"
+                        name="containerPorting" class="app-container-default" variant="default" height="hug"
+                        clipcontent="false" wrap="false"
+                        show="bind:Variables.userSimOrdersData.dataSet[$i].portingcheck">
+                        <wm-wizard type="static" stepstyle="justified" class="number vertical" name="wizard3"
+                            variant="number" show="true">
+                            <wm-wizardstep name="wizardstep7" iconclass="" title="ICCID Code" enableskip="false">
+                                <wm-container direction="column" alignment="middle-left" gap="4" width="fill"
+                                    name="container1" class="container-bg_white_border_radius_8px"
+                                    variant="bg_white_border_radius_8px" height="fill" clipcontent="false" wrap="false">
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                        name="container3" class="app-container-default" variant="default"
+                                        padding="36px unset unset 36px" height="hug">
+                                        <wm-label padding="unset" caption="bind:appLocale.LBL_ICCID_Code"
+                                            class="label-h2-24-semibold-primary" type="p" name="label1"
+                                            variant="h2-24-semibold-primary"></wm-label>
+                                    </wm-container>
+                                    <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                                        name="container5" class="app-container-default" variant="default" wrap="false"
+                                        padding="20px" height="hug">
+                                        <wm-container direction="row" alignment="middle-center" gap="4"
+                                            name="container2" class="app-container-default col-lg-6 col-md-6 col-xs-12"
+                                            variant="default" clipcontent="false" height="hug">
+                                            <wm-form errormessage="" captionposition="top" title=""
+                                                enctype="application/x-www-form-urlencoded"
+                                                itemsperrow="xs-1 sm-1 md-1 lg-1" method="post"
+                                                dataset="bind:Variables.stvICCIDCODEForm.dataSet" captionalign="left"
+                                                name="stvICCIDCODEFormForm1_1" width="100%">
+                                                <wm-container direction="row" alignment="top-left" wrap="true"
+                                                    width="fill" columns="1" name="container8_1"
+                                                    class="app-container-default" variant="default" gap="4"
+                                                    height="hug">
+                                                    <wm-form-field name="iccidcode"
+                                                        displayname="Enter your 19 didgit ICCID Code" show="true"
+                                                        placeholder="Enter text" type="string" key="iccidcode"
+                                                        widget="text" inputtype="text" readonly="false" maxchars="19"
+                                                        required="true"
+                                                        validationmessage="Please enter valid ICCID code"
+                                                        regexp="^\d{19}$" class="form-login-form" variant="login-form"
+                                                        updateon="default"></wm-form-field>
+                                                </wm-container>
+                                            </wm-form>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="hug"
+                                            name="container8" variant="default" class="app-container-default mb-8"
+                                            height="hug">
+                                            <wm-label padding="unset" caption="Note -"
+                                                class="label-h6-bold fst-italic text-muted" type="p" name="label3"
+                                                variant="h6-bold"></wm-label>
+                                            <wm-label padding="unset"
+                                                caption=" Your ICCID is located at the bottom of your physical SIM card."
+                                                class="h6 fst-italic" type="p" variant="default:h6" name="label4">
+                                            </wm-label>
+                                        </wm-container>
+                                        <wm-label padding="unset" caption="Or Scan QR Code to Activate"
+                                            class="label-h6-12-muted mb-8" type="p" name="label5" variant="h6-12-muted">
+                                        </wm-label>
+                                        <wm-container direction="column" alignment="middle-center" gap="8" width="hug"
+                                            name="container9" variant="default" wrap="false"
+                                            class="app-container-default mb-8" height="hug">
+                                            <wm-label padding="unset" caption="Scan QR" class="label-h3-semibold"
+                                                type="p" variant="h3-semibold" name="label6"></wm-label>
+                                            <wm-prefab prefabname="QRCode" name="QRCode1"
+                                                text="bind:Variables.getQRCode.dataSet.url" width="150px"
+                                                height="150px"></wm-prefab>
+                                            <wm-label padding="unset" caption="Scan QR to Activate your SIM"
+                                                class="label-h6-12-muted" type="p" variant="h6-12-muted" name="label7">
+                                            </wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-wizardstep>
+                            <wm-wizardstep name="wizardstep8" iconclass="" title="Porting Details">
+                                <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                                    name="container29" variant="bg_white_border_radius_8px" wrap="false"
+                                    clipcontent="false" height="fill" class="container-bg_white_border_radius_8px">
+                                    <wm-container direction="column" alignment="top-left" gap="24" width="fill"
+                                        name="container80" variant="bg_white_border_radius_8px" wrap="false"
+                                        clipcontent="false" height="fill" class="container-bg_white_border_radius_8px"
+                                        padding="24px 30px">
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container30" class="container-bg-transparent" variant="bg-transparent"
+                                            height="hug">
+                                            <wm-label padding="unset" caption="Porting Details" class="h2" type="p"
+                                                variant="default:h2" name="label19"></wm-label>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-center" gap="0" width="fill"
+                                            name="container3" class="container-bg-transparent" variant="bg-transparent"
+                                            height="fill" clipcontent="false" wrap="true" columngap="24">
+                                            <wm-container class="col-lg-5 app-container-default" name="container4_1"
+                                                variant="default" clipcontent="false" direction="column" gap="4"
+                                                alignment="top-left" height="hug" wrap="false">
+                                                <wm-composite captionposition="top" name="composite3" width="100%">
+                                                    <wm-label class="control-label p" notag="true" name="label1"
+                                                        variant="default:p" caption="Phone Number" required="true">
+                                                    </wm-label>
+                                                    <wm-container class="col-md-9 app-container-default"
+                                                        variant="default" name="container7" alignment="middle-left"
+                                                        direction="row" gap="4" width="fill" height="hug">
+                                                        <wm-text name="text1" class="form-control app-textbox"
+                                                            variant="standard" type="text" width="100%" required="true"
+                                                            maxchars="10" updateon="default"></wm-text>
+                                                    </wm-container>
+                                                </wm-composite>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="top-left" gap="4"
+                                                name="container45" class="col-lg-5 app-container-default"
+                                                variant="default" clipcontent="false">
+                                                <wm-composite name="composite2" captionposition="top" class="col-lg-5"
+                                                    width="100%">
+                                                    <wm-label class="control-label p" notag="true" variant="default:p"
+                                                        name="label2" caption="Current Carriers"></wm-label>
+                                                    <wm-container class="app-container-default" variant="default"
+                                                        name="container5" direction="row" gap="4" alignment="top-left"
+                                                        height="hug" clipcontent="false">
+                                                        <wm-text class="form-control app-textbox" variant="standard"
+                                                            name="text2" required="false"></wm-text>
+                                                    </wm-container>
+                                                </wm-composite>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-center" gap="0" width="fill"
+                                            class="container-bg-transparent" variant="bg-transparent" height="fill"
+                                            clipcontent="false" name="container6" wrap="true" columngap="24">
+                                            <wm-container direction="row" alignment="top-left" gap="4"
+                                                name="container44" class="col-lg-5 app-container-default"
+                                                variant="default" clipcontent="false">
+                                                <wm-composite captionposition="top" name="composite3" width="100%">
+                                                    <wm-label class="col-md-3 control-label p" notag="true"
+                                                        variant="default:p" name="label3" caption="Port-Out Pin">
+                                                    </wm-label>
+                                                    <wm-container class="col-md-9 app-container-default"
+                                                        variant="default" name="container7" alignment="middle-left"
+                                                        direction="row" gap="4" width="fill" height="hug">
+                                                        <wm-text class="form-control app-textbox" variant="standard"
+                                                            name="text3" type="number"></wm-text>
+                                                    </wm-container>
+                                                </wm-composite>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="top-left" gap="4"
+                                                name="container43" class="col-lg-5 app-container-default"
+                                                variant="default" clipcontent="false">
+                                                <wm-composite captionposition="top" name="composite4" width="100%">
+                                                    <wm-label class="col-md-3 control-label p" notag="true"
+                                                        variant="default:p" name="label4" caption="Zipcode"></wm-label>
+                                                    <wm-container class="col-md-9 app-container-default"
+                                                        variant="default" name="container8" direction="row" gap="4"
+                                                        alignment="top-left" width="fill" height="hug">
+                                                        <wm-text class="form-control app-textbox" variant="standard"
+                                                            name="text4" type="number"></wm-text>
+                                                    </wm-container>
+                                                </wm-composite>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-center" gap="0" width="fill"
+                                            class="container-bg-transparent" variant="bg-transparent" height="fill"
+                                            clipcontent="false" name="container15" wrap="true" columngap="24">
+                                            <wm-container direction="row" alignment="top-left" gap="4"
+                                                name="container46" class="col-lg-5 app-container-default"
+                                                variant="default" clipcontent="false">
+                                                <wm-composite captionposition="top" name="composite9" width="100%">
+                                                    <wm-label class="col-md-3 control-label p" notag="true"
+                                                        variant="default:p" name="label9" caption="Billing First Name">
+                                                    </wm-label>
+                                                    <wm-container class="col-md-9 app-container-default"
+                                                        variant="default" name="container16" direction="row" gap="4"
+                                                        alignment="top-left" width="fill" height="hug">
+                                                        <wm-text class="form-control app-textbox" variant="standard"
+                                                            name="text9"></wm-text>
+                                                    </wm-container>
+                                                </wm-composite>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="top-left" gap="4"
+                                                name="container47" class="col-lg-5  app-container-default"
+                                                variant="default" clipcontent="false">
+                                                <wm-composite captionposition="top" name="composite10" width="100%"
+                                                    class="app-container-default">
+                                                    <wm-label class="col-md-3 control-label p" notag="true"
+                                                        variant="default:p" name="label10" caption="Billing Last Name">
+                                                    </wm-label>
+                                                    <wm-container class="col-md-9 app-container-default"
+                                                        variant="default" name="container17" direction="row" gap="4"
+                                                        alignment="top-left" width="fill" height="hug">
+                                                        <wm-text class="form-control app-textbox" variant="standard"
+                                                            name="text10"></wm-text>
+                                                    </wm-container>
+                                                </wm-composite>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-center" gap="0" width="fill"
+                                            class="container-bg-transparent" variant="bg-transparent" height="fill"
+                                            clipcontent="false" name="container18" wrap="true" columngap="24">
+                                            <wm-container direction="row" alignment="top-left" gap="4"
+                                                name="container49" class="col-lg-5 app-container-default"
+                                                variant="default" clipcontent="false">
+                                                <wm-composite captionposition="top" name="composite11" width="100%">
+                                                    <wm-label class="col-md-3 control-label p" notag="true"
+                                                        variant="default:p" name="label11" caption="Authorization Name">
+                                                    </wm-label>
+                                                    <wm-container class="col-md-9 app-container-default"
+                                                        variant="default" name="container19" direction="row" gap="4"
+                                                        alignment="top-left" width="fill" height="hug">
+                                                        <wm-text class="form-control app-textbox" variant="standard"
+                                                            name="text11"></wm-text>
+                                                    </wm-container>
+                                                </wm-composite>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="top-left" gap="4"
+                                                name="container48" class="col-lg-5 app-container-default"
+                                                variant="default" clipcontent="false">
+                                                <wm-composite captionposition="top" name="composite12" width="100%">
+                                                    <wm-label class="col-md-3 control-label p" notag="true"
+                                                        variant="default:p" name="label12" caption="Email"></wm-label>
+                                                    <wm-container class="col-md-9 app-container-default"
+                                                        variant="default" name="container20" direction="row" gap="4"
+                                                        alignment="top-left" width="fill" height="hug">
+                                                        <wm-text class="form-control app-textbox" variant="standard"
+                                                            name="text12"></wm-text>
+                                                    </wm-container>
+                                                </wm-composite>
+                                            </wm-container>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-wizardstep>
+                            <wm-wizardaction name="wizardaction3">
+                                <wm-anchor class="app-wizard-skip" caption="Skip »" show="false" on-click="skip()"
+                                    name="anchor3" variant="standard"></wm-anchor>
+                                <wm-container class="app-wizard-actions-right app-container-default" name="container4"
+                                    variant="default" direction="row" gap="4" alignment="middle-right" width="hug"
+                                    height="hug">
+                                    <wm-button class="btn-filled btn-default" type="button"
+                                        caption="bind:cancelbtnlabel()" show="bind:cancelable()"
+                                        on-click="Actions.goToPage_Dashboard.invoke()" name="button9"
+                                        variant="filled:default"></wm-button>
+                                    <wm-button class="btn-filled btn-default" type="button"
+                                        iconclass="wi wi-chevron-left" caption="bind:previousbtnlabel()"
+                                        show="bind:hasPreviousStep()" on-click="previous()"
+                                        disabled="bind:disablePrevious()" name="button10" variant="filled:default">
+                                    </wm-button>
+                                    <wm-button class="btn-filled btn-primary" type="button"
+                                        iconclass="wi wi-chevron-right" iconposition="right"
+                                        caption="bind:nextbtnlabel()" show="bind:hasNextStep()" on-click="next()"
+                                        disabled="bind:disableNext()" name="button11" variant="filled:primary">
+                                    </wm-button>
+                                    <wm-button class="btn-filled btn-primary" type="button" iconclass="wi wi-check"
+                                        caption="Activate Sim" show="bind:hasNoNextStep()"
+                                        on-click="Variables.DBUpdateUserSimOrders.updateRecord()"
+                                        disabled="bind:disableDone()" name="buttonActiveSim" variant="filled:primary">
+                                    </wm-button>
+                                </wm-container>
+                            </wm-wizardaction>
+                        </wm-wizard>
+                        <wm-container direction="column" alignment="middle-left" gap="4" width="hug" name="container33"
+                            variant="stepindicatior" wrap="false" class="container-stepindicatior activatesimslider"
+                            height="hug">
+                            <wm-progress-bar datavalue="bind:Widgets.wizard3.currentStepIndex + 1" width="100px"
+                                name="progress_bar1" class="app-progress progress-bar-default mb-0"
+                                variant="filled:default" minvalue="1" maxvalue="2"
+                                dataset="bind:Widgets.wizard3.currentStepIndex + 1" height="4px"></wm-progress-bar>
+                            <wm-label padding="unset"
+                                caption="bind:('Step ' + (Widgets.wizard3.currentStepIndex + 1) + '/2')"
+                                class="h6 text-muted" type="p" name="label23_1" variant="default:h6"></wm-label>
+                        </wm-container>
+                    </wm-container>
+                    <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container21"
+                        variant="bg_white_border_radius_8px" wrap="false" clipcontent="false"
+                        class="container-bg_white_border_radius_8px" height="hug" padding="unset unset 16px unset"
+                        show="bind:!(Variables.userSimOrdersData.dataSet[$i].portingcheck)">
+                        <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                            name="containerNewSim" class="container-bg-transparent" variant="bg-transparent" show="true"
+                            wrap="false" height="hug">
+                            <wm-container direction="column" alignment="middle-left" gap="4" width="fill"
+                                class="container-bg-transparent" variant="bg-transparent" height="fill"
+                                clipcontent="false" wrap="false" name="container32" padding="unset 10px">
+                                <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                    class="container-bg-transparent" variant="bg-transparent"
+                                    padding="36px unset unset 36px" name="container33_1" height="hug">
+                                    <wm-label padding="unset" caption="bind:appLocale.LBL_ICCID_Code"
+                                        class="label-h2-24-semibold-primary" type="p" variant="h2-24-semibold-primary"
+                                        name="label19_1"></wm-label>
+                                </wm-container>
+                                <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                                    class="container-bg-transparent" variant="bg-transparent" wrap="false"
+                                    padding="20px" name="container34" height="hug">
+                                    <wm-container direction="row" alignment="middle-center" gap="4" width="40%"
+                                        class="app-container-default" variant="default" clipcontent="false"
+                                        name="container35" height="hug">
+                                        <wm-form errormessage="" captionposition="top" title=""
+                                            enctype="application/x-www-form-urlencoded"
+                                            itemsperrow="xs-1 sm-1 md-1 lg-1" method="post"
+                                            dataset="bind:Variables.stvICCIDCODEForm.dataSet" captionalign="left"
+                                            width="100%" name="form2">
+                                            <wm-container direction="row" alignment="top-left" wrap="true" width="fill"
+                                                columns="1" class="app-container-default" variant="default"
+                                                name="container36" gap="4" height="hug">
+                                                <wm-form-field displayname="Enter your 19 didgit ICCID Code" show="true"
+                                                    placeholder="Enter text" type="string" widget="text"
+                                                    inputtype="text" readonly="false" maxchars="19" required="true"
+                                                    validationmessage="Please enter valid ICCID code" regexp="^\d{19}$"
+                                                    class="form-login-form" variant="login-form" name="form_field2"
+                                                    key="iccidcode" updateon="default"></wm-form-field>
+                                            </wm-container>
+                                        </wm-form>
+                                    </wm-container>
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="hug"
+                                        variant="default" name="container37" class="app-container-default" height="hug">
+                                        <wm-label padding="unset" caption="Note -" class="bold label-h6-bold" type="p"
+                                            variant="h6-bold" name="label20"></wm-label>
+                                        <wm-label padding="unset"
+                                            caption=" Your ICCID is located at the bottom of your physical SIM card."
+                                            class="h6" type="p" variant="default:h6" name="label21"></wm-label>
+                                    </wm-container>
+                                    <wm-label padding="unset" caption="Or Scan QR Code to Activate"
+                                        class="label-h6-12-muted" type="p" variant="h6-12-muted" name="label22">
+                                    </wm-label>
+                                    <wm-container direction="column" alignment="middle-center" gap="8" width="hug"
+                                        variant="default" wrap="false" name="container38" class="app-container-default"
+                                        height="hug">
+                                        <wm-label padding="unset" caption="Scan QR" class="bold label-h3-semibold"
+                                            type="p" variant="h3-semibold" name="label23"></wm-label>
+                                        <wm-prefab prefabname="QRCode" text="bind:Variables.getQRCode.dataSet.url"
+                                            name="QRCode2"></wm-prefab>
+                                        <wm-label padding="unset" caption="Scan QR to Activate your SIM"
+                                            class="label-h6-12-muted" type="p" variant="h6-12-muted" name="label24">
+                                        </wm-label>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-container>
+                        </wm-container>
+                        <wm-container direction="row" alignment="middle-right" gap="4" width="fill" name="container19_1"
+                            class="container-bg-transparent" variant="bg-transparent" padding="unset 16px unset unset"
+                            height="hug">
+                            <wm-button class="btn-filled btn-default" caption="Cancel" type="button" name="button5"
+                                variant="filled:default" on-click="Actions.goToPage_Dashboard.invoke()"
+                                disabled="false"></wm-button>
+                            <wm-button class="btn-filled btn-primary" caption="Activate Sim" type="button"
+                                variant="filled:primary" on-click="Variables.DBUpdateUserSimOrders.updateRecord()"
+                                disabled="bind:!(Widgets.form2.formWidgets.form_field2.datavalue &amp;&amp; Widgets.form2.formWidgets.form_field2.datavalue.length === 19)"
+                                name="button13"></wm-button>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+    <wm-dialog dialogtype="design-dialog" modal="true" title="" iconclass="" name="dialog1"
+        class="modal-dialog modal-xs" variant="default:xs">
+        <wm-container direction="column" alignment="middle-center" width="fill" wrap="false" name="container9_1"
+            gap="30" class="app-container-default" height="hug">
+            <wm-container direction="row" alignment="middle-center" gap="4" width="hug" name="container31"
+                class="container-round-green" variant="round-green" clipcontent="false" padding="15px" height="hug">
+                <wm-icon name="icon1" class="icon-icon-md-white" variant="icon-md-white"
+                    iconclass="quickmobile qm-check"></wm-icon>
+            </wm-container>
+            <wm-container direction="column" alignment="middle-center" gap="10" width="hug" name="container10"
+                variant="default" wrap="false" class="app-container-default" height="hug">
+                <wm-label padding="unset 0.5em" caption="Congratulations!" name="label7_1" class="label-h2-bold"
+                    variant="h2-bold"></wm-label>
+                <wm-label padding="unset" caption="Activated Your SIM" class="label-h6-surface" type="p" name="label11"
+                    variant="h6-surface"></wm-label>
+            </wm-container>
+            <wm-button class="btn-primary btn-filled" caption="Back to Home" type="button" margin="unset" name="button1"
+                variant="filled:primary" width="100%" on-click="Actions.goToPage_Dashboard.invoke()"></wm-button>
+        </wm-container>
+    </wm-dialog>
+</wm-page>

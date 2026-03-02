@@ -1,0 +1,217 @@
+{
+  "cartAPI" : {
+    "_id" : "wm-cartAPI-wm.ServiceVariable-1767864865132",
+    "name" : "cartAPI",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "createCart.RootResponse",
+    "service" : "createCart",
+    "operation" : "invoke",
+    "operationId" : "createCart_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "cartAPIonSuccess(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "createCart",
+    "spinnerContext" : "page"
+  },
+  "getPlansServiceVar" : {
+    "_id" : "wm-getPlansServiceVar-wm.ServiceVariable-1766473288271",
+    "name" : "getPlansServiceVar",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "Content-Type",
+      "value" : "application/json",
+      "type" : "string"
+    }, {
+      "target" : "RequestBody",
+      "value" : {
+        "referedProducts" : "plans",
+        "noMonths" : 1,
+        "noOfCharsOnCategory" : 2,
+        "productIcon" : "",
+        "categoryIcons" : [ ],
+        "categoriesToShow" : "",
+        "requiredFeilds" : "id,name,productOfferingPrice,prodSpecCharValueUse,href,icon",
+        "nonRequiredFeilds" : ""
+      },
+      "type" : "object"
+    } ],
+    "type" : "getPlansPostApI.RootResponse",
+    "service" : "getPlansPostApI",
+    "operation" : "invoke",
+    "operationId" : "getPlansPostApI_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "controller" : "getPlansPostApI"
+  },
+  "goToPage_ShopPhones" : {
+    "_id" : "wm-goToPage_ShopPhones-wm.NavigationVariable-1767352038020",
+    "name" : "goToPage_ShopPhones",
+    "owner" : "Page",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ {
+      "target" : "pageName",
+      "value" : "ShopPhones",
+      "type" : "string"
+    } ],
+    "operation" : "gotoPage"
+  },
+  "goToPage_ShopPlans" : {
+    "_id" : "wm-goToPage_ShopPlans-wm.NavigationVariable-1767351175522",
+    "name" : "goToPage_ShopPlans",
+    "owner" : "Page",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ {
+      "target" : "pageName",
+      "value" : "ShopPlans",
+      "type" : "string"
+    } ],
+    "operation" : "gotoPage"
+  },
+  "notifyZipcodeError" : {
+    "_id" : "wm-notifyZipcodeError-wm.NotificationVariable-1767355052967",
+    "name" : "notifyZipcodeError",
+    "owner" : "Page",
+    "category" : "wm.NotificationVariable"
+  },
+  "notifyZipcodeSuccess" : {
+    "_id" : "wm-notifyZipcodeSuccess-wm.NotificationVariable-1767355052991",
+    "name" : "notifyZipcodeSuccess",
+    "owner" : "Page",
+    "category" : "wm.NotificationVariable"
+  },
+  "onboardingStepsData" : {
+    "_id" : "wm-onboardingStepsData-wm.Variable-1766481886466",
+    "name" : "onboardingStepsData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "stepNumber" : 1,
+      "title" : "Check coverage in your Area",
+      "icon" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/coverage_image.svg"
+    }, {
+      "stepNumber" : 2,
+      "title" : "Check Compatibility of your device",
+      "icon" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Compatibility_image.svg"
+    }, {
+      "stepNumber" : 3,
+      "title" : "Choose your plans",
+      "icon" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/plans_image.svg"
+    }, {
+      "stepNumber" : 4,
+      "title" : "Activate and save",
+      "icon" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Activateandsave_image.svg"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "pvCartData" : {
+    "_id" : "wm-pvCartData-wm.Variable-1768819765912",
+    "name" : "pvCartData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "id" : "",
+      "cartItem" : [ ],
+      "relatedParty" : [ ],
+      "@type" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "selectedPlanId" : {
+    "_id" : "wm-selectedPlanId-wm.Variable-1767767503286",
+    "name" : "selectedPlanId",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "sv_updateCart" : {
+    "_id" : "wm-sv_updateCart-wm.ServiceVariable-1767877659596",
+    "name" : "sv_updateCart",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "shoppingCartId",
+      "value" : "bind:Variables.stvShoppingCartID.dataSet.dataValue",
+      "type" : "string"
+    } ],
+    "type" : "updateCartById.RootResponse",
+    "service" : "updateCartById",
+    "operation" : "invoke",
+    "operationId" : "updateCartById_invoke",
+    "operationType" : "put",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "sv_updateCartonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "updateCartById",
+    "spinnerContext" : "page"
+  },
+  "svGetCartByUserId" : {
+    "_id" : "wm-svGetCartByUserId-wm.ServiceVariable-1767939322962",
+    "name" : "svGetCartByUserId",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "userId",
+      "value" : "bind:Page.UserId",
+      "type" : "string"
+    }, {
+      "target" : "url",
+      "value" : "bind:\"https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/shoppingcartcrud\"",
+      "type" : "string"
+    } ],
+    "type" : "getCartByUserId.RootResponse",
+    "service" : "getCartByUserId",
+    "operation" : "invoke",
+    "operationId" : "getCartByUserId_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "svGetCartByUserIdonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "svGetCartByUserIdonSuccess(variable, data, options)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getCartByUserId",
+    "spinnerContext" : "page",
+    "spinnerMessage" : "Loading cart..."
+  }
+}

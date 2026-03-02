@@ -1,0 +1,154 @@
+<wm-page name="page" pagetitle="My Lines">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <!-- <wm-breadcrumb dataset="bind:Variables.myAccountBreadCamp.dataSet" class="attribute-based"
+                name="breadcrumb1" itemid="id" itemlabel="label" itemlink="link"></wm-breadcrumb>
+<wm-label padding="unset" caption="My Account" class="h1" type="p" name="label1" variant="default:h1"></wm-label> -->
+            <wm-container direction="column" alignment="top-center" gap="4" width="fill" name="container1"
+                variant="custom:page-bg" wrap="false" class="container-page-bg" clipcontent="false"
+                padding="12px unset 80px unset">
+                <wm-container direction="column" alignment="top-left" gap="18" name="container33"
+                    variant="custom:bg-transparent" wrap="false"
+                    class="container-bg-transparent col-lg-10 col-md-12 col-xs-12" clipcontent="false">
+                    <wm-breadcrumb dataset="bind:Variables.myAccountBreadCamp.dataSet" class="attribute-based "
+                        name="breadcrumb1" itemid="id" itemlabel="label" itemlink="link"></wm-breadcrumb>
+                    <wm-container direction="row" alignment="top-left" gap="18" width="fill" name="container14"
+                        class="container-bg-transparent" variant="custom:bg-transparent" padding="unset 50px">
+                        <wm-label padding="unset" caption="My Account" class="h2" type="p" name="label1"
+                            variant="default:h2"></wm-label>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-left" gap="4" name="container19" variant="custom:myprofile"
+                    clipcontent="false" class="col-lg-10 col-md-12 col-xs-12 rounded-3 container-myprofile">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="20%" name="container2"
+                        class="container-bg-transparent d-block border-end" variant="custom:bg-transparent"
+                        clipcontent="false" content="MyProfileLeftNav" padding="32px 24px 32px 32px"></wm-container>
+                    <wm-container name="container3" direction="column" gap="4" alignment="top-left" width="80%"
+                        height="fill" class="container-bg-transparent" variant="bg-transparent" clipcontent="false"
+                        padding="32px">
+                        <wm-container name="header_container" direction="row" gap="auto" alignment="center" width="fill"
+                            height="hug">
+                            <wm-label name="lines_title" caption="Lines" class="label-h2-bold"></wm-label>
+                            <wm-anchor name="add_new_line" caption="+Add New line" class="anchor-h5-14-medium-632DE9"
+                                variant="h5-14-medium-632DE9"></wm-anchor>
+                        </wm-container>
+                        <wm-container name="active_section" direction="column" gap="12" alignment="top-left"
+                            width="fill" height="hug">
+                            <wm-label name="active_lines_label" caption="ACTIVE LINES"
+                                class="label-label-12-semibold text-muted" variant="label-12-semibold"></wm-label>
+                            <wm-list name="active_lines_list" dataset="bind:Variables.activeLines.dataSet"
+                                itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list  list-lines panel-no-shadow"
+                                variant="lines" itemclass="app-list-item border-0" listclass="list-group"
+                                nodatamessage="">
+                                <wm-listtemplate name="listtemplate1" layout="inline">
+                                    <wm-container name="list_item_container" class="container-bg-transparent"
+                                        direction="row" gap="12" alignment="middle-left" width="fill" height="hug"
+                                        variant="bg-transparent">
+                                        <wm-container name="avatar_container" class="avatar-purple" direction="column"
+                                            gap="4" alignment="top-center" width="hug" height="hug">
+                                            <!-- <wm-label name="avatar_text" caption="QM"></wm-label> -->
+                                        </wm-container>
+                                        <wm-picture resizemode="contain" name="picture2" class="img-rounded"
+                                            variant="default:rounded"
+                                            picturesource="bind:'https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/unlimitedPlan.png'"
+                                            width="60px" height="60px"></wm-picture>
+                                        <wm-container name="details_container" direction="column" gap="4"
+                                            alignment="top-left" width="fill" height="hug" clipcontent="false"
+                                            overflow="No scrolling">
+                                            <wm-container name="name_plan_container" direction="row" gap="8"
+                                                alignment="middle-left" width="fill" height="hug" clipcontent="false"
+                                                overflow="No scrolling">
+                                                <wm-label name="user_name"
+                                                    caption="bind:Variables.activeLines.dataSet[$i].name" class="p bold"
+                                                    variant="default:p"></wm-label>
+                                                <wm-label name="primary_badge" caption="(Primary)" class="text-muted"
+                                                    conditionalclass="bind:Variables.activeLines.dataSet[$i].isPrimary ? '' : 'hide'"
+                                                    variant="text:muted"></wm-label>
+                                                <wm-label name="plan_type"
+                                                    caption="bind:' - ' + Variables.activeLines.dataSet[$i].planType"
+                                                    class="p bold" variant="default:p"></wm-label>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="middle-center" gap="4" width="hug"
+                                                name="container21" class="container-rounded-footer"
+                                                variant="rounded-footer" clipcontent="false" padding="4px 16px">
+                                                <wm-label name="sim_type"
+                                                    caption="bind:Variables.activeLines.dataSet[$i].simType"
+                                                    class="label-label-small-medium" variant="label-small-medium">
+                                                </wm-label>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container15" class="app-container-default" variant="default">
+                                        </wm-container>
+                                        <wm-button name="activate_button" caption="Activate Now"
+                                            class="btn-outlined btn-btn-border-plans"
+                                            on-click="Actions.goToPage_ActivateSim.invoke()" variant="btn-border-plans"
+                                            show="false"></wm-button>
+                                    </wm-container>
+                                </wm-listtemplate>
+                            </wm-list>
+                        </wm-container>
+                        <wm-container name="inactive_section" direction="column" gap="12" alignment="top-left"
+                            width="fill" height="hug" show="bind:Variables.inactiveLines.dataSet.length>0">
+                            <wm-label name="inactive_lines_label" caption="INACTIVE LINES"
+                                class="label-label-12-semibold text-muted" variant="label-12-semibold"></wm-label>
+                            <wm-list name="inactive_lines_list" dataset="bind:Variables.inactiveLines.dataSet"
+                                itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list  list-lines panel-no-shadow"
+                                variant="lines" itemclass="app-list-item border-0" listclass="list-group"
+                                nodatamessage="">
+                                <wm-listtemplate name="listtemplate2" layout="inline">
+                                    <wm-container name="list_item_container2" class="container-bg-transparent"
+                                        direction="row" gap="12" alignment="middle-left" width="fill" height="hug"
+                                        variant="bg-transparent">
+                                        <wm-container name="avatar_container2" class="avatar-purple" direction="column"
+                                            gap="4" alignment="top-center" width="hug" height="hug">
+                                            <!-- <wm-label name="avatar_text2" caption="QM"></wm-label> -->
+                                        </wm-container>
+                                        <wm-picture resizemode="contain" name="picture2" class="img-rounded"
+                                            variant="default:rounded"
+                                            picturesource="bind:Variables.inactiveLines.dataSet[$i].avatar" width="60px"
+                                            height="60px"></wm-picture>
+                                        <wm-container name="details_container2" direction="column" gap="4"
+                                            alignment="top-left" width="fill" height="hug" clipcontent="false"
+                                            overflow="No scrolling">
+                                            <wm-container name="name_plan_container2" direction="row" gap="8"
+                                                alignment="middle-left" width="fill" height="hug" clipcontent="false"
+                                                overflow="No scrolling">
+                                                <wm-label name="user_name2"
+                                                    caption="bind:Variables.inactiveLines.dataSet[$i].name"
+                                                    class="p bold" variant="default:p"></wm-label>
+                                                <wm-label name="primary_badge2" caption="(Primary)" class="text-muted"
+                                                    conditionalclass="bind:Variables.inactiveLines.dataSet[$i].isPrimary ? '' : 'hide'"
+                                                    variant="text:muted"></wm-label>
+                                                <wm-label name="plan_type2"
+                                                    caption="bind:' - ' + Variables.inactiveLines.dataSet[$i].planType"
+                                                    class="p bold" variant="default:p"></wm-label>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="middle-center" gap="4" width="hug"
+                                                name="container21" class="container-rounded-footer"
+                                                variant="rounded-footer" clipcontent="false" padding="4px 16px">
+                                                <wm-label name="sim_type"
+                                                    caption="bind:Variables.inactiveLines.dataSet[$i].simType"
+                                                    class="label-label-small-medium" variant="label-small-medium">
+                                                </wm-label>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container16" class="app-container-default" variant="default">
+                                        </wm-container>
+                                        <wm-button name="activate_button2" caption="Activate Now"
+                                            class="btn-outlined btn-btn-border-plans"
+                                            on-click="activate_button2Click($event, widget, item, currentItemWidgets);Actions.goToPage_ActivateSim.invoke()"
+                                            variant="btn-border-plans"></wm-button>
+                                    </wm-container>
+                                </wm-listtemplate>
+                            </wm-list>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+</wm-page>

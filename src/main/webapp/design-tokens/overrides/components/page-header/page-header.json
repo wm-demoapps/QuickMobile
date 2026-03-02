@@ -1,0 +1,68 @@
+{
+  "header" : {
+    "mapping" : {
+      "border" : {
+        "color" : {
+          "value" : "{color.on-primary.fixed.@.value}"
+        },
+        "width" : {
+          "value" : "0px 0px 0px 0px"
+        }
+      },
+      "background" : {
+        "value" : "{color.on-primary.fixed.@.value}"
+      },
+      "padding" : {
+        "value" : ""
+      },
+      "color" : {
+        "value" : "{color.on-surface.@.value}"
+      }
+    },
+    "appearances" : {
+      "bg-white" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{color.white.@.value}"
+          },
+          "color" : {
+            "value" : "{color.on-surface.@.value}"
+          },
+          "height" : {
+            "value" : "82px"
+          },
+          "z-index" : {
+            "value" : "2"
+          },
+          "padding" : {
+            "value" : ""
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.on-primary.fixed.@.value}"
+            },
+            "style" : {
+              "value" : "solid"
+            },
+            "width" : {
+              "value" : "0px 0px 0px 0px"
+            },
+            "radius" : {
+              "value" : "{radius.none.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.none.value}"
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "bg-white" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

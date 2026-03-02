@@ -1,0 +1,34 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/getPlansPostApI/plansdata",
+  "method" : "POST",
+  "headers" : {
+    "Content-Type" : [ "application/json" ]
+  },
+  "redirectEnabled" : true,
+  "requestBody" : "{\"referedProducts\": \"plans\", \"noMonths\": 1, \"noOfCharsOnCategory\": 2, \"productIcon\": \"\", \"categoryIcons\": [], \"categoriesToShow\": \"\", \"requiredFeilds\": \"id,name,productOfferingPrice,prodSpecCharValueUse,href,icon\", \"nonRequiredFeilds\": \"\"}",
+  "queryParams" : { },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : null,
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Tue, 23 Dec 2025 06:55:09 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.dFgfFBxp" ],
+      "Cache-Control" : [ "no-cache, no-store, must-revalidate" ],
+      "Pragma" : [ "no-cache" ],
+      "Expires" : [ "Thu, 01 Jan 1970 00:00:00 GMT" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=1052" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":[{\"prodSpecCharValueUse\":[{\"name\":\"Network\",\"productSpecCharacteristicValue\":[{\"value\":\"Unlimited Talk, Text & Data\"}],\"id\":\"lite-network\"}],\"name\":\"Lite\",\"productOfferingPrice\":[{\"validFor\":{\"startDateTime\":\"2025-01-01T00:00:00Z\"},\"@type\":\"ProductOfferingPrice\",\"price\":{\"unit\":\"USD\",\"value\":70},\"name\":\"Lite Prepaid Price\",\"priceType\":\"recurring\",\"recurringChargePeriodType\":\"month\",\"id\":\"lite-price\",\"recurringChargePeriodLength\":1}],\"id\":\"lite-001\",\"href\":\"https://productcatalog.amdocs.com/productOffering/lite-001:(version=1)\"}]}",
+    "convertedResponse" : null
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "getBrandsServiceVariable" : {
+    "_id" : "wm-getBrandsServiceVariable-wm.ServiceVariable-1766476101031",
+    "name" : "getBrandsServiceVariable",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "brands",
+      "value" : "brands",
+      "type" : "string"
+    } ],
+    "type" : "getBrands.RootResponse",
+    "service" : "getBrands",
+    "operation" : "invoke",
+    "operationId" : "getBrands_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "getBrandsServiceVariableonSuccess(variable, data)",
+    "startUpdate" : true,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getBrands",
+    "spinnerContext" : "page"
+  },
+  "stvBrands" : {
+    "_id" : "wm-stvBrands-wm.Variable-1766476485920",
+    "name" : "stvBrands",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "string",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "stvBYOD" : {
+    "_id" : "wm-stvBYOD-wm.Variable-1766486736650",
+    "name" : "stvBYOD",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "modelName" : "Bring Your Own Phone",
+      "mobileName" : "Briong Your Own Phone",
+      "description" : "Elevate your style with the  sophisticated Lryx Watch, a perfect  blend of elegance ",
+      "price" : "0",
+      "defaultColor" : "Black",
+      "defaultGB" : "128GB",
+      "modelImage" : "https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Own_Phone.png",
+      "checkNow" : true,
+      "buyNow" : false
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "stvColors" : {
+    "_id" : "wm-stvColors-wm.Variable-1766561727319",
+    "name" : "stvColors",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ {
+      "target" : "dataSet",
+      "value" : [ {
+        "colorName" : "Light Purple",
+        "colorCode" : "#E6D5F5"
+      }, {
+        "colorName" : "Light Green",
+        "colorCode" : "#A8D5BA"
+      }, {
+        "colorName" : "Light Blue",
+        "colorCode" : "#B0D4E3"
+      }, {
+        "colorName" : "Orange",
+        "colorCode" : "#FF6B35"
+      }, {
+        "colorName" : "Dark Blue",
+        "colorCode" : "#1B3A57"
+      } ],
+      "type" : "array"
+    } ],
+    "dataSet" : [ {
+      "colorName" : "Light Purple",
+      "colorCode" : "#E6D5F5"
+    }, {
+      "colorName" : "Light Green",
+      "colorCode" : "#A8D5BA"
+    }, {
+      "colorName" : "Light Blue",
+      "colorCode" : "#B0D4E3"
+    }, {
+      "colorName" : "Orange",
+      "colorCode" : "#FF6B35"
+    }, {
+      "colorName" : "Dark Blue",
+      "colorCode" : "#1B3A57"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "stvMobiles" : {
+    "_id" : "wm-stvMobiles-wm.Variable-1766485845902",
+    "name" : "stvMobiles",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false
+  },
+  "wsGetMobileByBramds" : {
+    "_id" : "wm-wsGetMobileByBramds-wm.ServiceVariable-1766481890180",
+    "name" : "wsGetMobileByBramds",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "brandName",
+      "value" : "Apple",
+      "type" : "string"
+    } ],
+    "type" : "getMobilesByBrands.RootResponse",
+    "service" : "getMobilesByBrands",
+    "operation" : "invoke",
+    "operationId" : "getMobilesByBrands_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onSuccess" : "wsGetMobileByBramdsonSuccess(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getMobilesByBrands",
+    "spinnerContext" : "tabpane4"
+  }
+}

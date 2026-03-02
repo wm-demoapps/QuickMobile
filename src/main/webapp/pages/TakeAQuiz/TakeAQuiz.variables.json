@@ -1,0 +1,188 @@
+{
+  "cartAPI" : {
+    "_id" : "wm-cartAPI-wm.ServiceVariable-1768891974378",
+    "name" : "cartAPI",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "createCart.RootResponse",
+    "service" : "createCart",
+    "operation" : "invoke",
+    "operationId" : "createCart_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "cartAPIonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "cartAPIonSuccess(variable, data)",
+    "onError" : "cartAPIonError(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "controller" : "createCart",
+    "spinnerContext" : "page"
+  },
+  "filteredPlans" : {
+    "_id" : "wm-filteredPlans-wm.Variable-1768546119697",
+    "name" : "filteredPlans",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "goToPage_ShopPlans" : {
+    "_id" : "wm-goToPage_ShopPlans-wm.NavigationVariable-1768905400581",
+    "name" : "goToPage_ShopPlans",
+    "owner" : "Page",
+    "category" : "wm.NavigationVariable",
+    "dataBinding" : [ {
+      "target" : "pageName",
+      "value" : "ShopPlans",
+      "type" : "string"
+    } ],
+    "operation" : "gotoPage"
+  },
+  "pvCartData" : {
+    "_id" : "wm-pvCartData-wm.Variable-1768892038108",
+    "name" : "pvCartData",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "id" : "",
+      "cartItem" : [ ],
+      "relatedParty" : [ ],
+      "@type" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "selectedPlanId" : {
+    "_id" : "wm-selectedPlanId-wm.Variable-1768892041287",
+    "name" : "selectedPlanId",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ ],
+    "type" : "string",
+    "isList" : false,
+    "twoWayBinding" : false
+  },
+  "stvTakeAQuiz" : {
+    "_id" : "wm-stvTakeAQuiz-wm.Variable-1768543016748",
+    "name" : "stvTakeAQuiz",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "name" : "Wireless Carrier",
+      "displayName" : "Tired of my Current Wireless Carrier"
+    }, {
+      "name" : "New Phone Number",
+      "displayName" : "Need a New Phone or Number"
+    }, {
+      "name" : "Wireless Bill",
+      "displayName" : "Wants to Save Money on my Wireless Bill"
+    }, {
+      "name" : "Other",
+      "displayName" : "Other"
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "sv_updateCart" : {
+    "_id" : "wm-sv_updateCart-wm.ServiceVariable-1768891986691",
+    "name" : "sv_updateCart",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "updateCartById.RootResponse",
+    "service" : "updateCartById",
+    "operation" : "invoke",
+    "operationId" : "updateCartById_invoke",
+    "operationType" : "put",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "sv_updateCartonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "sv_updateCartonSuccess(variable, data)",
+    "onError" : "sv_updateCartonError(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "controller" : "updateCartById",
+    "spinnerContext" : "page"
+  },
+  "svGetCartByUserId" : {
+    "_id" : "wm-svGetCartByUserId-wm.ServiceVariable-1768891983173",
+    "name" : "svGetCartByUserId",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "url",
+      "value" : "bind:\"https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/shoppingcartcrud\"",
+      "type" : "string"
+    } ],
+    "type" : "getCartByUserId.RootResponse",
+    "service" : "getCartByUserId",
+    "operation" : "invoke",
+    "operationId" : "getCartByUserId_invoke",
+    "operationType" : "get",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "svGetCartByUserIdonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "svGetCartByUserIdonSuccess(variable, data)",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "controller" : "getCartByUserId",
+    "spinnerContext" : "page"
+  },
+  "wsMonthlyPlans" : {
+    "_id" : "wm-wsMonthlyPlans-wm.ServiceVariable-1768543713446",
+    "name" : "wsMonthlyPlans",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ {
+      "target" : "Content-Type",
+      "value" : [ "application/json" ],
+      "type" : "string"
+    }, {
+      "isList" : false,
+      "target" : "RequestBody",
+      "value" : "{\"referedProducts\": \"plans\", \"noMonths\": 1, \"noOfCharsOnCategory\": 2, \"productIcon\": \"\", \"categoryIcons\": [], \"categoriesToShow\": \"\", \"requiredFeilds\": \"id,name,productOfferingPrice,prodSpecCharValueUse,href,icon\", \"nonRequiredFeilds\": \"\"}",
+      "type" : "getPlansPostApI.RootRequest"
+    } ],
+    "type" : "getPlansPostApI.RootResponse",
+    "service" : "getPlansPostApI",
+    "operation" : "invoke",
+    "operationId" : "getPlansPostApI_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "onBeforeUpdate" : "wsMonthlyPlansonBeforeUpdate(variable, inputData, options)",
+    "onSuccess" : "wsMonthlyPlansonSuccess(variable, data, options)",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "getPlansPostApI"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "stvHeaderoptions" : {
+    "_id" : "wm-stvHeaderoptions-wm.Variable-1766065648704",
+    "name" : "stvHeaderoptions",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : [ {
+      "displayName" : "Phones",
+      "pageName" : "#ShopPhones"
+    }, {
+      "displayName" : "Plans",
+      "pageName" : "#ShopPlans"
+    }, {
+      "displayName" : "Coverage",
+      "pageName" : ""
+    }, {
+      "displayName" : "About",
+      "pageName" : ""
+    }, {
+      "displayName" : "Support",
+      "pageName" : ""
+    } ],
+    "type" : "entry",
+    "isList" : true,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "3550ff98-3d8f-47c4-a10d-bb77391f7fc6",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "notifications.onwavemaker.com",
+  "basePath" : "/services",
+  "tags" : [ {
+    "name" : "sendEmail"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/notificationProcessor/notifyUser" : {
+      "post" : {
+        "tags" : [ "sendEmail" ],
+        "operationId" : "sendEmail_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "parameters" : [ {
+          "in" : "body",
+          "name" : "RequestBody",
+          "description" : "RequestBody",
+          "required" : false,
+          "schema" : {
+            "$ref" : "#/definitions/RootRequest"
+          },
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.Object"
+        } ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/notificationProcessor/notifyUser",
+      "x-WM-TAG" : "sendEmail",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.sendEmail.scheme}://${rest.sendEmail.host}${rest.sendEmail.basepath}/notificationProcessor/notifyUser"
+    }
+  },
+  "definitions" : {
+    "Request.payload" : {
+      "required" : [ "bcc", "cc", "displayName", "subject", "templateId", "templateInput", "to" ],
+      "properties" : {
+        "cc" : {
+          "type" : "string"
+        },
+        "bcc" : {
+          "type" : "string"
+        },
+        "subject" : {
+          "type" : "string"
+        },
+        "displayName" : {
+          "type" : "string"
+        },
+        "to" : {
+          "type" : "string"
+        },
+        "templateId" : {
+          "type" : "string"
+        },
+        "templateInput" : {
+          "$ref" : "#/definitions/Request.templateInput"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "sendEmail.Request.payload",
+      "x-WM-TAGS" : [ "sendEmail" ]
+    },
+    "Request.templateInput" : {
+      "required" : [ "OTP" ],
+      "properties" : {
+        "OTP" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "sendEmail.Request.templateInput",
+      "x-WM-TAGS" : [ "sendEmail" ]
+    },
+    "RootRequest" : {
+      "required" : [ "payload", "type" ],
+      "properties" : {
+        "payload" : {
+          "$ref" : "#/definitions/Request.payload"
+        },
+        "type" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "sendEmail.RootRequest",
+      "x-WM-TAGS" : [ "sendEmail" ]
+    },
+    "RootResponse" : {
+      "required" : [ "status", "statusCode" ],
+      "properties" : {
+        "status" : {
+          "type" : "string"
+        },
+        "statusCode" : {
+          "type" : "integer",
+          "format" : "int32"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "sendEmail.RootResponse",
+      "x-WM-TAGS" : [ "sendEmail" ]
+    }
+  }
+}

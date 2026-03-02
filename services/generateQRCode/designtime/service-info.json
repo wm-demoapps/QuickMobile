@@ -1,0 +1,6 @@
+{
+  "id" : "generateQRCode",
+  "type" : "RestService",
+  "title" : "generateQRCode",
+  "mockEnabled" : false
+}

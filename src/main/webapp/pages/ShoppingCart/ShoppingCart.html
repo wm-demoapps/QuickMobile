@@ -1,0 +1,574 @@
+<wm-page name="page" pagetitle="Shopping Cart">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="10" name="pagecontent">
+            <wm-container direction="column" alignment="top-center" width="fill" name="container2" variant="page-bg"
+                wrap="false" clipcontent="false" class="container-page-bg pb-12">
+                <wm-container direction="column" alignment="top-left" gap="4" width="84%" name="containerinner"
+                    class="container-bg-transparent " variant="bg-transparent" wrap="false" clipcontent="false">
+                    <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="container60"
+                        class="container-bg-transparent" variant="bg-transparent" padding="44px unset" wrap="false">
+                        <wm-label padding="unset" caption="Shopping Cart" class="label-h2-24-semibold-primary" type="p"
+                            name="label1" variant="h2-24-semibold-primary"></wm-label>
+                        <wm-label padding="unset"
+                            caption="bind:Variables.stvShoppingCartList.dataSet.length+&quot; item&quot;"
+                            class="h6 label-h6-12-meduim-itemcount" type="p" name="itemsCountLable"
+                            variant="h6-12-meduim-itemcount"></wm-label>
+                    </wm-container>
+                    <wm-container direction="row" alignment="top-left" gap="32" width="fill" name="container1"
+                        class="container-bg-white rounded-2" variant="bg-white" wrap="false" show="true">
+                        <wm-container direction="column" alignment="top-left" gap="4" width="fill" name="containerLeft"
+                            class="app-container-default" variant="default" wrap="false">
+                            <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                name="containerlefttop" class="container-trade" variant="trade" wrap="false">
+                                <wm-container direction="row" alignment="middle-left" width="fill"
+                                    name="containerheader"
+                                    class="container-hero-gradient container-bg-primary-main rounded-bottom-0"
+                                    variant="bg-primary-main" height="30" clipcontent="false" padding="unset 5px">
+                                    <wm-anchor margin="unset 0.5em" name="anchor1" variant="white-trade"
+                                        iconposition="left" iconurl="resources/images/imagelists/header-icon.svg"
+                                        caption="" class="anchor-white-trade" iconclass=""></wm-anchor>
+                                    <wm-label padding="unset" caption="Trade in your old device." class="label-h6-white"
+                                        type="p" name="label3" variant="h6-white"></wm-label>
+                                </wm-container>
+                                <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                    name="containerMain" class="app-container-default" variant="default" wrap="false">
+                                    <wm-container direction="column" alignment="top-left" gap="24" width="fill"
+                                        name="container60_1" variant="container-shoppingItems" wrap="false"
+                                        padding="24px 32px" class="container-container-shoppingItems rounded-top-0"
+                                        clipcontent="false">
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container15" class="app-container-default" variant="default"
+                                            show="true">
+                                            <wm-list listclass="list-group" itemclass="list-group-item"
+                                                itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-shopping-cart"
+                                                statehandler="URL" name="phonePlansDataList1"
+                                                dataset="bind:Variables.stvShoppingCartList.dataSet" navigation="None"
+                                                variant="shopping-cart" width="100%">
+                                                <wm-listtemplate layout="inline" name="listtemplate1">
+                                                    <wm-container direction="row" alignment="top-left" gap="4"
+                                                        width="fill" name="List"
+                                                        class="app-elevated-container app-container-default"
+                                                        variant="elevated">
+                                                        <wm-container direction="row" alignment="center" gap="auto"
+                                                            width="fill" wrap="false" class="app-container-default"
+                                                            variant="default" name="text" height="hug">
+                                                            <wm-container direction="row" alignment="middle-left"
+                                                                gap="4" width="hug" name="containerleft"
+                                                                class="app-container-default" variant="default">
+                                                                <wm-picture resizemode="cover" class="img-rounded"
+                                                                    variant="default:rounded" width="80px" height="80"
+                                                                    picturesource="bind:Variables.stvShoppingCartList.dataSet[$i].image"
+                                                                    name="Picture" alttext="Product image"></wm-picture>
+                                                                <wm-container direction="column" alignment="top-left"
+                                                                    gap="8" width="hug" name="container19"
+                                                                    variant="default" wrap="false"
+                                                                    class="app-container-default">
+                                                                    <wm-container direction="row"
+                                                                        alignment="middle-left" gap="4" width="hug"
+                                                                        name="container34_2"
+                                                                        class="app-container-default" variant="default">
+                                                                        <wm-label
+                                                                            caption="bind:Variables.stvShoppingCartList.dataSet[$i].name"
+                                                                            class="label-h4-16-medium-B0947 text-secondary"
+                                                                            type="p" variant="h4-16-medium-B0947"
+                                                                            show="true" required="required" name="name">
+                                                                        </wm-label>
+                                                                        <wm-anchor name="anchor2"
+                                                                            class="anchor-p-medium-primary"
+                                                                            variant="p-medium-primary" caption="Change"
+                                                                            on-click="anchor2Click($event, widget, item, currentItemWidgets)">
+                                                                        </wm-anchor>
+                                                                    </wm-container>
+                                                                    <wm-label
+                                                                        caption="bind:Variables.stvShoppingCartList.dataSet[$i].cartid"
+                                                                        class="label-h6-12-muted" type="p"
+                                                                        variant="h6-12-muted" show="true"
+                                                                        required="required" name="id"></wm-label>
+                                                                    <wm-label
+                                                                        caption="bind:&quot;$&quot;+Variables.stvShoppingCartList.dataSet[$i].price"
+                                                                        class="label-h3-semibold" type="p"
+                                                                        variant="h3-semibold" show="true"
+                                                                        required="required" name="price"></wm-label>
+                                                                </wm-container>
+                                                            </wm-container>
+                                                            <wm-container direction="column" alignment="middle-center"
+                                                                gap="8" width="hug" name="container24_2"
+                                                                class="app-container-default" variant="default"
+                                                                wrap="false" clipcontent="false" show="true">
+                                                                <wm-container direction="row" alignment="middle-center"
+                                                                    gap="8" width="hug" name="container25"
+                                                                    class="app-container-default" variant="default"
+                                                                    clipcontent="false" show="false">
+                                                                    <wm-button class="btn-quantity-bg btn-white-circle"
+                                                                        caption="" type="button" name="button3"
+                                                                        variant="white-circle" iconclass="wi wi-minus"
+                                                                        on-click="button3Click($event, widget, item, currentItemWidgets)">
+                                                                    </wm-button>
+                                                                    <wm-label caption="1"
+                                                                        class="h5 bold label-h4-16-medium-B0947"
+                                                                        type="p" name="lableQuantity"
+                                                                        variant="h4-16-medium-B0947"></wm-label>
+                                                                    <wm-button class="btn-quantity-bg btn-white-circle"
+                                                                        caption="" type="button" variant="white-circle"
+                                                                        iconclass="wi wi-plus" name="button4">
+                                                                    </wm-button>
+                                                                </wm-container>
+                                                                <wm-button class="btn-btn-delete" caption="Remove"
+                                                                    type="button" margin="unset" name="btnDelete"
+                                                                    variant="btn-delete"
+                                                                    on-click="btnDeleteClick($event, widget, item, currentItemWidgets)">
+                                                                </wm-button>
+                                                            </wm-container>
+                                                        </wm-container>
+                                                    </wm-container>
+                                                </wm-listtemplate>
+                                            </wm-list>
+                                        </wm-container>
+                                        <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                            name="containerRecommendedPlan" class="app-container-default"
+                                            variant="default" wrap="false"
+                                            show="bind:Variables.stvDevicePlansList.dataSet.length === 0 ? true : false"
+                                            padding="12px unset">
+                                            <wm-container direction="row" alignment="middle-center" gap="4" width="hug"
+                                                name="container61" class="container-recommended rounded-4 cart"
+                                                variant="recommended" clipcontent="false" padding="unset 16px">
+                                                <wm-label padding="unset" caption="Recommended"
+                                                    class="label-h5-white text-uppercase" type="p" name="label46"
+                                                    variant="h5-white"></wm-label>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="top-left" gap="8" width="fill"
+                                                name="containerAddNow" class="container-footer-container rounded-2"
+                                                variant="footer-container" height="104" clipcontent="false"
+                                                padding="12px">
+                                                <wm-container direction="column" alignment="middle-left" gap="4"
+                                                    width="fill" name="container41" class="app-container-default"
+                                                    variant="default" height="fill" clipcontent="false" wrap="false">
+                                                    <wm-label padding="unset"
+                                                        caption="bind:Variables.getPlansServiceVar.dataSet.data[0].productOfferingPrice[0].price.value | toCurrency: '$'"
+                                                        class="bold label-h2-24-semibold-primary" type="p"
+                                                        name="labelPrice" variant="h2-24-semibold-primary"></wm-label>
+                                                    <wm-label padding="unset" caption="Taxes &amp; Fees included"
+                                                        class="label-h6-12-muted" type="p" name="label29_2"
+                                                        variant="h6-12-muted"></wm-label>
+                                                </wm-container>
+                                                <wm-container direction="column" alignment="middle-left" gap="4"
+                                                    width="fill" name="container40" class="app-container-default"
+                                                    variant="default" height="fill" clipcontent="false" wrap="false">
+                                                    <wm-label padding="unset" caption="VALIDITY" class="h6" type="p"
+                                                        name="label31" variant="default:h6"></wm-label>
+                                                    <wm-label padding="unset"
+                                                        caption="bind:convertMonthsToDays(Variables.getPlansServiceVar.dataSet.data[0].name)"
+                                                        class="label-body_Medium_14px_medium_Text_Primary" type="p"
+                                                        name="labelDays" variant="body_Medium_14px_medium_Text_Primary">
+                                                    </wm-label>
+                                                </wm-container>
+                                                <wm-container direction="column" alignment="middle-left" gap="4"
+                                                    width="fill" name="container39" class="app-container-default"
+                                                    variant="default" height="fill" clipcontent="false" wrap="false">
+                                                    <wm-label padding="unset" caption="DATA" class="label-h6-12-muted"
+                                                        type="p" name="label33" variant="h6-12-muted"></wm-label>
+                                                    <wm-label padding="unset"
+                                                        caption="bind:Variables.getPlansServiceVar.dataSet.data[0].name"
+                                                        class="label-body_Medium_14px_medium_Text_Primary" type="p"
+                                                        name="labelDataName"
+                                                        variant="body_Medium_14px_medium_Text_Primary"></wm-label>
+                                                </wm-container>
+                                                <wm-container direction="row" alignment="middle-center" gap="4"
+                                                    width="fill" name="container38" class="app-container-default"
+                                                    variant="default" height="fill" clipcontent="false">
+                                                    <wm-button class="btn-sm-secondary" caption="Add Now" type="button"
+                                                        name="buttonAddNow" variant="sm-secondary"
+                                                        on-click="buttonAddNowClick($event, widget)"></wm-button>
+                                                </wm-container>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="middle-right" gap="4" width="fill"
+                                                name="container44" class="app-container-default" variant="default">
+                                                <wm-anchor margin="unset 0.5em" name="anchor3"
+                                                    class="anchor-h5-14-medium-632DE9" variant="h5-14-medium-632DE9"
+                                                    caption="Explore all plans"
+                                                    on-click="Actions.goToPage_ShopPlans.invoke()"></wm-anchor>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-left" gap="16" width="fill"
+                                            class="app-container-default" variant="default" name="container50"
+                                            clipcontent="false"
+                                            show="bind:Variables.stvDeviceChargesList.dataSet.length === 0">
+                                            <wm-picture resizemode="cover" class="img-rounded" variant="default:rounded"
+                                                width="64px" height="64px" alttext="Product image" name="picture5"
+                                                picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/iphone.png"
+                                                pictureaspect="None"></wm-picture>
+                                            <wm-container direction="column" alignment="top-left" gap="8" width="fill"
+                                                variant="default" wrap="false" class="app-container-default"
+                                                name="container51" clipcontent="false">
+                                                <wm-container direction="row" alignment="center" gap="auto" width="hug"
+                                                    class="app-container-default" variant="default" name="container52"
+                                                    wrap="false">
+                                                    <wm-label caption="Bring Your Own Phone"
+                                                        class="bold label-h4-16-semibold-primary" type="p"
+                                                        variant="h4-16-semibold-primary" show="true" required="required"
+                                                        name="label39"></wm-label>
+                                                    <wm-anchor class="anchor-p-medium-primary ms-2"
+                                                        variant="p-medium-primary" caption="Change"
+                                                        on-click="Actions.goToPage_SelectPhone.invoke()" name="anchor4">
+                                                    </wm-anchor>
+                                                </wm-container>
+                                                <wm-label caption="iPhone X | IMEI : 35 - 831206 - 815616 - 2"
+                                                    class="p text-muted" type="p" variant="default:p"
+                                                    show="bind:isBringYourPhone" required="required"
+                                                    name="labelDeviceID"></wm-label>
+                                            </wm-container>
+                                            <wm-container direction="row" alignment="middle-right" gap="4" width="hug"
+                                                name="containerCompatible" variant="default"
+                                                show="bind:isBringYourPhone" clipcontent="false">
+                                                <wm-button class="btn-compatible" caption="Compatible" type="button"
+                                                    margin="unset" name="btnCompatible" variant="compatible"
+                                                    iconposition="left" iconclass="quickmobile qm-check"></wm-button>
+                                                <wm-picture resizemode="cover" name="picture6" class="img-rounded"
+                                                    variant="default:rounded" width="18" height="18"
+                                                    picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Information.svg">
+                                                </wm-picture>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="column" alignment="top-left" width="fill"
+                                            name="container22" class="app-container-default" variant="default"
+                                            wrap="false" show="bind:Variables.stvDeviceChargesList.dataSet.length === 0"
+                                            gap="12">
+                                            <wm-label padding="unset"
+                                                caption="Check your Device Compatibility with network" class="bold h4"
+                                                type="p" variant="default:h4" name="label14_1"></wm-label>
+                                            <wm-container direction="column" alignment="top-left" gap="32" width="fill"
+                                                class="container-bg-F8F7FA" variant="bg-F8F7FA" padding="22px"
+                                                name="container60_2" wrap="false">
+                                                <wm-switch datavalue="IMEI" name="switch1" class="switch-secondary"
+                                                    variant="secondary" dataset="IMEI, Device Model"
+                                                    on-change="switch1Change($event, widget, newVal, oldVal)"
+                                                    width="70%"></wm-switch>
+                                                <wm-container direction="column" alignment="top-left" gap="8"
+                                                    width="hug" variant="default" wrap="false"
+                                                    class="app-container-default" show="true" name="containerIMEI">
+                                                    <wm-label padding="unset" caption="IMEI Number"
+                                                        class="label-lmedium-medium text-secondary" type="p"
+                                                        variant="lmedium-medium" name="label52_1"></wm-label>
+                                                    <wm-container direction="row" alignment="middle-center" gap="4"
+                                                        width="fill" class="app-container-default" variant="default"
+                                                        name="container71">
+                                                        <wm-number placeholder="Enter IMEI Number"
+                                                            on-keydown="imeiNumberKeydown($event, widget)"
+                                                            updateon="default" variant="imei" name="imeiNumber"
+                                                            class="form-imei"></wm-number>
+                                                        <wm-button class="btn-check me-1" caption="Check" type="button"
+                                                            on-click="Variables.wsChechIMEINumberOwnPhone.invoke()"
+                                                            disabled="bind:(Widgets.imeiNumber.datavalue ?? &quot;&quot;).toString().length !== 16
+" variant="check" name="button12"></wm-button>
+                                                    </wm-container>
+                                                    <wm-container direction="row" alignment="middle-left" gap="2"
+                                                        width="hug" variant="default" class="app-container-default"
+                                                        name="container72">
+                                                        <wm-label padding="unset"
+                                                            caption="Dial *#06# from your device to find your IMEI number. Set as primary line"
+                                                            class="text-muted h6 fst-italic" type="p"
+                                                            variant="default:h6" name="label53_1"></wm-label>
+                                                        <wm-picture resizemode="cover" class="img-rounded"
+                                                            variant="default:rounded" width="18" height="18"
+                                                            picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Information.svg"
+                                                            name="picture12"></wm-picture>
+                                                    </wm-container>
+                                                </wm-container>
+                                                <wm-container direction="column" alignment="top-left" gap="4"
+                                                    width="fill" class="container-Brands-Bg" variant="Brands-Bg"
+                                                    wrap="false" show="true" name="containerDeviceModel">
+                                                    <wm-container direction="row" alignment="middle-left" gap="12"
+                                                        width="fill" variant="default" clipcontent="false" wrap="false"
+                                                        class="app-container-default" show="true" name="container65_1">
+                                                        <wm-container class="app-container-default brand"
+                                                            variant="default" name="container66" width="fill"
+                                                            clipcontent="false" alignment="middle-left"
+                                                            direction="column" gap="4" wrap="false">
+                                                            <wm-label class="text-muted h5" notag="true"
+                                                                variant="text:muted" caption="Select Brand"
+                                                                name="label47"></wm-label>
+                                                            <wm-select variant="standard"
+                                                                dataset="bind:Variables.stvBrands.dataSet"
+                                                                datafield="All Fields" displayfield="brandName"
+                                                                on-change="select2Change($event, widget, newVal, oldVal)"
+                                                                name="select3_1" width="100%"></wm-select>
+                                                        </wm-container>
+                                                        <wm-container class="app-container-default brand"
+                                                            variant="default" name="container67" width="fill"
+                                                            clipcontent="false" direction="column" gap="4" wrap="false"
+                                                            alignment="middle-left">
+                                                            <wm-label class="text-muted h5" notag="true"
+                                                                variant="text:muted" caption="Select Model"
+                                                                name="label48"></wm-label>
+                                                            <wm-select
+                                                                on-change="select3Change($event, widget, newVal, oldVal)"
+                                                                dataset="bind:Variables.wsGetMobilesByBrand.dataSet.products"
+                                                                datafield="All Fields" displayfield="modelName"
+                                                                variant="standard" name="select4" width="100%">
+                                                            </wm-select>
+                                                        </wm-container>
+                                                    </wm-container>
+                                                    <wm-container direction="row" alignment="middle-left" gap="2"
+                                                        width="fill" variant="default" class="app-container-default"
+                                                        clipcontent="false" show="false" name="containerMessage">
+                                                        <wm-picture resizemode="cover" class="img-rounded"
+                                                            variant="default:rounded"
+                                                            picturesource="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/sucess.svg&quot;"
+                                                            width="20" height="20" name="picture12_1"></wm-picture>
+                                                        <wm-label padding="unset" caption="Perfect!" class="p bold"
+                                                            type="p" variant="default:p" name="label51_1"></wm-label>
+                                                        <wm-label padding="unset"
+                                                            caption="bind:&quot;Your device is compatible.&quot;"
+                                                            class="p" type="p" variant="default:p" name="label52_2">
+                                                        </wm-label>
+                                                    </wm-container>
+                                                </wm-container>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="column" alignment="top-left" width="fill"
+                                            class="app-container-default" variant="default" wrap="false"
+                                            padding="28px unset 24px unset" show="false" gap="12" name="container56">
+                                            <wm-label padding="unset"
+                                                caption="Check your Device Compatibility with network" class="h4 bold"
+                                                type="p" variant="default:h4" name="label45"></wm-label>
+                                            <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                                class="app-container-default" variant="default" padding="20px"
+                                                name="container57">
+                                                <wm-container direction="column" alignment="top-left" gap="8"
+                                                    width="hug" variant="default" wrap="false"
+                                                    class="app-container-default" show="true" name="container65">
+                                                    <wm-label padding="unset" caption="IMEI Number"
+                                                        class="label-lmedium-medium text-secondary" type="p"
+                                                        variant="lmedium-medium" name="label52"></wm-label>
+                                                    <wm-container direction="row" alignment="middle-center" gap="4"
+                                                        width="fill" class="app-container-default" variant="default"
+                                                        name="containerChe">
+                                                        <wm-number placeholder="Enter IMEI Number"
+                                                            on-keydown="numberIMEiKeydown($event, widget)"
+                                                            updateon="default" name="numberIMEi" variant="imei"
+                                                            class="form-imei"></wm-number>
+                                                        <wm-button class="btn-check me-1" caption="Check" type="button"
+                                                            margin="unset" variant="check"
+                                                            on-click="Variables.wsChechIMEINumber.invoke()"
+                                                            name="buttonCheck"
+                                                            disabled="bind:(Widgets.numberIMEi.datavalue ?? &quot;&quot;).toString().length !== 16">
+                                                        </wm-button>
+                                                    </wm-container>
+                                                    <wm-container direction="row" alignment="middle-left" gap="2"
+                                                        width="hug" name="container58" variant="default">
+                                                        <wm-label padding="unset"
+                                                            caption="Dial *#06# from your device to find your IMEI number. Set as primary line"
+                                                            class="text-muted h6 fst-italic" type="p"
+                                                            variant="default:h6" name="label53"></wm-label>
+                                                        <wm-picture resizemode="cover" class="img-rounded"
+                                                            variant="default:rounded" width="18" height="18"
+                                                            picturesource="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Information.svg"
+                                                            name="picture8"></wm-picture>
+                                                    </wm-container>
+                                                </wm-container>
+                                            </wm-container>
+                                        </wm-container>
+                                        <wm-container direction="column" alignment="middle-left" gap="20" width="fill"
+                                            name="container14" class="app-container-default" variant="default"
+                                            wrap="false" show="bind:isCompatibilityCheck">
+                                            <wm-label padding="unset" caption="Choose Sim Type"
+                                                class="bold label-h5-semibold" type="p" name="label9"
+                                                variant="h5-semibold"></wm-label>
+                                            <wm-radioset height="auto" name="radiosetSimTypes"
+                                                dataset="bind:Variables.stvSimTypes.dataSet" datafield="All Fields"
+                                                displayfield="name"
+                                                on-change="radioset1Change($event, widget, newVal, oldVal)"
+                                                layout="horizontal" variant="standard" class="flex-nowrap">
+                                            </wm-radioset>
+                                            <wm-container direction="row" alignment="middle-center" gap="2" width="hug"
+                                                variant="default" class="app-container-default" show="false"
+                                                name="containerSimTypeMessage">
+                                                <wm-picture resizemode="cover" class="img-rounded"
+                                                    variant="default:rounded"
+                                                    picturesource="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/sucess.svg&quot;"
+                                                    width="20" height="20" name="picture9"></wm-picture>
+                                                <wm-label padding="unset" caption="Perfect!" class="label-h6-bold"
+                                                    type="p" variant="h6-bold" name="label50"></wm-label>
+                                                <wm-label padding="unset"
+                                                    caption="bind:&quot;Your device is &quot;+Widgets.radiosetSimTypes.displayValue+&quot;-compatible.&quot;"
+                                                    class="h6" type="p" variant="default:h6" name="label51"></wm-label>
+                                            </wm-container>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-container>
+                            <wm-container direction="column" alignment="top-left" gap="20" width="fill"
+                                name="container34" class="container-trade" variant="trade" wrap="false"
+                                show="bind:Variables.stvDevicePlansList.dataSet.length &gt; 0" padding="24px 32px">
+                                <wm-checkbox caption="Keep My Number" class="col-md-push-3 col-md-9"
+                                    name="checkboxKeepMyNumber" width="100%" disabled="false" readonly="false"
+                                    type="checkbox"
+                                    on-change="checkboxKeepMyNumberChange($event, widget, newVal, oldVal)">
+                                </wm-checkbox>
+                                <wm-container direction="column" alignment="top-left" gap="4" width="fill"
+                                    name="containerEnterMobile" class="container-bg-white-md" variant="bg-white-md"
+                                    show="bind:Widgets.checkboxKeepMyNumber.datavalue" wrap="false">
+                                    <wm-container direction="column" alignment="top-left" gap="12" width="fill"
+                                        name="container42" class="container-bg-primary" variant="bg-primary"
+                                        height="171" clipcontent="false" padding="20px 20px unset 20px" wrap="false">
+                                        <wm-label padding="unset" caption="Enter your Mobile Number:"
+                                            class="label-body_Medium_14px_medium_Text_Primary" type="p" name="label35"
+                                            variant="body_Medium_14px_medium_Text_Primary"></wm-label>
+                                        <wm-container direction="row" alignment="middle-center" gap="10" width="fill"
+                                            name="container43" class="app-container-default" variant="default">
+                                            <wm-number name="mobpart1number1" placeholder="---"
+                                                on-keydown="mobpart1number1Keydown($event, widget)" updateon="default"
+                                                variant="imei" class="form-imei text-center"></wm-number>
+                                            <wm-icon name="icon4" class="fa-xs" variant="default:xs"
+                                                iconclass="wi wi-minus"></wm-icon>
+                                            <wm-number name="mobpart2number2" placeholder="---"
+                                                on-keydown="mobpart2number2Keydown($event, widget)" updateon="default"
+                                                class="form-imei text-center" variant="imei"></wm-number>
+                                            <wm-icon name="icon5" class="fa-xs" variant="default:xs"
+                                                iconclass="wi wi-minus"></wm-icon>
+                                            <wm-number name="mobpart3number3" placeholder="----"
+                                                on-keydown="mobpart3number3Keydown($event, widget)" updateon="default"
+                                                class="form-imei" variant="imei"></wm-number>
+                                            <wm-button class="btn-btn-h6-medium-secondary" caption="Check" type="button"
+                                                margin="unset" name="checkEligibityButton"
+                                                variant="btn-h6-medium-secondary"
+                                                on-click="checkEligibityButtonClick($event, widget)"></wm-button>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-center" gap="2" width="hug"
+                                            variant="default" name="containerNumberCheckSuccess"
+                                            class="app-container-default" show="false" padding="14px unset">
+                                            <wm-picture resizemode="cover" class="img-rounded" variant="default:rounded"
+                                                picturesource="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/sucess.svg&quot;"
+                                                width="20" height="20" name="picture3"></wm-picture>
+                                            <wm-label padding="unset" caption="Perfect!" class="label-h6-bold" type="p"
+                                                variant="h6-bold" name="label35_1"></wm-label>
+                                            <wm-label padding="unset"
+                                                caption="bind:&quot;your number is eligible for porting&quot;"
+                                                class="h6" type="p" variant="default:h6" name="label36"></wm-label>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-container>
+                        </wm-container>
+                        <wm-container direction="column" alignment="top-left" gap="24" width="fill"
+                            name="containerRight" class="container-ordersummary rounded-2" variant="ordersummary"
+                            padding="32px" wrap="false" clipcontent="false">
+                            <wm-label padding="unset" caption="Order Summary" class="label-h3-semibold" type="p"
+                                name="labelOrderSummary" variant="h3-semibold"></wm-label>
+                            <wm-container direction="column" alignment="top-left" gap="16" width="fill"
+                                name="containerDevices" variant="bg-transparent" wrap="false" clipcontent="false"
+                                class="container-bg-transparent"
+                                show="bind:Variables.stvDeviceChargesList.dataSet.length &gt; 0">
+                                <wm-label padding="unset" caption="Device Charges" class="label-h5-semibold" type="p"
+                                    name="label16" variant="h5-semibold"></wm-label>
+                                <wm-list listclass="list-group" itemclass="list-group-item"
+                                    itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-shopping-cart"
+                                    statehandler="URL" name="stvDeviceChargesListList1"
+                                    dataset="bind:Variables.stvDeviceChargesList.dataSet" navigation="None"
+                                    variant="shopping-cart">
+                                    <wm-listtemplate layout="inline" name="listtemplate2">
+                                        <wm-container direction="row" alignment="start" gap="auto" width="fill"
+                                            wrap="false" class="container-bg-transparent" variant="bg-transparent"
+                                            name="list_text_device" height="hug" padding="6px unset">
+                                            <wm-label caption="bind:Variables.stvDeviceChargesList.dataSet[$i].name"
+                                                class="text-muted h5" type="p" variant="text:muted" show="true"
+                                                required="required" name="Title_device"></wm-label>
+                                            <wm-label
+                                                caption="bind:&quot;$&quot;+Variables.stvDeviceChargesList.dataSet[$i].price"
+                                                class="text-muted" type="p" variant="text:muted" show="true"
+                                                required="required" name="Body_device"></wm-label>
+                                        </wm-container>
+                                    </wm-listtemplate>
+                                </wm-list>
+                            </wm-container>
+                            <wm-container direction="column" alignment="top-left" gap="20" width="fill"
+                                name="containerPlans" variant="bg-transparent" wrap="false" clipcontent="false"
+                                class="container-bg-transparent"
+                                show="bind:Variables.stvDevicePlansList.dataSet.length &gt; 0">
+                                <wm-label padding="unset" caption="Plan Charges" class="label-h5-semibold" type="p"
+                                    name="label25" variant="h5-semibold"></wm-label>
+                                <wm-list listclass="list-group" itemclass="list-group-item"
+                                    itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-shopping-cart"
+                                    statehandler="URL" name="stvOneTimeChargesListList1"
+                                    dataset="bind:Variables.stvDevicePlansList.dataSet" navigation="None"
+                                    variant="shopping-cart">
+                                    <wm-listtemplate layout="inline" name="listtemplate4">
+                                        <wm-container direction="row" alignment="start" gap="auto" width="fill"
+                                            wrap="false" class="container-bg-transparent" variant="bg-transparent"
+                                            name="list_text_plans" height="hug" padding="6px unset">
+                                            <wm-label caption="bind:Variables.stvDevicePlansList.dataSet[$i].name"
+                                                class="text-muted h5" type="p" variant="text:muted" show="true"
+                                                required="required" name="Title_plans"></wm-label>
+                                            <wm-label
+                                                caption="bind:&quot;$&quot;+Variables.stvDevicePlansList.dataSet[$i].price"
+                                                class="text-muted" type="p" variant="text:muted" show="true"
+                                                required="required" name="Body_plans"></wm-label>
+                                        </wm-container>
+                                    </wm-listtemplate>
+                                </wm-list>
+                            </wm-container>
+                            <wm-container direction="column" alignment="top-left" gap="16" width="fill"
+                                variant="bg-transparent" wrap="false" clipcontent="false" name="container33_1"
+                                class="container-bg-transparent">
+                                <wm-label padding="unset" caption="One-time charges" class="label-h5-semibold" type="p"
+                                    variant="h5-semibold" name="label27"></wm-label>
+                                <wm-list listclass="list-group" itemclass="list-group-item" template="true"
+                                    template-name="Text List" itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                    class="media-list list-shopping-cart" statehandler="URL"
+                                    dataset="bind:Variables.stvOneTimeChargesList.dataSet" navigation="None"
+                                    variant="shopping-cart" name="oneTimeChargesList">
+                                    <wm-listtemplate layout="inline" name="listtemplate4_1">
+                                        <wm-container direction="row" alignment="start" gap="auto" width="fill"
+                                            wrap="false" class="container-bg-transparent" variant="bg-transparent"
+                                            height="hug" padding="6px unset" name="container34_1">
+                                            <wm-label padding="unset"
+                                                caption="bind:Variables.stvOneTimeChargesList.dataSet[$i].name"
+                                                class="text-muted h5" type="p" variant="text:muted" show="true"
+                                                required="required" name="label28_1"></wm-label>
+                                            <wm-label padding="unset"
+                                                caption="bind:&quot;$&quot;+Variables.stvOneTimeChargesList.dataSet[$i].price"
+                                                class="text-muted" type="p" variant="text:muted" show="true"
+                                                required="required" name="label29_1"></wm-label>
+                                        </wm-container>
+                                    </wm-listtemplate>
+                                </wm-list>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-left" gap="8" width="fill"
+                                name="container31" class="app-container-default" variant="default" padding="unset 12px"
+                                backgroundimage="resources/images/imagelists/Rectangle.png" height="40"
+                                clipcontent="false" backgroundrepeat="no-repeat" backgroundsize="cover">
+                                <wm-picture resizemode="cover" name="picture7" class="img-rounded"
+                                    variant="default:rounded" picturesource="resources/images/imagelists/offer.svg">
+                                </wm-picture>
+                                <wm-label padding="unset" caption="Have an offer or referral code?"
+                                    class="label-h6-surface" type="p" name="label44" variant="h6-surface"></wm-label>
+                            </wm-container>
+                            <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                class="app-container-default mb-4" variant="default" name="container32">
+                                <wm-label padding="unset" caption="Total due today" class="bold label-h5-semibold"
+                                    type="p" variant="h5-semibold" name="label28"></wm-label>
+                                <wm-label caption="bind:&quot;$&quot;+stvOverallTotal"
+                                    class="label-h2-24-semibold-primary" type="p" variant="h2-24-semibold-primary"
+                                    name="label29"></wm-label>
+                            </wm-container>
+                            <wm-container direction="column" alignment="top-left" gap="12" width="fill"
+                                name="container33" class="app-container-default" variant="default" wrap="false">
+                                <wm-label padding="unset"
+                                    caption="Check device compatibility first to proceed to checkout"
+                                    class="label-h6-12-muted fst-italic" type="p" name="label30" variant="h6-12-muted">
+                                </wm-label>
+                                <wm-button class="btn-filled btn-primary" caption="Continue to checkout" type="button"
+                                    margin="unset" name="button5_1" variant="filled:primary" width="100%"
+                                    on-click="button5_1Click($event, widget)"
+                                    disabled="bind:!((isSimChecked &amp;&amp; isNumberCheckRequired &amp;&amp; isNumberVerified &amp;&amp; isCompatibilityCheck &amp;&amp; Variables.stvDevicePlansList.dataSet.length &gt; 0) || (isSimChecked &amp;&amp; !isNumberCheckRequired &amp;&amp; !isNumberVerified &amp;&amp; isCompatibilityCheck &amp;&amp; Variables.stvDevicePlansList.dataSet.length &gt; 0))">
+                                </wm-button>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+</wm-page>

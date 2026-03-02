@@ -1,0 +1,237 @@
+{
+  "modal" : {
+    "appearances" : {
+      "login-dailog" : {
+        "mapping" : {
+          "align-items" : {
+            "value" : "center"
+          },
+          "justify-content" : {
+            "value" : "center"
+          },
+          "margin" : {
+            "value" : "{space.6.value}"
+          },
+          "backdrop" : {
+            "opacity" : {
+              "value" : "50%"
+            },
+            "background" : {
+              "value" : "{color.scrim.@.value}"
+            },
+            "z-index" : {
+              "value" : "999"
+            }
+          },
+          "z-index" : {
+            "value" : "1000"
+          },
+          "width" : {
+            "value" : "504px"
+          },
+          "height" : {
+            "value" : "auto"
+          },
+          "background" : {
+            "value" : "{color.surface.container.high.@.value}"
+          },
+          "radius" : {
+            "value" : "{radius.lg.value}"
+          },
+          "header" : {
+            "padding" : {
+              "value" : "{space.6.value} {space.4.value}"
+            }
+          },
+          "title" : {
+            "gap" : {
+              "value" : "{space.1.value}"
+            },
+            "font-size" : {
+              "value" : "{h3.font-size.value}"
+            },
+            "font-family" : {
+              "value" : "{h3.font-family.value}"
+            },
+            "font-weight" : {
+              "value" : "{h3.font-weight.value}"
+            },
+            "line-height" : {
+              "value" : "{h3.line-height.value}"
+            },
+            "letter-spacing" : {
+              "value" : "{h3.letter-spacing.value}"
+            }
+          },
+          "body" : {
+            "padding" : {
+              "value" : "{space.6.value}"
+            }
+          },
+          "footer" : {
+            "padding" : {
+              "value" : "{space.6.value}"
+            },
+            "gap" : {
+              "value" : "{space.3.value}"
+            }
+          },
+          "login" : {
+            "dialog" : {
+              "form" : {
+                "body" : {
+                  "padding" : {
+                    "value" : "{space.1.value}"
+                  }
+                },
+                "elements" : {
+                  "gap" : {
+                    "value" : "{space.2.value}"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "shipment" : {
+        "mapping" : {
+          "align-items" : {
+            "value" : "center"
+          },
+          "justify-content" : {
+            "value" : "center"
+          },
+          "margin" : {
+            "value" : "{space.6.value}"
+          },
+          "backdrop" : {
+            "opacity" : {
+              "value" : "80%"
+            },
+            "background" : {
+              "value" : "{color.scrim.@.value}"
+            },
+            "z-index" : {
+              "value" : "999"
+            }
+          },
+          "z-index" : {
+            "value" : "1000"
+          },
+          "width" : {
+            "value" : "700px"
+          },
+          "height" : {
+            "value" : "auto"
+          },
+          "background" : {
+            "value" : "{color.background.@.value}"
+          },
+          "radius" : {
+            "value" : "{radius.lg.value}"
+          },
+          "header" : {
+            "padding" : {
+              "value" : "{space.6.value} {space.4.value}"
+            }
+          },
+          "title" : {
+            "gap" : {
+              "value" : "{space.1.value}"
+            },
+            "font-size" : {
+              "value" : "{h3.font-size.value}"
+            },
+            "font-family" : {
+              "value" : "{body.large.font-family.value}"
+            },
+            "font-weight" : {
+              "value" : "{h3.font-weight.value}"
+            },
+            "line-height" : {
+              "value" : "{h3.line-height.value}"
+            },
+            "letter-spacing" : {
+              "value" : "{h3.letter-spacing.value}"
+            }
+          },
+          "body" : {
+            "padding" : {
+              "value" : "{space.6.value}"
+            }
+          },
+          "footer" : {
+            "padding" : {
+              "value" : "{space.6.value}"
+            },
+            "gap" : {
+              "value" : "{space.3.value}"
+            }
+          },
+          "login" : {
+            "dialog" : {
+              "form" : {
+                "body" : {
+                  "padding" : {
+                    "value" : "{space.1.value}"
+                  }
+                },
+                "elements" : {
+                  "gap" : {
+                    "value" : "{space.2.value}"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "default" : {
+        "variantGroups" : {
+          "size" : {
+            "sm" : {
+              "width" : {
+                "value" : "500px"
+              },
+              "backdrop" : {
+                "background" : {
+                  "value" : "{color.scrim.1.value}"
+                },
+                "opacity" : {
+                  "value" : "80%"
+                }
+              },
+              "background" : {
+                "value" : "{color.surface.@.value}"
+              }
+            },
+            "md" : {
+              "backdrop" : {
+                "opacity" : {
+                  "value" : "80%"
+                },
+                "background" : {
+                  "value" : "{color.scrim.1.value}"
+                }
+              },
+              "background" : {
+                "value" : "{color.surface.@.value}"
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "login-dailog" : {
+          "source" : "user"
+        },
+        "shipment" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

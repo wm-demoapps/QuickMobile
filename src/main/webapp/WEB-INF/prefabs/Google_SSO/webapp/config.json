@@ -1,0 +1,51 @@
+{
+  "displayName" : "Google_SSO",
+  "group" : "",
+  "iconUrl" : "/resources/images/imagelists/prefab-icon.png",
+  "resources" : {
+    "styles" : [ "/pages/Main/Main.css" ],
+    "scripts" : [ ]
+  },
+  "properties" : {
+    "usergmailinfo" : {
+      "type" : "object",
+      "displayName" : "Usergmailinfo",
+      "description" : "User gmail Info",
+      "bindable" : "out-bound",
+      "widget" : "string",
+      "show" : false,
+      "showAt" : "",
+      "disabled" : true
+    },
+    "googleclientid" : {
+      "type" : "string",
+      "displayName" : "Googleclientid",
+      "description" : "Google Clinet Id\n",
+      "bindable" : "in-bound",
+      "widget" : "string",
+      "show" : true,
+      "disabled" : false
+    }
+  },
+  "events" : {
+    "onSingin" : {
+      "description" : "Callback action when successful signin",
+      "eventData" : "",
+      "displayName" : "Singin"
+    }
+  },
+  "methods" : {
+    "googleSignIn" : {
+      "description" : "Google sign in method",
+      "parameters" : [ ],
+      "returnType" : "void",
+      "example" : ""
+    },
+    "renderButton" : {
+      "description" : "To render button",
+      "parameters" : [ ],
+      "returnType" : "void",
+      "example" : ""
+    }
+  }
+}

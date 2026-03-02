@@ -1,0 +1,26 @@
+{
+  "endpointAddress" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/productorder/{id}",
+  "method" : "PUT",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "{\n  \"id\": \"Gdx8HBPKBodMnmDU9MhJUPyBQ\",\n  \"href\": \"https://host:port/productOrderingManagement/v5/productOrder/Gdx8HBPKBodMnmDU9MhJUPyBQ\",\n  \"category\": \"B2C product order\",\n  \"description\": \"Product Order illustration sample\",\n  \"externalId\": [\n    {\n      \"@type\": \"ExternalIdentifier\",\n      \"owner\": \"TMF\",\n      \"externalIdentifierType\": \"POnumber\",\n      \"id\": \"456\"\n    }\n  ],\n  \"priority\": \"1\",\n  \"requestedCompletionDate\": \"Sat Mar 28 2026 06:41:34 GMT+0000 (Coordinated Universal Time)\",\n  \"requestedStartDate\": \"Wed Sep 24 2025 19:20:03 GMT+0000 (Coordinated Universal Time)\",\n  \"channel\": [\n    {\n      \"role\": \"Used channel for order capture\",\n      \"@type\": \"RelatedChannel\",\n      \"channel\": {\n        \"id\": \"1\",\n        \"name\": \"Online channel\",\n        \"@type\": \"ChannelRef\"\n      }\n    }\n  ],\n  \"note\": [\n    {\n      \"id\": \"1\",\n      \"author\": \"Jean Pontus\",\n      \"date\": \"Wed Sep 24 2025 21:45:21 GMT+0000 (Coordinated Universal Time)\",\n      \"text\": \"This is a TMF product order illustration\",\n      \"@type\": \"Note\"\n    }\n  ],\n  \"productOrderItem\": [\n    {\n      \"id\": \"114\",\n      \"quantity\": 1,\n      \"action\": \"add\",\n      \"itemPrice\": [\n        {\n          \"description\": \"Access Fee\",\n          \"name\": \"5GB-3month\",\n          \"@type\": \"OrderPrice\",\n          \"priceType\": \"nonRecurring\",\n          \"price\": {\n            \"taxRate\": 0,\n            \"@type\": \"Price\",\n            \"dutyFreeAmount\": {\n              \"unit\": \"EUR\",\n              \"value\": 0.99\n            },\n            \"taxIncludedAmount\": {\n              \"unit\": \"USD\",\n              \"value\": 10\n            }\n          }\n        }\n      ],\n      \"payment\": [\n        {\n          \"id\": \"2365\",\n          \"href\": \"https://host:port/paymentManagement/v5/cashPayment/2365\",\n          \"name\": \"Cash payment for access fee\",\n          \"@type\": \"PaymentRef\",\n          \"@referredType\": \"BankAccountTransfer\"\n        }\n      ],\n      \"product\": {\n        \"isBundle\": false,\n        \"@type\": \"Product\",\n        \"productCharacteristic\": [\n          {\n            \"name\": \"5GB-3month\",\n            \"id\": \"5gb-3m\",\n            \"@type\": \"StringCharacteristic\",\n            \"value\": \"10\",\n            \"valueType\": \"string\"\n          }\n        ],\n        \"productSpecification\": {\n          \"id\": \"5gb-3m\",\n          \"name\": \"5GB-3month\",\n          \"version\": \"\",\n          \"@type\": \"ProductSpecificationRef\"\n        }\n      },\n      \"productOffering\": {\n        \"id\": \"14305\",\n        \"name\": \"TMF Mobile Telephony\",\n        \"@type\": \"ProductOfferingRef\"\n      },\n      \"state\": \"acknowledged\",\n      \"@type\": \"ProductOrderItem\"\n    }\n  ],\n  \"relatedParty\": [\n    {\n      \"role\": \"\",\n      \"partyOrPartyRole\": {\n        \"id\": \"456-dd-df45\",\n        \"href\": \"https://host:port/partyManagement/v5/individual/456-dd-df45\",\n        \"name\": \"Joe Doe\",\n        \"@type\": \"PartyRef\",\n        \"@referredType\": \"Individual\"\n      },\n      \"@type\": \"RelatedPartyRefOrPartyRoleRef\"\n    }\n  ],\n  \"state\": \"acknowledged\",\n  \"@type\": \"ProductOrder\"\n}",
+  "queryParams" : { },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/mvno-dev",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Thu, 22 Jan 2026 13:06:42 GMT" ],
+      "Content-Type" : [ "application/json; charset=utf-8" ],
+      "Content-Length" : [ "2" ],
+      "Connection" : [ "keep-alive" ],
+      "Access-Control-Allow-Origin" : [ "*" ],
+      "Access-Control-Allow-Methods" : [ "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS" ],
+      "Access-Control-Allow-Headers" : [ "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With" ]
+    },
+    "responseBody" : "{}",
+    "convertedResponse" : null
+  }
+}

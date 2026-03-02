@@ -1,0 +1,19 @@
+[ {
+  "name" : "Google_SSO",
+  "version" : "0.0.2",
+  "readableVersion" : null,
+  "platformVersion" : null,
+  "publisherId" : "ent126b0f24d244",
+  "publisherName" : "ps-team",
+  "artifactType" : "PREFAB",
+  "artifactDependencyList" : null
+}, {
+  "name" : "QRCode",
+  "version" : "2.0.0",
+  "readableVersion" : null,
+  "platformVersion" : null,
+  "publisherId" : null,
+  "publisherName" : null,
+  "artifactType" : "PREFAB",
+  "artifactDependencyList" : null
+} ]

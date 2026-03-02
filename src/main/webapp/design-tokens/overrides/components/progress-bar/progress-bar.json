@@ -1,0 +1,32 @@
+{
+  "progress-bar" : {
+    "appearances" : {
+      "filled" : {
+        "variantGroups" : {
+          "status" : {
+            "success" : {
+              "stroke" : {
+                "inactive" : {
+                  "value" : "{color.surface.container.lowest.@.value}"
+                }
+              }
+            },
+            "default" : {
+              "stroke" : {
+                "inactive" : {
+                  "value" : "{color.border.color9.value}"
+                },
+                "active" : {
+                  "value" : "{color.primary.container.@.value}"
+                }
+              },
+              "height" : {
+                "value" : "10px"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

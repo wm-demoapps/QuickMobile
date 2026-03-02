@@ -1,0 +1,63 @@
+<wm-partial name="partial1">
+    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container1"
+        class="container-default container-bg-transparent" height="hug" variant="bg-transparent" padding="unset 40px">
+        <wm-list itemsperrow="xs-1 sm-4 md-4 lg-4" statehandler="URL" name="stvMobilesList1"
+            dataset="bind:Variables.stvMobiles.dataSet" navigation="Basic" direction="horizontal"
+            class="media-list list-mobiles" on-select="stvMobilesList1Select(widget, $data)" variant="mobiles"
+            listclass="list-group" itemclass="list-group-item border-0 col-lg-3 col-md-3 col-sm-12 col-xs-12"
+            nodatamessage="">
+            <wm-listtemplate layout="inline" name="listtemplate1">
+                <wm-container class="container-default" name="container12" height="hug" width="fill" direction="row"
+                    gap="4" alignment="top-left"
+                    on-click="App.Variables.stvSelectedMobile.setData(Widgets.stvMobilesList1.currentItem); App.Actions.goToPage_DeviceDetails.navigate();">
+                    <wm-container direction="column" alignment="top-center" gap="4" width="fill" name="container14"
+                        class="container-default" height="hug">
+                        <wm-container direction="column" alignment="middle-center" gap="4" width="fill"
+                            name="container18" class="container-phones" height="hug" padding="unset unset 20px unset"
+                            clipcontent="false" variant="phones">
+                            <wm-container direction="row" alignment="middle-left" gap="4" width="fill"
+                                name="container19" class="container-bg-transparent" height="hug"
+                                variant="bg-transparent" padding="24px unset unset 24px">
+                                <wm-label caption="bind:pageParams.brandName=='Apple'?'I PHONE':'ANDROID'"
+                                    class="p fs-label-small" name="label9"></wm-label>
+                                <wm-label caption="bind:pageParams.brandName" class="p" name="label10" show="false">
+                                </wm-label>
+                            </wm-container>
+                            <wm-picture resizemode="contain" name="picture5" class="img-rounded"
+                                picturesource="bind:Widgets.stvMobilesList1.currentItem.modelImage" height="240px"
+                                width="220"></wm-picture>
+                            <!-- <wm-list itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-colors" statehandler="URL"
+                                name="stvColorsList1" dataset="bind:Variables.stvColors.dataSet" navigation="Basic"
+                                direction="horizontal" listclass="list-group justify-content-center"
+                                itemclass="list-group-item border-0">
+<wm-listtemplate layout="inline" name="listtemplate2">
+<wm-container class="container-bg-transparent" name="container14_1"
+                                        alignment="middle-center" width="hug" height="hug" direction="row" gap="4">
+<wm-button class="btn-color-list" caption="" type="button" name="button3"
+                                            conditionalstyle="bind:{'background-color': Widgets.stvColorsList1.currentItem.colorCode}"></wm-button></wm-container></wm-listtemplate></wm-list> -->
+                        </wm-container>
+                        <wm-container direction="column" alignment="top-left" gap="4" width="hug" name="container15"
+                            class="container-default mt-2" height="hug">
+                            <wm-label caption="bind:Widgets.stvMobilesList1.currentItem.mobileName"
+                                class="label-h3-semibold" name="label6" variant="h3-semibold"></wm-label>
+                            <wm-label caption="bind:Widgets.stvMobilesList1.currentItem.description"
+                                class="label-h6-surface" name="label7" variant="h6-surface"></wm-label>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container16"
+                                class="container-default" show="bind:Widgets.stvMobilesList1.currentItem.buyNow"
+                                height="hug">
+                                <wm-label
+                                    caption="bind:Widgets.stvMobilesList1.currentItem.price | toCurrency: '$': '2'"
+                                    class="label-h3-secondary" name="label8" variant="h3-secondary"></wm-label>
+                                <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                    name="container17" class="container-default" height="hug"></wm-container>
+                                <wm-button class="btn-sm-secondary" caption="Buy Now" type="button" name="buyNow"
+                                    on-click="App.Variables.stvSelectedMobile.setData(Widgets.stvMobilesList1.currentItem); App.Actions.goToPage_DeviceDetails.navigate();buyNowClick($event, widget, item, currentItemWidgets)"
+                                    variant="sm-secondary"></wm-button>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+            </wm-listtemplate>
+        </wm-list>
+    </wm-container>
+</wm-partial>

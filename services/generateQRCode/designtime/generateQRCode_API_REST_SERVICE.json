@@ -1,0 +1,54 @@
+{
+  "swagger" : "2.0",
+  "info" : {
+    "version" : "2.0",
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "a0be4597-eae4-4229-87b0-4dffe3eadc55",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "host" : "mockoonapi-wavexd.onwavemaker.com",
+  "basePath" : "",
+  "tags" : [ {
+    "name" : "generateQRCode"
+  } ],
+  "schemes" : [ "https" ],
+  "paths" : {
+    "/generateQRCode/generate" : {
+      "post" : {
+        "tags" : [ "generateQRCode" ],
+        "operationId" : "generateQRCode_invoke",
+        "consumes" : [ "application/json" ],
+        "produces" : [ "application/json" ],
+        "responses" : {
+          "200" : {
+            "description" : "Success",
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            }
+          }
+        },
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY"
+      },
+      "x-WM-BASE_PATH" : "/generateQRCode/generate",
+      "x-WM-TAG" : "generateQRCode",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.generateQRCode.scheme}://${rest.generateQRCode.host}${rest.generateQRCode.basepath}/generate"
+    }
+  },
+  "definitions" : {
+    "RootResponse" : {
+      "required" : [ "url" ],
+      "properties" : {
+        "url" : {
+          "type" : "string"
+        }
+      },
+      "x-WM-FULLY_QUALIFIED_NAME" : "generateQRCode.RootResponse",
+      "x-WM-TAGS" : [ "generateQRCode" ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "id" : "wsGetOrderByOrderId",
+  "type" : "RestService",
+  "title" : "wsGetOrderByOrderId",
+  "mockEnabled" : false
+}

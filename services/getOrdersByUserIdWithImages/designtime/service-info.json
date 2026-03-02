@@ -1,0 +1,6 @@
+{
+  "id" : "getOrdersByUserIdWithImages",
+  "type" : "RestService",
+  "title" : "getOrdersByUserIdWithImages",
+  "mockEnabled" : false
+}

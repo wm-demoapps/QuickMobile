@@ -1,0 +1,30 @@
+{
+  "endpointAddress" : "https://mockoonapi-wavexd.onwavemaker.com/mvno-dev/ProductOffering/Mobile",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "modelName" : "iPhone 16",
+    "color" : "Black",
+    "gb" : "128GB"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/mvno-dev",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Tue, 30 Dec 2025 09:35:54 GMT" ],
+      "Content-Type" : [ "application/json; charset=utf-8" ],
+      "Content-Length" : [ "21090" ],
+      "Connection" : [ "keep-alive" ],
+      "Access-Control-Allow-Origin" : [ "*" ],
+      "Access-Control-Allow-Methods" : [ "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS" ],
+      "Access-Control-Allow-Headers" : [ "Content-Type, Origin, Accept, Authorization, Content-Length, X-Requested-With" ]
+    },
+    "responseBody" : "[{\"@type\":\"ProductOffering\",\"id\":\"apple-iphone-16-black-128gb\",\"name\":\"Apple iPhone 16-Black 128GB\",\"description\":\"Apple iPhone 16 with A17 chip, dual-camera system, and vibrant color options\",\"lifecycleStatus\":\"Launched\",\"isBundle\":false,\"isSellable\":true,\"category\":[{\"id\":\"smartphones\",\"name\":\"Smartphones\"}],\"productSpecification\":{\"@type\":\"ProductSpecification\",\"id\":\"iphone16-spec\",\"name\":\"iPhone 16\",\"href\":\"\",\"brand\":\"Apple\",\"productSpecCharacteristic\":[{\"name\":\"Color\",\"valueType\":\"string\",\"configurable\":true,\"minCardinality\":1,\"maxCardinality\":1,\"extensible\":true,\"isUnique\":true,\"@type\":\"ProductSpecCharacteristic\",\"@baseType\":\"\",\"@schemaLocation\":\"\",\"productSpecCharacteristicValue\":[{\"isDefault\":true,\"valueType\":\"string\",\"value\":\"Black\"}],\"validFor\":{\"startDateTime\":\"\"}}]},\"attachment\":[{\"description\":\"Apple logo\",\"href\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/Popular%20brands/Apple.svg\",\"mimeType\":\"image/svg+xml\",\"id\":\"brandlogo\",\"url\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/Popular%20brands/Apple.svg\",\"@referredType\":\"\",\"@type\":\"Attachment\",\"name\":\"brandlogo\"}],\"productOfferingPrice\":[{\"@type\":\"ProductOfferingPrice\",\"id\":\"iphone16-price-128gb\",\"name\":\"iPhone 16 Price 128GB\",\"priceType\":\"oneTime\",\"price\":{\"value\":799,\"unit\":\"USD\"},\"validFor\":{\"startDateTime\":\"2025-09-20T00:00:00Z\"}}],\"prodSpecCharValueUse\":[{\"name\":\"Color\",\"productSpecCharacteristicValue\":[{\"value\":\"Black\"}]}],\"href\":\"https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile/AppleLogo.png\"}]",
+    "convertedResponse" : null
+  }
+}

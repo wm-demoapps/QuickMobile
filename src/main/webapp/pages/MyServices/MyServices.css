@@ -1,0 +1,12 @@
+.service-card {
+  background: var(--wm-color-service-card-background);
+  border: 1px solid var(--wm-color-service-card-border);
+  border-radius: var(--wm-radius-card);
+  box-shadow: var(--wm-elevation-shadow-2);
+  padding: var(--wm-space-card-padding);
+  cursor: pointer;
+}
+
+.service-icon {
+  color: var(--wm-color-service-card-icon);
+}

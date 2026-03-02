@@ -1,0 +1,6 @@
+{
+  "id" : "getPaymentByUserIdWithProductOrder",
+  "type" : "RestService",
+  "title" : "getPaymentByUserIdWithProductOrder",
+  "mockEnabled" : false
+}

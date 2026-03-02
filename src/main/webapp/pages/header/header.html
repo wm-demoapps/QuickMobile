@@ -1,0 +1,46 @@
+<wm-partial name="header" type="header">
+    <wm-container direction="column" alignment="bottom-center" gap="4" width="fill" name="containerlayout" height="fill"
+        wrap="false" position="relative">
+        <!-- <wm-container direction="column" alignment="bottom-center" gap="4" width="fill" name="container4"
+            class="app-container-default" variant="default" height="fill" wrap="false"> -->
+        <wm-container direction="row" alignment="middle-center" gap="40" width="hug" name="container7"
+            class="container-bg-white-lg" variant="bg-white-lg" padding="8px 12px 8px 24px" height="hug">
+            <wm-picture resizemode="cover" class="img-rounded" variant="default:rounded"
+                picturesource="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/QuickMobile_logo.svg&quot;"
+                name="picture5" on-click="Actions.goToPage_Dashboard.invoke()" show="false"></wm-picture>
+            <wm-anchor margin="unset 0.5em" name="anchor3_1" variant="standard"
+                backgroundimage="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/QuickMobile_logo.svg&quot;"
+                caption="" width="140px" height="20px" backgroundrepeat="no-repeat" hyperlink="#Dashboard"></wm-anchor>
+            <wm-container direction="row" alignment="middle-center" gap="4" class="app-container-default"
+                variant="default" height="fill" name="container8" show="true" clipcontent="false">
+                <wm-nav type="pills" autoclose="outsideClick" name="nav1" horizontalalign="center"
+                    dataset="bind:Variables.stvHeaderoptions.dataSet" itemlabel="displayName" itemlink="pageName"
+                    class="nav-header" variant="header">
+                    <wm-nav-item name="nav_item1">
+                        <wm-anchor caption="Link 1" name="anchor3"></wm-anchor>
+                    </wm-nav-item>
+                </wm-nav>
+            </wm-container>
+            <wm-container direction="row" alignment="middle-center" gap="20" width="hug" name="container5"
+                class="app-container-default" variant="default" height="fill">
+                <wm-anchor margin="unset 0.5em" name="anchor2" iconclass=""
+                    iconurl="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Shopping_Cart.svg&quot;"
+                    caption=""
+                    badgevalue="bind:(Variables.wsGetCartByUserId.dataSet.data &amp;&amp; Variables.wsGetCartByUserId.dataSet.data[0] &amp;&amp; Variables.wsGetCartByUserId.dataSet.data[0].cartItem ? Variables.wsGetCartByUserId.dataSet.data[0].cartItem.length : '')"
+                    on-click="anchor2Click($event, widget)"></wm-anchor>
+                <wm-popover popoverwidth="150px" popoverheight="80px" margin="unset 0.5em" name="popover1"
+                    variant="logout-popover"
+                    iconurl="https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Frame 2121457846.png"
+                    caption="" iconwidth="45px" iconheight="45px" contentsource="partial" content="UserManagement"
+                    class="popover-logout-popover" show="bind:Variables.loggedInUser.dataSet.isAuthenticated"
+                    autoclose="always"></wm-popover>
+                <wm-button class="btn-outlined btn-default"
+                    caption="bind:Variables.loggedInUser.dataSet.isAuthenticated?&quot;Logout&quot;:&quot;Login&quot;"
+                    type="button" margin="unset" variant="outlined:default" name="button3"
+                    on-click="button3Click($event, widget)"
+                    show="bind:!(Variables.loggedInUser.dataSet.isAuthenticated)"></wm-button>
+            </wm-container>
+        </wm-container>
+        <!-- </wm-container> -->
+    </wm-container>
+</wm-partial>

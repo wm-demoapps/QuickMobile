@@ -1,0 +1,237 @@
+{
+  "basePath" : "${rest.checkIMEINumber.basepath}",
+  "paths" : {
+    "/checkServiceQualification" : {
+      "post" : {
+        "x-WM-METHOD_NAME" : "invoke",
+        "x-WM-ACCESS_SPECIFIER" : "APP_ONLY",
+        "produces" : [ "application/json" ],
+        "operationId" : "checkIMEINumber_invoke",
+        "responses" : {
+          "200" : {
+            "schema" : {
+              "$ref" : "#/definitions/RootResponse"
+            },
+            "description" : "Success"
+          }
+        },
+        "parameters" : [ {
+          "schema" : {
+            "$ref" : "#/definitions/RootRequest"
+          },
+          "in" : "body",
+          "name" : "RequestBody",
+          "description" : "RequestBody",
+          "x-WM-FULLY_QUALIFIED_TYPE" : "java.lang.Object",
+          "required" : false
+        } ],
+        "tags" : [ "checkIMEINumber" ],
+        "consumes" : [ "application/json" ]
+      },
+      "x-WM-BASE_PATH" : "/checkServiceQualification",
+      "x-WM-TAG" : "checkIMEINumber",
+      "x-WM-RELATIVE_PATH" : "",
+      "x-WM-COMPLETE_PATH" : "${rest.checkIMEINumber.scheme}://${rest.checkIMEINumber.host}${rest.checkIMEINumber.basepath}/checkServiceQualification"
+    }
+  },
+  "host" : "${rest.checkIMEINumber.host}",
+  "schemes" : [ "${rest.checkIMEINumber.scheme}" ],
+  "definitions" : {
+    "Response.serviceSpecification" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.Response.serviceSpecification",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "@type", "name" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Request.service" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.Request.service",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "@type", "serviceSpecification", "supportingResource" ],
+      "properties" : {
+        "supportingResource" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Request.supportingResourceEntryItem"
+          }
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "serviceSpecification" : {
+          "$ref" : "#/definitions/Request.serviceSpecification"
+        }
+      }
+    },
+    "Request.supportingResourceEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.Request.supportingResourceEntryItem",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "name", "value" ],
+      "properties" : {
+        "name" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootRequest" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.RootRequest",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "serviceQualificationItem" ],
+      "properties" : {
+        "serviceQualificationItem" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Request.serviceQualificationItemEntryItem"
+          }
+        }
+      }
+    },
+    "Request.serviceQualificationItemEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.Request.serviceQualificationItemEntryItem",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "@type", "service" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "service" : {
+          "$ref" : "#/definitions/Request.service"
+        }
+      }
+    },
+    "Response.service" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.Response.service",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "@type", "serviceQualificationItem", "serviceSpecification", "supportingResource" ],
+      "properties" : {
+        "serviceQualificationItem" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.serviceQualificationItemEntryItem"
+          }
+        },
+        "supportingResource" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.supportingResourceEntryItem"
+          }
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "serviceSpecification" : {
+          "$ref" : "#/definitions/Response.serviceSpecification"
+        }
+      }
+    },
+    "Request.serviceSpecification" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.Request.serviceSpecification",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "@type", "name" ],
+      "properties" : {
+        "@type" : {
+          "type" : "string"
+        },
+        "name" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.supportingResourceEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.Response.supportingResourceEntryItem",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "name", "value" ],
+      "properties" : {
+        "name" : {
+          "type" : "string"
+        },
+        "value" : {
+          "type" : "string"
+        }
+      }
+    },
+    "Response.serviceQualificationItemEntryItem" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.Response.serviceQualificationItemEntryItem",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "@type", "qualificationResult", "service", "state" ],
+      "properties" : {
+        "qualificationResult" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "service" : {
+          "$ref" : "#/definitions/Response.service"
+        },
+        "state" : {
+          "type" : "string"
+        }
+      }
+    },
+    "RootResponse" : {
+      "x-WM-FULLY_QUALIFIED_NAME" : "checkIMEINumber.RootResponse",
+      "x-WM-TAGS" : [ "checkIMEINumber" ],
+      "required" : [ "@type", "checkServiceQualificationDate", "href", "id", "provideAlternative", "provideUnavailabilityReason", "qualificationResult", "serviceQualificationItem", "state" ],
+      "properties" : {
+        "serviceQualificationItem" : {
+          "x-WM-IS_LIST" : true,
+          "type" : "array",
+          "items" : {
+            "$ref" : "#/definitions/Response.serviceQualificationItemEntryItem"
+          }
+        },
+        "qualificationResult" : {
+          "type" : "string"
+        },
+        "@type" : {
+          "type" : "string"
+        },
+        "provideAlternative" : {
+          "type" : "boolean"
+        },
+        "state" : {
+          "type" : "string"
+        },
+        "id" : {
+          "type" : "string"
+        },
+        "href" : {
+          "type" : "string"
+        },
+        "provideUnavailabilityReason" : {
+          "type" : "boolean"
+        },
+        "checkServiceQualificationDate" : {
+          "type" : "string"
+        }
+      }
+    }
+  },
+  "swagger" : "2.0",
+  "info" : {
+    "x-WM-USE_PROXY_FOR_WEB" : true,
+    "x-WM-USE_PROXY_FOR_MOBILE" : true,
+    "x-WM-API_ID" : "ff2480f8-bf32-4dcc-b77c-0028ebf25f8b",
+    "x-WM-SERVICE_ID" : "onwavemaker",
+    "version" : "2.0",
+    "x-WM-SERVICE_TYPE" : "RestService",
+    "x-WM-USE_WITH_CREDENTIALS" : false
+  },
+  "tags" : [ {
+    "name" : "checkIMEINumber"
+  } ]
+}

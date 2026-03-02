@@ -1,0 +1,289 @@
+<wm-page name="page" pagetitle="Dashboard">
+    <wm-header content="header" name="header"></wm-header>
+    <wm-content name="content">
+        <wm-page-content columnwidth="12" name="pagecontent">
+            <wm-container direction="column" alignment="middle-center" width="fill" name="containerPage"
+                class="container-bg-primary" height="fill" wrap="false">
+                <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container15"
+                    class="container-default px-12 mb-12" height="hug">
+                    <wm-container direction="column" alignment="top-center" gap="4" width="fill"
+                        name="containerBiggestDeals" class="container-radius-md " height="120vh" wrap="false"
+                        backgroundimage="bind:'https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/Dashboard_top_bachground.png'"
+                        backgroundrepeat="no-repeat" clipcontent="false" backgroundattachment="local"
+                        backgroundposition="center" backgroundsize="100%" padding="46px unset unset unset">
+                        <wm-label caption="Pro.Beyond." class="text-muted label-h5-14-semi-584D71" name="labelProBeyond"
+                            variant="h5-14-semi-584D71"></wm-label>
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container35"
+                            class="app-container-default" variant="default" padding="10px unset unset unset">
+                            <wm-container direction="row" alignment="top-left" gap="4" width="27%" name="container36"
+                                class="app-container-default" variant="default" clipcontent="false"></wm-container>
+                            <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                class="app-container-default" variant="default" name="container37">
+                                <wm-label caption="The Biggest Deals Of The Year Are Live Now." class="h1 text-center"
+                                    variant="default:h1" name="label24"></wm-label>
+                            </wm-container>
+                            <wm-container direction="row" alignment="top-left" gap="4" width="27%"
+                                class="app-container-default" variant="default" name="container38" clipcontent="false">
+                            </wm-container>
+                        </wm-container>
+                        <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                            name="container16_1" class="container-default" height="hug">
+                            <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                                name="container33" class="app-container-default" variant="default"
+                                padding="32px unset unset unset">
+                                <wm-button class="btn-outlined btn-primary" caption="See All Deals" name="button1"
+                                    iconclass="wm-sl-l sl-keyboard-arrow-right" iconposition="right"
+                                    variant="outlined:primary"></wm-button>
+                            </wm-container>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container8"
+                    class="container-default mb-12" height="hug">
+                    <wm-container direction="row" alignment="top-left" gap="4" width="84%" name="containerNetWork"
+                        class="container-radius-md py-10 px-12" height="hug"
+                        backgroundimage="bind:'https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/NetworkCheck_BG.svg'"
+                        backgroundrepeat="no-repeat" backgroundposition="center" backgroundsize="100%">
+                        <wm-container direction="column" alignment="top-left" gap="40" width="60%" name="container7"
+                            height="hug" class="container-default" wrap="false">
+                            <wm-container direction="row" alignment="top-center" gap="24" width="fill"
+                                name="container17" class="container-default" height="hug">
+                                <wm-label caption="Check Network Coverage" class="h1" name="label10"></wm-label>
+                                <wm-label caption="Enter your zip code to check your network coverage."
+                                    class="text-muted mt-3" name="label11"></wm-label>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-left" gap="12" width="80%"
+                                class="container-default container-bg-transparent" name="container21" height="hug"
+                                variant="bg-transparent">
+                                <wm-container direction="row" alignment="middle-center" gap="4" width="fill"
+                                    name="container39" class="container-bg_white_border_radius_8px"
+                                    variant="bg_white_border_radius_8px" height="hug" clipcontent="false">
+                                    <wm-text width="100%" name="number2" type="tel" maxchars="6" regexp="^\d{0,6}$"
+                                        placeholder="Enter 6-digit zipcode"></wm-text>
+                                </wm-container>
+                                <wm-button class="btn-filled btn-secondary rounded-1" caption="Check Now" name="button3"
+                                    on-click="button3Click($event, widget)"></wm-button>
+                            </wm-container>
+                            <wm-container direction="row" alignment="middle-center" gap="2" width="hug"
+                                variant="default" name="containerNumberCheckSuccess" class="app-container-default"
+                                show="false" padding="14px unset">
+                                <wm-picture resizemode="cover" class="img-rounded" variant="default:rounded"
+                                    picturesource="bind:&quot;https://wm-ps-projects.s3.amazonaws.com/WaveXD/QuickMobile_New/sucess.svg&quot;"
+                                    width="20" height="20" name="picture3"></wm-picture>
+                                <wm-label padding="unset" caption="Perfect!" class="label-h6-bold" type="p"
+                                    variant="h6-bold" name="label35_1"></wm-label>
+                                <wm-label padding="unset" caption="bind:&quot;Service available in your area&quot;"
+                                    class="h6" type="p" variant="default:h6" name="label36"></wm-label>
+                            </wm-container>
+                            <wm-label name="labelZipcodeMessage" caption="Validation message" class="text-sm"
+                                show="false"></wm-label>
+                        </wm-container>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="column" alignment="middle-center" gap="10" width="fill" name="containerPlans"
+                    class="container-default mb-12" wrap="false" height="hug" padding="unset 60px">
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="hug" name="container11"
+                        height="hug">
+                        <wm-label caption="$" class="fs-label-small text-primary" name="label6" variant="text:primary">
+                        </wm-label>
+                        <wm-label caption="bind:appLocale.LBL_Price_Plans" class="fs-label-small text-primary"
+                            name="label5" variant="text:primary"></wm-label>
+                    </wm-container>
+                    <wm-label caption="bind:appLocale.LBL_Start_Saving_On_Wireless_Today" class="h1" name="label7"
+                        variant="default:h1"></wm-label>
+                    <wm-label caption="bind:appLocale.LBL_Dashbaord_PLAN_DESC" class="p text-capitalize" name="label8"
+                        variant="default:p"></wm-label>
+                    <wm-container direction="row" alignment="center" gap="auto" width="fill" name="containerPlanList"
+                        class="container-default" height="fill" padding="40px unset" clipcontent="false">
+                        <wm-list itemsperrow="xs-1 sm-2 md-3 lg-4" class="media-list list-plans" statehandler="URL"
+                            name="getPlansPostApIList1" dataset="bind:Variables.getPlansServiceVar.dataSet.data"
+                            direction="horizontal" variant="plans" listclass="list-group justify-content-around py-4"
+                            itemclass="list-group-item col-xs-12 col-md-12 col-lg-3 mb-2" selectfirstitem="true">
+                            <wm-listtemplate layout="inline" name="listtemplate1">
+                                <wm-container direction="column" alignment="top-center" gap="0" width="fill"
+                                    name="container41_1" variant="bg-transparent" wrap="false" clipcontent="false"
+                                    height="fill" class="container-bg-transparent">
+                                    <wm-container direction="row" alignment="middle-center" gap="4" width="hug"
+                                        name="container40" class="container-recommended rounded-4 dashboard"
+                                        variant="recommended" wrap="false" height="hug" show="bind:($index == 0)"
+                                        clipcontent="false" overflow="No scrolling">
+                                        <wm-label padding="unset" caption="bind:&quot;Recommended&quot;"
+                                            class="label-h5-white" type="p" name="label24_1" variant="h5-white">
+                                        </wm-label>
+                                    </wm-container>
+                                    <wm-container class="container-bg-transparent" name="container15_1" width="fill"
+                                        alignment="middle-center" gap="4" direction="column" wrap="false" height="hug"
+                                        variant="bg-transparent">
+                                        <wm-container direction="row" alignment="center" gap="auto" width="fill"
+                                            name="container17_1" height="hug">
+                                            <wm-label caption="bind:Variables.getPlansServiceVar.dataSet.data[$i].name"
+                                                class="label-h6-bold text-primary" name="label11_1" variant="h6-bold">
+                                            </wm-label>
+                                            <wm-anchor name="anchor1" caption="bind:appLocale.TXT_Why_This_Plan"
+                                                class="anchor-secondary-h6" variant="secondary-h6"></wm-anchor>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="bottom-left" gap="15" width="fill"
+                                            name="container18" class="container-default app-container-default mb-10"
+                                            height="hug" variant="default">
+                                            <wm-label
+                                                caption="bind:Variables.getPlansServiceVar.dataSet.data[$i].productOfferingPrice[$i].price.value | toCurrency: '$'"
+                                                class="h1" name="label13" variant="default:h1"></wm-label>
+                                            <wm-label caption="bind:appLocale.LBL_Taxes_Fees_included"
+                                                class="label-Ismall-small" name="label14" variant="Ismall-small">
+                                            </wm-label>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container21_1" class="container-default" height="200px"
+                                            clipcontent="false">
+                                            <wm-list itemsperrow="xs-1 sm-1 md-1 lg-1"
+                                                class="media-list list-plansinner" statehandler="URL"
+                                                name="getPlansPostApIList2"
+                                                dataset="bind:Variables.getPlansServiceVar.dataSet.data[$i].prodSpecCharValueUse"
+                                                direction="vertical" variant="plansinner" listclass="list-group"
+                                                itemclass="list-group-item border-0">
+                                                <wm-listtemplate layout="inline" name="listtemplate2">
+                                                    <wm-container class=" container-bg-primary-container"
+                                                        name="container22" alignment="middle-center" width="20px"
+                                                        height="20px" direction="column" gap="4"
+                                                        variant="bg-primary-container" clipcontent="false">
+                                                        <wm-icon name="icon1" class="icon-check"
+                                                            iconclass="quickmobile qm-check" variant="check"></wm-icon>
+                                                    </wm-container>
+                                                    <wm-container class="container-default" name="container23"
+                                                        direction="column" gap="4" wrap="false"
+                                                        alignment="middle-center" width="hug" height="hug"
+                                                        padding="unset unset unset 10px">
+                                                        <wm-label class="p" name="productSpecCharacteristicValue"
+                                                            caption="bind:Variables.getPlansServiceVar.dataSet.data[$i].prodSpecCharValueUse[$i].productSpecCharacteristicValue[0].value">
+                                                        </wm-label>
+                                                    </wm-container>
+                                                </wm-listtemplate>
+                                            </wm-list>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="top-left" gap="4" width="fill"
+                                            name="container38_1" class="app-container-default " variant="default">
+                                            <wm-button class="btn-filled btn-secondary"
+                                                caption="bind:appLocale.BTN_Select_Unlimited" name="choosePlan"
+                                                on-click="choosePlanClick($event, widget, item, currentItemWidgets)"
+                                                show="bind:(App.Variables.wsGetCartByUserId.dataSet.data[$i].cartItem[$i].productOffering.id !== Variables.getPlansServiceVar.dataSet.data[$i].id)"
+                                                variant="filled:secondary" width="100%"></wm-button>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-center" gap="8" width="fill"
+                                            name="planQty" class="container-radial-gradient rounded-4"
+                                            variant="radial-gradient" clipcontent="false" padding="8px 80px"
+                                            show="bind:(App.Variables.wsGetCartByUserId.dataSet.data[$i].cartItem[$i].productOffering.id === Variables.getPlansServiceVar.dataSet.data[$i].id)"
+                                            height="44px">
+                                            <wm-icon name="icon4" class="icon-bg-white" variant="bg-white"
+                                                iconclass="wi wi-minus-circle" show="false"></wm-icon>
+                                            <wm-label padding="unset" caption="Selected" class="label-h5-white "
+                                                type="p" name="label19" variant="h5-white"></wm-label>
+                                            <wm-icon name="icon5" class="icon-bg-white" variant="bg-white"
+                                                iconclass="wi wi-plus-circle" show="false"></wm-icon>
+                                        </wm-container>
+                                        <wm-container direction="row" alignment="middle-center" gap="8" width="hug"
+                                            name="container19" height="hug" class="app-container-default  mt-5"
+                                            variant="default">
+                                            <wm-label caption="bind:appLocale.LBL_Broadband_Facts"
+                                                class="label-bm-medium" name="label13_1" variant="bm-medium"></wm-label>
+                                            <wm-icon name="icon2" class="icon-default fa-xs"
+                                                iconclass="quickmobile qm-dropdown"></wm-icon>
+                                        </wm-container>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-listtemplate>
+                        </wm-list>
+                    </wm-container>
+                    <wm-button class="btn-outlined btn-primary" caption="bind:appLocale.BTN_Explore_all_plans"
+                        type="button" margin="unset" name="button4" variant="outlined:primary"
+                        iconclass="quickmobile qm-arrow_long fa-rotate-180" iconposition="right"
+                        on-click="Actions.goToPage_ShopPlans.invoke()"></wm-button>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="hug" name="container20">
+                        <wm-label padding="unset" caption="bind:appLocale.LBL__NOT_SURE"
+                            class="fst-italic label-bm-medium" type="p" name="label14_1" variant="bm-medium"></wm-label>
+                        <wm-anchor margin="unset 0.5em" name="anchor2" caption="bind:appLocale.TXT_Click_here"
+                            class="fst-italic anchor-p-medium-primary" variant="p-medium-primary"
+                            on-click="App.Actions.goToPage_TakeAQuiz.invoke()"></wm-anchor>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="containerMobiles"
+                    class="rounded-0 container-faqs" variant="faqs" wrap="false" padding="80px unset 48px unset">
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="hug" height="hug"
+                        name="container29" class="container-bg-transparent" variant="bg-transparent">
+                        <wm-icon name="icon6" class="icon-xs-time" variant="xs-time" iconclass="quickmobile qm-phone">
+                        </wm-icon>
+                        <wm-label caption="bind:appLocale.LBL_Smart_Phones" class="fs-label-small text-primary"
+                            variant="default:p" name="label21"></wm-label>
+                    </wm-container>
+                    <wm-label padding="unset" caption="bind:appLocale.LBL_Need_New_Phone" class="h1" type="p"
+                        name="label22" variant="default:h1"></wm-label>
+                    <wm-label padding="unset" caption="bind:appLocale.LBL_DASH_MOBILE_DESC"
+                        class="p text-capitalize col-lg-5 text-center" type="p" name="label23" variant="default:h6">
+                    </wm-label>
+                    <wm-container direction="row" alignment="top-left" gap="4" width="fill" name="container30"
+                        class="container-bg-transparent" variant="bg-transparent" content="DeviceList"
+                        brandname="Apple">
+                        <wm-param name="brandName" value="Apple" type="string"></wm-param>
+                        <wm-param name="fromPage" value="Dashboard" type="string"></wm-param>
+                    </wm-container>
+                    <wm-button class="btn-outlined btn-primary" caption="bind:appLocale.BTN_Explore_all_phones"
+                        type="button" margin="unset" variant="outlined:primary"
+                        iconclass="quickmobile qm-arrow_long fa-rotate-180" iconposition="right" name="button5"
+                        on-click="Actions.goToPage_ShopPhones.invoke();"></wm-button>
+                </wm-container>
+                <wm-container direction="column" alignment="middle-center" gap="4" width="fill" name="container22_1"
+                    class="app-container-default" variant="default" wrap="false" padding="80px unset">
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="hug" name="container23_1"
+                        class="app-container-default mb-1" variant="default">
+                        <wm-icon name="icon3" class="icon-xs-time" variant="xs-time"
+                            iconclass="quickmobile qm-steps-number"></wm-icon>
+                        <wm-label padding="unset" caption="bind:appLocale.LBL_Simple_Steps"
+                            class="fs-label-small text-primary" type="p" name="label15" variant="text:primary">
+                        </wm-label>
+                    </wm-container>
+                    <wm-label padding="unset" caption="bind:appLocale.LBL_4_steps" class="h1" type="p" name="label16"
+                        variant="default:h1"></wm-label>
+                    <wm-container direction="row" alignment="middle-center" gap="4" width="fill" name="container27"
+                        class="app-container-default mt-10" variant="default" padding="unset 20px">
+                        <wm-list listclass="list-group justify-content-around"
+                            itemclass="list-group-item border-0 col-lg-2 col-md-3 col-sm-12 col-xs-12" template="true"
+                            template-name="Contact List" itemsperrow="xs-1 sm-1 md-1 lg-1" class="media-list list-steps"
+                            datafield="All Fields" statehandler="URL" name="onboardingStepsDataList1"
+                            dataset="bind:Variables.onboardingStepsData.dataSet" navigation="None" variant="steps"
+                            direction="horizontal">
+                            <wm-listtemplate layout="inline" name="listtemplate3">
+                                <wm-container class="media-left app-container-default" name="container24"
+                                    variant="default" alignment="middle-left" width="hug" height="fill" gap="16"
+                                    clipcontent="false" overflow="No scrolling">
+                                    <wm-picture name="Picture" shape="circle"
+                                        picturesource="bind:Variables.onboardingStepsData.dataSet[$i].icon"
+                                        class="media-object img-rounded" variant="default:rounded" resizemode="contain"
+                                        height="90px"></wm-picture>
+                                    <wm-container direction="row" alignment="top-left" gap="4" width="hug"
+                                        name="container26" class="app-container-default" variant="default">
+                                        <wm-label class="label-h3-semibold" name="Name"
+                                            caption="bind:Variables.onboardingStepsData.dataSet[$i].stepNumber+&quot;.&quot;"
+                                            variant="h3-semibold"></wm-label>
+                                        <wm-label class="label-h3-semibold"
+                                            caption="bind:Variables.onboardingStepsData.dataSet[$i].title"
+                                            variant="h3-semibold" name="label18"></wm-label>
+                                    </wm-container>
+                                </wm-container>
+                            </wm-listtemplate>
+                        </wm-list>
+                    </wm-container>
+                </wm-container>
+                <wm-container direction="row" alignment="top-center" gap="4" width="fill" name="container41"
+                    class="container-faqs" variant="faqs" content="PartialFAQ"></wm-container>
+            </wm-container>
+        </wm-page-content>
+    </wm-content>
+    <wm-footer content="footer" name="footer"></wm-footer>
+    <wm-container name="containerMiniCart"
+        show="bind:(App.Variables.wsGetCartByUserId.dataSet &amp;&amp; App.Variables.wsGetCartByUserId.dataSet.data[0]&amp;&amp; App.Variables.wsGetCartByUserId.dataSet.data[0].cartItem.length&gt;0)"
+        direction="column" gap="0" alignment="middle-left" width="fill" height="hug" class="container-bg-white bottom-0"
+        variant="bg-white" position="sticky" zindex="1" padding="24px 60px">
+        <wm-container name="partialContainer" content="PartialMiniCart" width="100%" clipcontent="false">
+            <wm-param name="toPageName" value="SelectPhone" type="string"></wm-param>
+        </wm-container>
+    </wm-container>
+</wm-page>

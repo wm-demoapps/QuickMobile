@@ -1,0 +1,202 @@
+{
+  "breadcrumb" : {
+    "appearances" : {
+      "MyAccounts" : {
+        "mapping" : {
+          "icon" : {
+            "font-family" : {
+              "value" : "wavicon"
+            },
+            "content" : {
+              "value" : "'/\\00a0'"
+            }
+          },
+          "gap" : {
+            "value" : "{space.1.value}"
+          },
+          "item" : {
+            "gap" : {
+              "value" : "{space.1.value}"
+            },
+            "padding" : {
+              "value" : "{space.9.value}"
+            },
+            "font-size" : {
+              "value" : "{body.large.font-size.value}"
+            },
+            "font-family" : {
+              "value" : "{body.large.font-family.value}"
+            },
+            "font-weight" : {
+              "value" : "{body.large.font-weight.value}"
+            },
+            "line-height" : {
+              "value" : "{body.large.line-height.value}"
+            },
+            "letter-spacing" : {
+              "value" : "{body.large.letter-spacing.value}"
+            },
+            "text-transform" : {
+              "value" : "none"
+            },
+            "color" : {
+              "value" : "{color.primary.@.value}"
+            },
+            "text" : {
+              "decoration" : {
+                "value" : "none"
+              }
+            },
+            "separator" : {
+              "color" : {
+                "value" : "{color.outline.@.value}"
+              },
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            },
+            "icon" : {
+              "color" : {
+                "value" : "{color.on-background.@.value}"
+              },
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            }
+          },
+          "states" : {
+            "hover" : {
+              "item" : {
+                "text" : {
+                  "decoration" : {
+                    "value" : "underline"
+                  }
+                },
+                "color" : {
+                  "value" : "~\"color-mix(in srgb, {color.primary.@.value}, {color.black.@.value} {opacity.hover.value})\""
+                }
+              }
+            },
+            "active" : {
+              "item" : {
+                "text" : {
+                  "decoration" : {
+                    "value" : "none"
+                  }
+                },
+                "color" : {
+                  "value" : "~\"color-mix(in srgb, {color.primary.@.value}, {color.black.@.value} {opacity.active.value})\""
+                },
+                "icon" : {
+                  "color" : {
+                    "value" : "{color.info.@.value}"
+                  }
+                }
+              }
+            },
+            "on-active" : {
+              "item" : {
+                "text" : {
+                  "decoration" : {
+                    "value" : "none"
+                  }
+                },
+                "color" : {
+                  "value" : "~\"color-mix(in srgb, {color.primary.@.value}, {color.black.@.value} {opacity.active.value})\""
+                }
+              }
+            },
+            "focus" : {
+              "item" : {
+                "text" : {
+                  "decoration" : {
+                    "value" : "none"
+                  },
+                  "color" : {
+                    "value" : "~\"color-mix(in srgb, {color.primary.@.value}, {color.black.@.value} {opacity.focus.value})\""
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "attribute-based" : {
+        "mapping" : {
+          "item" : {
+            "color" : {
+              "value" : "{color.on-surface.@.value}"
+            },
+            "font-family" : {
+              "value" : "{h6.font-family.value}"
+            },
+            "font-size" : {
+              "value" : "{h6.font-size.value}"
+            },
+            "font-weight" : {
+              "value" : "{h6.font-weight.value}"
+            },
+            "letter-spacing" : {
+              "value" : "{h6.letter-spacing.value}"
+            },
+            "line-height" : {
+              "value" : "{h6.line-height.value}"
+            },
+            "separator" : {
+              "color" : {
+                "value" : "{color.secondary.fixed.dim.value}"
+              },
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            },
+            "padding" : {
+              "value" : "{space.5.value}"
+            },
+            "icon" : {
+              "size" : {
+                "value" : "{icon.size.sm.value}"
+              }
+            }
+          },
+          "states" : {
+            "active" : {
+              "item" : {
+                "color" : {
+                  "value" : "{color.primary.container.@.value}"
+                }
+              }
+            },
+            "on-active" : {
+              "item" : {
+                "color" : {
+                  "value" : "{color.primary.container.@.value}"
+                },
+                "icon" : {
+                  "color" : {
+                    "value" : "{color.primary.container.@.value}"
+                  }
+                },
+                "font-family" : {
+                  "value" : "{label.large.font-family.value}"
+                }
+              }
+            }
+          },
+          "icon" : {
+            "content" : {
+              "value" : "\"/\""
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "MyAccounts" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}

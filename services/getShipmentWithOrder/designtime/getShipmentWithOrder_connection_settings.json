@@ -1,0 +1,33 @@
+{
+  "endpointAddress" : "https://quickmobileservices-develop.onwavemaker.com/services/getShipmentWithOrder/shipmentwithOrderID",
+  "method" : "GET",
+  "headers" : { },
+  "redirectEnabled" : true,
+  "requestBody" : "",
+  "queryParams" : {
+    "orderId" : "67578218"
+  },
+  "authDetails" : null,
+  "contentType" : "application/json",
+  "multiParamInfoList" : [ ],
+  "urlBasePath" : "/services",
+  "sampleHttpResponseDetails" : {
+    "statusCode" : 200,
+    "headers" : {
+      "Date" : [ "Fri, 23 Jan 2026 12:51:58 GMT" ],
+      "Content-Type" : [ "application/json;charset=UTF-8" ],
+      "Transfer-Encoding" : [ "chunked" ],
+      "Connection" : [ "keep-alive" ],
+      "X-WM-Request-Track-Id" : [ "app.366pBeIC" ],
+      "Cache-Control" : [ "max-age=0" ],
+      "X-XSS-Protection" : [ "1" ],
+      "Content-Security-Policy" : [ "frame-ancestors 'self'" ],
+      "X-Content-Type-Options" : [ "nosniff" ],
+      "Vary" : [ "Origin", "Access-Control-Request-Method", "Access-Control-Request-Headers" ],
+      "Server-Timing" : [ "server;dur=1033" ],
+      "ETag" : [ "\"0bff7be47bc92c50f2c3101aff3fb85af\"" ]
+    },
+    "responseBody" : "{\"status\":\"success\",\"message\":\"200\",\"data\":[{\"statusChangeReason\":\"Tracking created\",\"checkpoint\":[{\"date\":\"2026-01-23T10:34:47.194395347Z\",\"country\":\"USA\",\"stateOrProvince\":\"Oregon\",\"city\":\"Springfield\",\"checkPost\":\"Springfield\",\"message\":\"Tracking created\",\"status\":\"Dispatched\"}],\"weight\":1250,\"trackingCode\":\"PPSSSUUU354\",\"trackingDate\":\"2026-01-21T15:00:00.000Z\",\"estimatedDeliveryDate\":\"2026-01-26T20:00:00.000Z\",\"addressTo\":{\"country\":\"ESP\",\"streetName\":\"Ronda de la Comunicación\",\"streetType\":\"Calle\",\"stateOrProvince\":\"Madrid\",\"city\":\"Madrid\",\"streetNr\":\"S/N\",\"postcode\":\"28050\",\"locality\":\"Madrid\"},\"statusChangeDate\":\"2026-01-23T10:34:47.194275157Z\",\"carrier\":\"PSU\",\"id\":\"97107826\",\"href\":\"/shipmentTracking/v1/tracking/97107826\",\"addressFrom\":{\"country\":\"USA\",\"streetName\":\"Evergreen Terrace\",\"streetType\":\"street\",\"stateOrProvince\":\"Oregon\",\"city\":\"Springfield\",\"streetNr\":\"3\",\"postcode\":\"87654\"},\"carrierTrackingUrl\":\"psuShipping/tracking/PPSSSUUU354\",\"order\":{\"name\":\"Smart router\",\"description\":\"Smart 5G router\",\"id\":\"67578218\",\"href\":\"https://host:port/productOrderingManagement/productOrder/999\"},\"status\":\"Dispatched\"}]}",
+    "convertedResponse" : null
+  }
+}

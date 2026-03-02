@@ -1,0 +1,6 @@
+{
+  "id" : "getMobilesByBrands",
+  "type" : "RestService",
+  "title" : "getMobilesByBrands",
+  "mockEnabled" : false
+}

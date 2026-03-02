@@ -1,0 +1,432 @@
+{
+  "DBUpdateUserSimOrders" : {
+    "_id" : "wm-DBUpdateUserSimOrders-wm.LiveVariable-1770625519012",
+    "name" : "DBUpdateUserSimOrders",
+    "owner" : "Page",
+    "category" : "wm.LiveVariable",
+    "dataBinding" : [ {
+      "target" : "id",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].id",
+      "type" : "number"
+    }, {
+      "target" : "active",
+      "value" : "true",
+      "type" : "boolean"
+    }, {
+      "target" : "userid",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].userid",
+      "type" : "number"
+    }, {
+      "target" : "orderid",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].orderid",
+      "type" : "string"
+    }, {
+      "target" : "simtype",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].simtype",
+      "type" : "string"
+    }, {
+      "target" : "portingcheck",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].portingcheck",
+      "type" : "boolean"
+    }, {
+      "target" : "orderdate",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].orderdate",
+      "type" : "timestamp"
+    }, {
+      "target" : "username",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].username",
+      "type" : "string"
+    }, {
+      "target" : "orderstatus",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].orderstatus",
+      "type" : "string"
+    }, {
+      "target" : "planimage",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].planimage",
+      "type" : "string"
+    }, {
+      "target" : "plantype",
+      "value" : "bind:Variables.userSimOrdersData.dataSet[$i].plantype",
+      "type" : "string"
+    } ],
+    "operation" : "update",
+    "dataSet" : [ ],
+    "type" : "UserSimOrders",
+    "isList" : false,
+    "saveInPhonegap" : false,
+    "maxResults" : 20,
+    "designMaxResults" : 10,
+    "onBeforeUpdate" : "DBUpdateUserSimOrdersonBeforeUpdateRecord(variable, inputData, options)",
+    "onSuccess" : "Widgets.dialog1.open()",
+    "inFlightBehavior" : "executeLast",
+    "startUpdate" : false,
+    "autoUpdate" : false,
+    "transformationRequired" : false,
+    "liveSource" : "quickmobile",
+    "ignoreCase" : true,
+    "matchMode" : "startignorecase",
+    "orderBy" : "id asc",
+    "propertiesMap" : {
+      "columns" : [ {
+        "fieldName" : "id",
+        "type" : "long",
+        "fullyQualifiedType" : "long",
+        "columnName" : "id",
+        "isPrimaryKey" : true,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 19,
+        "generator" : "identity",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "userid",
+        "type" : "long",
+        "fullyQualifiedType" : "long",
+        "columnName" : "userid",
+        "isPrimaryKey" : false,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 19,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderid",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "orderid",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "simtype",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "simtype",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "portingcheck",
+        "type" : "boolean",
+        "fullyQualifiedType" : "boolean",
+        "columnName" : "portingcheck",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 1,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderdate",
+        "type" : "timestamp",
+        "fullyQualifiedType" : "timestamp",
+        "columnName" : "orderdate",
+        "isPrimaryKey" : false,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "username",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "username",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 100,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderstatus",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "orderstatus",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "planimage",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "planimage",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 255,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "plantype",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "plantype",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "active",
+        "type" : "boolean",
+        "fullyQualifiedType" : "boolean",
+        "columnName" : "active",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 1,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "defaultValue" : "0",
+        "scale" : 0
+      } ],
+      "entityName" : "UserSimOrders",
+      "fullyQualifiedName" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.UserSimOrders",
+      "tableType" : "TABLE",
+      "primaryFields" : [ "id" ]
+    },
+    "spinnerContext" : "page",
+    "tableName" : "userSimOrders",
+    "tableType" : "TABLE",
+    "properties" : [ ],
+    "relatedTables" : [ ],
+    "filterFields" : { },
+    "filterExpressions" : { },
+    "inputFields" : { },
+    "package" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.UserSimOrders"
+  },
+  "getQRCode" : {
+    "_id" : "wm-getQRCode-wm.ServiceVariable-1770377397643",
+    "name" : "getQRCode",
+    "owner" : "Page",
+    "category" : "wm.ServiceVariable",
+    "dataBinding" : [ ],
+    "type" : "generateQRCode.RootResponse",
+    "service" : "generateQRCode",
+    "operation" : "invoke",
+    "operationId" : "generateQRCode_invoke",
+    "operationType" : "post",
+    "serviceType" : "RestService",
+    "dataSet" : [ ],
+    "isList" : false,
+    "maxResults" : 20,
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "inFlightBehavior" : "executeLast",
+    "transformationRequired" : false,
+    "saveInPhonegap" : false,
+    "controller" : "generateQRCode"
+  },
+  "stvICCIDCODEForm" : {
+    "_id" : "wm-stvICCIDCODEForm-wm.Variable-1770377460750",
+    "name" : "stvICCIDCODEForm",
+    "owner" : "Page",
+    "category" : "wm.Variable",
+    "dataBinding" : [ ],
+    "dataSet" : {
+      "iccidcode" : ""
+    },
+    "type" : "entry",
+    "isList" : false,
+    "twoWayBinding" : false,
+    "saveInPhonegap" : false
+  },
+  "userSimOrdersData" : {
+    "_id" : "wm-userSimOrdersData-wm.LiveVariable-1769500931719",
+    "name" : "userSimOrdersData",
+    "owner" : "Page",
+    "category" : "wm.LiveVariable",
+    "dataBinding" : [ ],
+    "operation" : "read",
+    "dataSet" : [ ],
+    "type" : "UserSimOrders",
+    "isList" : false,
+    "saveInPhonegap" : false,
+    "maxResults" : 20,
+    "designMaxResults" : 10,
+    "onBeforeUpdate" : "userSimOrdersDataonBeforeListRecords(variable, dataFilter, options)",
+    "onSuccess" : "userSimOrdersDataonSuccess(variable, data, options)",
+    "inFlightBehavior" : "executeLast",
+    "startUpdate" : true,
+    "autoUpdate" : true,
+    "transformationRequired" : false,
+    "liveSource" : "quickmobile",
+    "ignoreCase" : true,
+    "matchMode" : "startignorecase",
+    "propertiesMap" : {
+      "columns" : [ {
+        "fieldName" : "id",
+        "type" : "long",
+        "fullyQualifiedType" : "long",
+        "columnName" : "id",
+        "isPrimaryKey" : true,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 19,
+        "generator" : "identity",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "userid",
+        "type" : "long",
+        "fullyQualifiedType" : "long",
+        "columnName" : "userid",
+        "isPrimaryKey" : false,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 19,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderid",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "orderid",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "simtype",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "simtype",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "portingcheck",
+        "type" : "boolean",
+        "fullyQualifiedType" : "boolean",
+        "columnName" : "portingcheck",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 0,
+        "precision" : 1,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderdate",
+        "type" : "timestamp",
+        "fullyQualifiedType" : "timestamp",
+        "columnName" : "orderdate",
+        "isPrimaryKey" : false,
+        "notNull" : true,
+        "length" : 0,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "username",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "username",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 100,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "orderstatus",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "orderstatus",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "planimage",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "planimage",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 255,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      }, {
+        "fieldName" : "plantype",
+        "type" : "string",
+        "fullyQualifiedType" : "string",
+        "columnName" : "plantype",
+        "isPrimaryKey" : false,
+        "notNull" : false,
+        "length" : 50,
+        "precision" : 0,
+        "generator" : "assigned",
+        "isRelated" : false,
+        "scale" : 0
+      } ],
+      "entityName" : "UserSimOrders",
+      "fullyQualifiedName" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.UserSimOrders",
+      "tableType" : "TABLE",
+      "primaryFields" : [ "id" ]
+    },
+    "spinnerContext" : "page",
+    "tableName" : "userSimOrders",
+    "tableType" : "TABLE",
+    "properties" : [ ],
+    "relatedTables" : [ ],
+    "filterFields" : { },
+    "filterExpressions" : {
+      "condition" : "AND",
+      "rules" : [ {
+        "target" : "userid",
+        "type" : "long",
+        "matchMode" : "exact",
+        "value" : "bind:Variables.loggedInUser.dataSet.id",
+        "required" : false,
+        "secondvalue" : "",
+        "isFirst" : true
+      }, {
+        "target" : "orderid",
+        "type" : "string",
+        "matchMode" : "exact",
+        "value" : "bind:Variables.stvOrderId.dataSet",
+        "required" : false,
+        "secondvalue" : "",
+        "isFirst" : true
+      } ]
+    },
+    "package" : "com.wavemaker.quick_mobile_web_v1_aira_api.quickmobile.UserSimOrders"
+  }
+}

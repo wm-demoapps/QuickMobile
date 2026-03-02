@@ -1,0 +1,284 @@
+{
+  "wizard" : {
+    "appearances" : {
+      "number" : {
+        "mapping" : {
+          "heading" : {
+            "border" : {
+              "width" : {
+                "value" : "{border.width.0.value}"
+              }
+            }
+          },
+          "states" : {
+            "current" : {
+              "step" : {
+                "indicator" : {
+                  "background" : {
+                    "value" : "{color.primary.container.@.value}"
+                  },
+                  "border" : {
+                    "color" : {
+                      "value" : "{color.primary.container.@.value}"
+                    }
+                  }
+                }
+              }
+            },
+            "active" : {
+              "step" : {
+                "icon" : {
+                  "color" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                },
+                "indicator" : {
+                  "border" : {
+                    "color" : {
+                      "value" : "{color.transparent.value}"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "step" : {
+            "connector" : {
+              "color" : {
+                "value" : "{color.primary.container.@.value}"
+              },
+              "width" : {
+                "value" : "1.5px"
+              }
+            }
+          }
+        }
+      },
+      "vertical" : {
+        "mapping" : {
+          "heading" : {
+            "width" : {
+              "value" : "280px"
+            },
+            "background" : {
+              "value" : "{color.border.gradient-w-header.value}"
+            },
+            "border" : {
+              "color" : {
+                "value" : "{color.border.color8.value}"
+              },
+              "radius" : {
+                "value" : "{radius.lg.value} {radius.none.value} {radius.none.value}  {radius.lg.value}"
+              },
+              "style" : {
+                "value" : "{border.style.base.value}"
+              },
+              "width" : {
+                "value" : "{border.width.0.value} {border.width.1.value} {border.width.0.value} {border.width.0.value}"
+              }
+            }
+          },
+          "step" : {
+            "indicator" : {
+              "border" : {
+                "color" : {
+                  "value" : "{color.border.color7.value}"
+                },
+                "width" : {
+                  "value" : "{border.width.1.value}"
+                }
+              }
+            },
+            "title" : {
+              "color" : {
+                "value" : "{color.black.@.value}"
+              }
+            },
+            "connector" : {
+              "color" : {
+                "value" : "{color.outline.@.value}"
+              },
+              "height" : {
+                "value" : "100%"
+              }
+            },
+            "count" : {
+              "color" : {
+                "value" : "{color.black.@.value}"
+              },
+              "font" : {
+                "family" : {
+                  "value" : "{label.small.font-family.value}"
+                },
+                "size" : {
+                  "value" : "{label.medium.font-size.value}"
+                },
+                "weight" : {
+                  "value" : "{label.large.font-weight.value}"
+                }
+              }
+            },
+            "description" : {
+              "color" : {
+                "value" : "{color.black.@.value}"
+              }
+            }
+          },
+          "background" : {
+            "value" : "{color.white.@.value}"
+          },
+          "border" : {
+            "radius" : {
+              "value" : "{radius.lg.value}"
+            },
+            "style" : {
+              "value" : "{border.style.base.value}"
+            }
+          },
+          "states" : {
+            "active" : {
+              "step" : {
+                "icon" : {
+                  "color" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                },
+                "title" : {
+                  "font" : {
+                    "family" : {
+                      "value" : "{body.small.font-family.value}"
+                    }
+                  }
+                },
+                "indicator" : {
+                  "border" : {
+                    "color" : {
+                      "value" : "{color.transparent.value}"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "shadow" : {
+            "value" : "{elevation.shadow.6.value}"
+          },
+          "body" : {
+            "min-height" : {
+              "value" : "80vh"
+            }
+          },
+          "connector" : {
+            "height" : {
+              "value" : "40px"
+            }
+          }
+        }
+      },
+      "quiz" : {
+        "mapping" : {
+          "background" : {
+            "value" : "{panel.mapping.background.@.value}"
+          },
+          "border" : {
+            "color" : {
+              "value" : "{color.transparent.value}"
+            },
+            "style" : {
+              "value" : "{border.style.none.value}"
+            },
+            "width" : {
+              "value" : "{border.width.0.value}"
+            },
+            "radius" : {
+              "value" : "{panel.mapping.border.radius.value}"
+            }
+          },
+          "shadow" : {
+            "value" : "{panel.mapping.shadow.value}"
+          },
+          "padding" : {
+            "value" : "{space.0.value}"
+          },
+          "heading" : {
+            "border" : {
+              "width" : {
+                "value" : "{border.width.0.value}"
+              }
+            },
+            "padding" : {
+              "value" : "{space.8.value} {space.8.value} {space.3.value} {space.8.value}"
+            }
+          },
+          "body" : {
+            "min-height" : {
+              "value" : "50vh"
+            }
+          },
+          "step" : {
+            "connector" : {
+              "color" : {
+                "value" : "{color.primary.container.@.value}"
+              },
+              "width" : {
+                "value" : "2px"
+              }
+            },
+            "indicator" : {
+              "size" : {
+                "value" : "0"
+              },
+              "border" : {
+                "width" : {
+                  "value" : "{border.width.0.value}"
+                }
+              }
+            }
+          },
+          "states" : {
+            "current" : {
+              "step" : {
+                "indicator" : {
+                  "background" : {
+                    "value" : "{color.primary.container.@.value}"
+                  },
+                  "border" : {
+                    "color" : {
+                      "value" : "{color.primary.container.@.value}"
+                    }
+                  }
+                }
+              }
+            },
+            "active" : {
+              "step" : {
+                "icon" : {
+                  "color" : {
+                    "value" : "{color.white.@.value}"
+                  }
+                },
+                "indicator" : {
+                  "border" : {
+                    "color" : {
+                      "value" : "{color.transparent.value}"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "meta" : {
+      "appearances" : {
+        "quiz" : {
+          "source" : "user"
+        }
+      }
+    }
+  }
+}
